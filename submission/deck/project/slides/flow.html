@@ -1,0 +1,33 @@
+<section id="flow" class="content">
+<img class="band" src="/_blob/69894e2437c58d58fd3135c8857a3e00" alt="Innodata and Hack2Skill logos, Innodata AI Hackathon">
+<div class="foot"></div>
+<h2 class="title">Process flow diagram</h2>
+<p class="lede">Input: domain, subtype, tier, realism preset and a seed. Output: sealed twin tasks, graded model results, and an RLVR training bundle.</p>
+<p class="stage">GENERATE · ZERO LLM CALLS</p>
+<div class="flow">
+<div class="node" style="--i:0"><p class="nt">Seed + tier</p><p class="nd">SHA-256 sub-seeds per task</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="node key" style="--i:1"><p class="nt">Build spec</p><p class="nd">JSON scene graph with axis ranges</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="node key" style="--i:2"><p class="nt">Mutate</p><p class="nd">exactly one leaf edit makes the twin</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="node key" style="--i:3"><p class="nt">Solve</p><p class="nd">answer, tolerance and target polygon</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="node" style="--i:4"><p class="nt">Render</p><p class="nd">Matplotlib primitives or Chromium</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="node" style="--i:5"><p class="nt">Realism</p><p class="nd">blur, JPEG, glare; one H per pair</p></div>
+</div>
+<p class="stage" style="margin-top:64px">VERIFY AND EVALUATE</p>
+<div class="flow">
+<div class="node key" style="--i:6"><p class="nt">Pixel audit</p><p class="nd">fail → resample, max 5 tries, logged</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="node" style="--i:7"><p class="nt">Seal</p><p class="nd">content hash and dataset Merkle root</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="node" style="--i:8"><p class="nt">Ask models</p><p class="nd">cached ledger, rate limits, resume</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="node key" style="--i:9"><p class="nt">Grade</p><p class="nd">answer + point in polygon, by code</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="node" style="--i:10"><p class="nt">Report</p><p class="nd">leaderboard, cliffs, RLVR bundle</p></div>
+</div>
+<aside>Top row is generation, with no model anywhere: a seed and tier become a JSON spec, one leaf edit makes the twin, the solver computes answer and evidence polygon, and the renderer draws it, then realism warps both twins with the same homography. Bottom row: the pixel auditor rejects anything illegible, the task is sealed by hash, models are asked through a cached ledger, and grading is pure code.</aside>
+</section>

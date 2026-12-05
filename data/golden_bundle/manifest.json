@@ -1,0 +1,2829 @@
+{
+ "audit_rejections": 11,
+ "auditor_version": "1.0.0",
+ "count_per_domain": 25,
+ "factory_version": "1.0.0",
+ "failed": [],
+ "merkle_root": "62785b391d798259cea135b3be3967e43fcb7e388f34dffb2351e0db93256eb1",
+ "n_pairs": 100,
+ "n_tasks": 200,
+ "pairs": [
+  {
+   "domain": "charts",
+   "edit": "right-axis value of 'Series Z' at Mar: 56 -> 16",
+   "file": "pairs/s2026-charts-000-dual_axis_mismatch-easy.json",
+   "pair_id": "s2026-charts-000-dual_axis_mismatch-easy",
+   "pair_sha256": "f12f6f8f896fee56b200ad5689790ff15dce8e31674f920438815578d75eb3e6",
+   "realism": "scan_print",
+   "subtype": "dual_axis_mismatch",
+   "tasks": [
+    {
+     "answer": "Series Z",
+     "graph_sha256": "eecb0067fe7200e0a614a43b8b21568a07b3001729b0e2d22398408e4c005320",
+     "image": "images/s2026-charts-000-dual_axis_mismatch-easy.o.png",
+     "image_sha256": "41a6dc863ff0d59f172f6c3d4886cdf2610e2a06342da46ef73d29edde54fb5c",
+     "receipt_sha256": "6136deb61040f8945ba19b62a556c5b7028293f4bbf04fc3a4662680d434f39a",
+     "task_id": "s2026-charts-000-dual_axis_mismatch-easy.o"
+    },
+    {
+     "answer": "Series R",
+     "graph_sha256": "b7f58b3ff382b3234c12aac305579981566f7fd47c350dc5c67633654ee3bd2f",
+     "image": "images/s2026-charts-000-dual_axis_mismatch-easy.c.png",
+     "image_sha256": "93e6f52b5b23ec8682d5c4710e05090d674acb6422ef00b94da55acd0bf53848",
+     "receipt_sha256": "050085bd4cecb4049278d71150f10c659ba384ad0f5fd58d17483ce0dfb39529",
+     "task_id": "s2026-charts-000-dual_axis_mismatch-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "charts",
+   "edit": "Lyra FY25: 2000 -> 10000",
+   "file": "pairs/s2026-charts-001-log_scale_trap-medium.json",
+   "pair_id": "s2026-charts-001-log_scale_trap-medium",
+   "pair_sha256": "5230316b055937ab715fad1147cb5b1be87cafff24134904d6e7aa66d24d1433",
+   "realism": "clean",
+   "subtype": "log_scale_trap",
+   "tasks": [
+    {
+     "answer": "Volans",
+     "graph_sha256": "4537a9a8af63a4707c25798f7f3e222040fad59db8e7549787bd43db4956e033",
+     "image": "images/s2026-charts-001-log_scale_trap-medium.o.png",
+     "image_sha256": "df669ba59e67440c7a0addb7c11d61dc5d23267144279ca7ea5ce7acb311c9d1",
+     "receipt_sha256": "56bfbe90270b200c1de8e78f569583fcd45b59e08b3c74572e9406ac6d92f862",
+     "task_id": "s2026-charts-001-log_scale_trap-medium.o"
+    },
+    {
+     "answer": "Lyra",
+     "graph_sha256": "63f6db077894a2f0fdc3b9a7dd0e4ae254e48211fa7b490a44dbce76bc3f84bf",
+     "image": "images/s2026-charts-001-log_scale_trap-medium.c.png",
+     "image_sha256": "64828b1a9b22322e6523203a1cdd510c78f76afabd0fdd9af8bb59bc0aa11551",
+     "receipt_sha256": "a042c7c97d3446471b3b3d3f951f6484e883ec6bde3a6b4673f6c04fe6d5edd9",
+     "task_id": "s2026-charts-001-log_scale_trap-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "charts",
+   "edit": "delta of 'Adj B': -250 -> -445",
+   "file": "pairs/s2026-charts-002-stacked_waterfall-hard.json",
+   "pair_id": "s2026-charts-002-stacked_waterfall-hard",
+   "pair_sha256": "f6fb64bd9a1fe3d0d4d46d3ba73c095fa6413e93fe13ef7625183c19a8597902",
+   "realism": "clean",
+   "subtype": "stacked_waterfall",
+   "tasks": [
+    {
+     "answer": "1945",
+     "graph_sha256": "89c74391b4a68564f5ebd05356af98cde6af33ef54dd8421d45ef4d80c3ad953",
+     "image": "images/s2026-charts-002-stacked_waterfall-hard.o.png",
+     "image_sha256": "62ea65541d45a536c44b42c688d4006ccb80c06956c6498be30dd97ad681b554",
+     "receipt_sha256": "dbb718ddcb7ffb23881b914482efad7f0a45aed49d6925be3c4020804df9b6aa",
+     "task_id": "s2026-charts-002-stacked_waterfall-hard.o"
+    },
+    {
+     "answer": "1750",
+     "graph_sha256": "c161036b95aaef73b2194888b82dc37a9b9d25350e5a576d7035d7778605b036",
+     "image": "images/s2026-charts-002-stacked_waterfall-hard.c.png",
+     "image_sha256": "bcd75c6f19110acebee2f05bc40b16e9f1656bd74b74184ed2b8d6e24884c9cd",
+     "receipt_sha256": "ee91c3e4dad3aa0d896f7abcf07db2c19293163f4279beb2a9be3a5e78ddcdeb",
+     "task_id": "s2026-charts-002-stacked_waterfall-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "charts",
+   "edit": "value of Pavo: 9490 -> 9810",
+   "file": "pairs/s2026-charts-003-broken_truncated_axis-adversarial.json",
+   "pair_id": "s2026-charts-003-broken_truncated_axis-adversarial",
+   "pair_sha256": "612f56076f5b90e2428d23104c8ca0e3843b52097bbf1844e79dcd4b8a550d12",
+   "realism": "clean",
+   "subtype": "broken_truncated_axis",
+   "tasks": [
+    {
+     "answer": "340",
+     "graph_sha256": "468744548c6e1d621622c67391d43d9cae3afe2c1d62bdd6cf658d8ccd32c2ff",
+     "image": "images/s2026-charts-003-broken_truncated_axis-adversarial.o.png",
+     "image_sha256": "0a26e12682769abad94bc3dd0c344bd3ad2bd7de4957addbf6c448a07b357efe",
+     "receipt_sha256": "7af262c4062d3dcd50a90b78921c4897f6cbcba3346d6f263e638dde2f0d118e",
+     "task_id": "s2026-charts-003-broken_truncated_axis-adversarial.o"
+    },
+    {
+     "answer": "660",
+     "graph_sha256": "93a73e0920a41b1a70e04dcd63141fdbde6b8ddcc234c0e3820e3a12c73ea85d",
+     "image": "images/s2026-charts-003-broken_truncated_axis-adversarial.c.png",
+     "image_sha256": "b7cef909efda2eef1cc17506554c2c4cc4e402ea6327ec977e782a2bd9b7d6d1",
+     "receipt_sha256": "0be0d27daae84baba910cd3d6e09012f0b511f000d98682207d048447e8a3331",
+     "task_id": "s2026-charts-003-broken_truncated_axis-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "charts",
+   "edit": "point 2 of panel Cygnus: 160 -> 320",
+   "file": "pairs/s2026-charts-004-small_multiples_grid-easy.json",
+   "pair_id": "s2026-charts-004-small_multiples_grid-easy",
+   "pair_sha256": "a89492d69d8e88812288017484bd9b35dd57db3b0930962dfbe384e86547486f",
+   "realism": "clean",
+   "subtype": "small_multiples_grid",
+   "tasks": [
+    {
+     "answer": "Corvus",
+     "graph_sha256": "e48c0d803bf39d6a0c9ade246e86480bddd63f33011f2314b9f0fe1a851df8dd",
+     "image": "images/s2026-charts-004-small_multiples_grid-easy.o.png",
+     "image_sha256": "f1a10186c3e177f8b7dc027fc9839ef3530c0e40432a55a1bdc4ed2e0987a90f",
+     "receipt_sha256": "d385dac4aae650ddab0beef8fcb6031aff6d6788d23401e3d99cca39de8a7f4f",
+     "task_id": "s2026-charts-004-small_multiples_grid-easy.o"
+    },
+    {
+     "answer": "Cygnus",
+     "graph_sha256": "5a2414cf927427d88cb67e795303dcb85198f81b97de3661a81380f950184be7",
+     "image": "images/s2026-charts-004-small_multiples_grid-easy.c.png",
+     "image_sha256": "8eae40401d591c6824729ddba3315aaf2cedbd10f0d0d82ec5d5e2d57bb94833",
+     "receipt_sha256": "43f6d43bfb53fa6fd7b15e59095dc426a16bd141d6f6975bb6b31bdb37808cc1",
+     "task_id": "s2026-charts-004-small_multiples_grid-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "charts",
+   "edit": "right-axis value of 'Series M' at Jan: 104 -> 32",
+   "file": "pairs/s2026-charts-005-dual_axis_mismatch-medium.json",
+   "pair_id": "s2026-charts-005-dual_axis_mismatch-medium",
+   "pair_sha256": "86d30fb26812d5f82c71bd712da8f17909aa4d8e7cf8a005257f8aa67837447d",
+   "realism": "clean",
+   "subtype": "dual_axis_mismatch",
+   "tasks": [
+    {
+     "answer": "Series M",
+     "graph_sha256": "d90dd0852232787be7fab51c91f6ca1db847cf242f4cdfd637bc2e7724533431",
+     "image": "images/s2026-charts-005-dual_axis_mismatch-medium.o.png",
+     "image_sha256": "68172de6e7c403f88b4bd21337e526c396a4edc3c4ef11116e995656c05bb289",
+     "receipt_sha256": "63a45ac7de3c0c3ea0f5a9a2ede9ddf3f4615b590f96a3d3e6007a520c93792b",
+     "task_id": "s2026-charts-005-dual_axis_mismatch-medium.o"
+    },
+    {
+     "answer": "Series T",
+     "graph_sha256": "da370fd82aa235b53e9750e95ecc502829b4e0236b44a48f0596b6752d93ccb7",
+     "image": "images/s2026-charts-005-dual_axis_mismatch-medium.c.png",
+     "image_sha256": "219ae1f46dfd77813057d649d74f1a07218fa5aca9af56bd95b463326812f319",
+     "receipt_sha256": "3102613c1fe8600966d04df1e09bd0e79d49d14a949bbe8eccd6336e31730894",
+     "task_id": "s2026-charts-005-dual_axis_mismatch-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "charts",
+   "edit": "Orion FY25: 5000 -> 500",
+   "file": "pairs/s2026-charts-006-log_scale_trap-hard.json",
+   "pair_id": "s2026-charts-006-log_scale_trap-hard",
+   "pair_sha256": "f84fc5d7a8ae8c88995a3f496513937942d060dcfe05ab2b462584037e7a4e7d",
+   "realism": "phone_capture",
+   "subtype": "log_scale_trap",
+   "tasks": [
+    {
+     "answer": "Orion",
+     "graph_sha256": "ed0fb9007cb05d6037fbe3c7880f6f08da4fdee5302b7b8694b0ce65466202ef",
+     "image": "images/s2026-charts-006-log_scale_trap-hard.o.png",
+     "image_sha256": "8c76e5f8fb194cdabd7a36986e7b521dcedab3ef20cdc61ff48a67bcf8d4361f",
+     "receipt_sha256": "2a55534934165ff4834de3205ce4dede20c1013b93185749c5a7880faa157ba1",
+     "task_id": "s2026-charts-006-log_scale_trap-hard.o"
+    },
+    {
+     "answer": "Indus",
+     "graph_sha256": "5e6578a5fb51e1c948c0c6f4406c167acee466cb92b4acf5e12f9b4e5e5ef494",
+     "image": "images/s2026-charts-006-log_scale_trap-hard.c.png",
+     "image_sha256": "126086218e946311ff11cbcfa13867e38a92133322979bfcb7b824a2d97f0697",
+     "receipt_sha256": "27f87b4aa6f4615e1788327aa343f45859f04a258e7dc270863ab5b0d1510e1f",
+     "task_id": "s2026-charts-006-log_scale_trap-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "charts",
+   "edit": "delta of 'Adj E': 109 -> 285",
+   "file": "pairs/s2026-charts-007-stacked_waterfall-adversarial.json",
+   "pair_id": "s2026-charts-007-stacked_waterfall-adversarial",
+   "pair_sha256": "cc45b3fe64714617d72c2ffb3979386c3e84b459adcc7bb486fee37345654556",
+   "realism": "phone_capture",
+   "subtype": "stacked_waterfall",
+   "tasks": [
+    {
+     "answer": "957",
+     "graph_sha256": "93518c5ca77f53d73232a78cad7b61820593fe9919121258ad4ccf2f19ab8401",
+     "image": "images/s2026-charts-007-stacked_waterfall-adversarial.o.png",
+     "image_sha256": "26098aaabe614a3d5665c12a88a4207e5bead63ef96c132332d011fef24c8d6f",
+     "receipt_sha256": "39997dadb722ef3b1a1c533fd094c7d845eb9cd50e63bf5a23fce6f547443d43",
+     "task_id": "s2026-charts-007-stacked_waterfall-adversarial.o"
+    },
+    {
+     "answer": "1133",
+     "graph_sha256": "5a65950acd1ea6c9a0490b27e2789d41b4ff4c2880ee1c94894bbea6a6b6205f",
+     "image": "images/s2026-charts-007-stacked_waterfall-adversarial.c.png",
+     "image_sha256": "a80aefc113a060a606b1b9b07f208a7672d3cbc7240efa8671d489cf0e0f6292",
+     "receipt_sha256": "a1ff695d42a2225481398a5e10ae988b4aa8934f66e0764dec657d496ac2c135",
+     "task_id": "s2026-charts-007-stacked_waterfall-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "charts",
+   "edit": "value of Corvus: 475 -> 483",
+   "file": "pairs/s2026-charts-008-broken_truncated_axis-easy.json",
+   "pair_id": "s2026-charts-008-broken_truncated_axis-easy",
+   "pair_sha256": "e570f29375457a1f3d5c4dd0eb7e9a07f609c7132a437e369ce8d39be968e1c2",
+   "realism": "glare_jpeg",
+   "subtype": "broken_truncated_axis",
+   "tasks": [
+    {
+     "answer": "22",
+     "graph_sha256": "57dd52c87a5fe81a701f631d04a4bb63b2a755188dadc2cfef70763063ba4dbb",
+     "image": "images/s2026-charts-008-broken_truncated_axis-easy.o.png",
+     "image_sha256": "3baa63094fd663b55fd22f56b7dfbe99b0a39e788517283c54d348cd62dce670",
+     "receipt_sha256": "00b4bf4eb3697d83d760b531b1d928087a52cec08b56503a77d69ca98cf7ac08",
+     "task_id": "s2026-charts-008-broken_truncated_axis-easy.o"
+    },
+    {
+     "answer": "30",
+     "graph_sha256": "34d3ed1f3c4c4640e37f2a6d22a8d0ecac97c9707df676d572e8cad2dee7aea6",
+     "image": "images/s2026-charts-008-broken_truncated_axis-easy.c.png",
+     "image_sha256": "5a700765a4fee4364e85be0f23c5a70a9de468cdf0ce105ee1a4a5d27a32aca8",
+     "receipt_sha256": "f213013ec2aef87d5f054a600855ec0a44873a30100203c6f57874808ff19bb1",
+     "task_id": "s2026-charts-008-broken_truncated_axis-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "charts",
+   "edit": "point 2 of panel Vega: 140 -> 320",
+   "file": "pairs/s2026-charts-009-small_multiples_grid-medium.json",
+   "pair_id": "s2026-charts-009-small_multiples_grid-medium",
+   "pair_sha256": "a78da1917e329973bec5b272e3e95f17d38dd96c3c5ac340432304a3c8712fd6",
+   "realism": "phone_capture",
+   "subtype": "small_multiples_grid",
+   "tasks": [
+    {
+     "answer": "Orion",
+     "graph_sha256": "4827f4f72a45dbb697ba28697f635d4f52ee6b418e5870bb1513feb1ff7e0b42",
+     "image": "images/s2026-charts-009-small_multiples_grid-medium.o.png",
+     "image_sha256": "fa70d109e51eaf7edfca0d75acc322345ea8192b38c26317a73aecc8ffa53ea1",
+     "receipt_sha256": "bb2cb1248882a43872ad74169ac2f6c44fc14b9d800995fa0124d932053496d9",
+     "task_id": "s2026-charts-009-small_multiples_grid-medium.o"
+    },
+    {
+     "answer": "Vega",
+     "graph_sha256": "0a3e4ba4b17cd94360cc8b46ef591b380b0ce9b56c01c94780c93fd4fc6a575e",
+     "image": "images/s2026-charts-009-small_multiples_grid-medium.c.png",
+     "image_sha256": "3f4841f46d1e6a81f1905681f1e37829d9a9a80f8dd304e6b617de94d4e0843e",
+     "receipt_sha256": "8c13c07127ff6f17c4466f87ee8530647c2df35155ed2586dadb6c3253b14515",
+     "task_id": "s2026-charts-009-small_multiples_grid-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "charts",
+   "edit": "right-axis value of 'Series R' at May: 233 -> 353",
+   "file": "pairs/s2026-charts-010-dual_axis_mismatch-hard.json",
+   "pair_id": "s2026-charts-010-dual_axis_mismatch-hard",
+   "pair_sha256": "49d5f1c5320646291228700d78894e41a00e0066b72efbca7d819bbc9ab1e576",
+   "realism": "phone_capture",
+   "subtype": "dual_axis_mismatch",
+   "tasks": [
+    {
+     "answer": "Series M",
+     "graph_sha256": "d4b266e68b0a861cee91feeae72e4eee35bc45bf7060ed06bcbdc4ea0bf603d9",
+     "image": "images/s2026-charts-010-dual_axis_mismatch-hard.o.png",
+     "image_sha256": "d15bc04fa2b8384bc40b2e8a5fac9852b4b7524ff52bfda86439b0fe5543f01e",
+     "receipt_sha256": "cc9969f05915d4e8a470ab0dbc0ad14ff323900165cc408766167cd6a1225c72",
+     "task_id": "s2026-charts-010-dual_axis_mismatch-hard.o"
+    },
+    {
+     "answer": "Series R",
+     "graph_sha256": "f78333659f352340898c5bb37965e15283de481c938c8d889efac88e821625d5",
+     "image": "images/s2026-charts-010-dual_axis_mismatch-hard.c.png",
+     "image_sha256": "865e03b13514c865fde970840bf8618e8423d1d27ea7b74784fd7f2ea2c0b17c",
+     "receipt_sha256": "c411595e4e448239ebf10da2e3b485ff87a99e8d33c9e31817da864cd65baec5",
+     "task_id": "s2026-charts-010-dual_axis_mismatch-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "charts",
+   "edit": "Lyra FY25: 2000 -> 10000",
+   "file": "pairs/s2026-charts-011-log_scale_trap-adversarial.json",
+   "pair_id": "s2026-charts-011-log_scale_trap-adversarial",
+   "pair_sha256": "c5f851a18b5916d5506bacecf46d3358dd3df9110607136e5836bcde698da5b8",
+   "realism": "scan_print",
+   "subtype": "log_scale_trap",
+   "tasks": [
+    {
+     "answer": "Mensa",
+     "graph_sha256": "0bb04501edb28a96028339ca9364212f3a7803000cd19701283cb1996d148cac",
+     "image": "images/s2026-charts-011-log_scale_trap-adversarial.o.png",
+     "image_sha256": "1c116ade50043bf4a5b26da2fce30d5fc4cf15bfc65bec2fb8e4271232a297a4",
+     "receipt_sha256": "e99d99196f8934396951a66a0d06c12b93cd0ad85c7bf173f4874c66b71afa44",
+     "task_id": "s2026-charts-011-log_scale_trap-adversarial.o"
+    },
+    {
+     "answer": "Lyra",
+     "graph_sha256": "2ad4f8ead170da5fb17abc549255bbb3e6e012504fc807361d7b1cd2780a3266",
+     "image": "images/s2026-charts-011-log_scale_trap-adversarial.c.png",
+     "image_sha256": "60196b694973e237a4306d842a8354c3b56e73aa2e83db998dcc348583c25edc",
+     "receipt_sha256": "14e158136bd2c4102b234f3e1c17341defd41468dd22530bde1a7c70d3ff0bff",
+     "task_id": "s2026-charts-011-log_scale_trap-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "charts",
+   "edit": "delta of 'Adj D': 120 -> -120",
+   "file": "pairs/s2026-charts-012-stacked_waterfall-easy.json",
+   "pair_id": "s2026-charts-012-stacked_waterfall-easy",
+   "pair_sha256": "45894c94d6cc437e9ca8adf9a60de721e71dc43b645b50b161f418ad31cf22e5",
+   "realism": "scan_print",
+   "subtype": "stacked_waterfall",
+   "tasks": [
+    {
+     "answer": "1280",
+     "graph_sha256": "32c89f447b1c9baca2b86f48aec8072ae1a05afdab967049d81d3f9d92ed50ef",
+     "image": "images/s2026-charts-012-stacked_waterfall-easy.o.png",
+     "image_sha256": "3bf444d4a543361dabc62d0c63f84b3fa9d232df2b98614aa058e09da54f7aac",
+     "receipt_sha256": "d7d1d615d7d0419af7a76c0255c117e41f6c0dc366a70d99c94794c127b5743a",
+     "task_id": "s2026-charts-012-stacked_waterfall-easy.o"
+    },
+    {
+     "answer": "1040",
+     "graph_sha256": "ac9c433d7d8b9c9fce671b4fc8a3cf36d9511a2e732787a752789361e59406c8",
+     "image": "images/s2026-charts-012-stacked_waterfall-easy.c.png",
+     "image_sha256": "64f7b15cded69018f302e75efc7e8830dd10c849610431ad7b732191093f270e",
+     "receipt_sha256": "63baf31375ef0410a81be28d373e2df6ab6bce021560925676bdd9053e3d2d5c",
+     "task_id": "s2026-charts-012-stacked_waterfall-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "charts",
+   "edit": "value of Orion: 89 -> 85",
+   "file": "pairs/s2026-charts-013-broken_truncated_axis-medium.json",
+   "pair_id": "s2026-charts-013-broken_truncated_axis-medium",
+   "pair_sha256": "e5364aa049a3c0dd0646315cd423561fb33ab38f6b82e985d9384223e5639c45",
+   "realism": "clean",
+   "subtype": "broken_truncated_axis",
+   "tasks": [
+    {
+     "answer": "10",
+     "graph_sha256": "dcc9993442c352ab59d84af623ce427d3ea7f8c68d6cebee1535dfcf64e82a2e",
+     "image": "images/s2026-charts-013-broken_truncated_axis-medium.o.png",
+     "image_sha256": "07b53f9a49f3782f0f235c49f19c61218bebe67e65f6fb5386a7d77ec6273e3a",
+     "receipt_sha256": "2755e0d43a6f23c587e1e43f118f450f0e25183605ccd41c54f0e2dd67455c75",
+     "task_id": "s2026-charts-013-broken_truncated_axis-medium.o"
+    },
+    {
+     "answer": "6",
+     "graph_sha256": "939631cc570fc78635fd83e4e8bc6c75959a70ee5de80b5e8a149d36ca2ed717",
+     "image": "images/s2026-charts-013-broken_truncated_axis-medium.c.png",
+     "image_sha256": "39be842f57583c9c0e39b41037bb5172255e0b695a61764c31a6604d767826e6",
+     "receipt_sha256": "032546dfeac0de2d6a5c5e7c2d906d41e5165cfce9b2ed35a26e411fc84cd035",
+     "task_id": "s2026-charts-013-broken_truncated_axis-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "charts",
+   "edit": "point 3 of panel Orion: 105 -> 255",
+   "file": "pairs/s2026-charts-014-small_multiples_grid-hard.json",
+   "pair_id": "s2026-charts-014-small_multiples_grid-hard",
+   "pair_sha256": "f8c6c8d6f4360a8380491fa6ba1b1d9df1db5c36772edca7e6543b824e3bdad1",
+   "realism": "phone_capture",
+   "subtype": "small_multiples_grid",
+   "tasks": [
+    {
+     "answer": "Mensa",
+     "graph_sha256": "cbf9abea80320518571691a3ddd9301b05bbe43af33c75b5f0318fc385452494",
+     "image": "images/s2026-charts-014-small_multiples_grid-hard.o.png",
+     "image_sha256": "91ed93efaad0b82e0cbf1cf332e4269b14a098b1b04de2151f62688ea37aa4c8",
+     "receipt_sha256": "948a86cbd7446c790f17cee6419aa50e4377448d848458d33cf20621d504b175",
+     "task_id": "s2026-charts-014-small_multiples_grid-hard.o"
+    },
+    {
+     "answer": "Orion",
+     "graph_sha256": "f760f20cfaa9f875d44bf3a86c5e704de5510e77268984ae5b8bc266469ad940",
+     "image": "images/s2026-charts-014-small_multiples_grid-hard.c.png",
+     "image_sha256": "5bf9e9caaf3d75cd7f7f650a84ea7069228fcbc9c8e98fdfb903fc1dec0c3ce1",
+     "receipt_sha256": "6f862f843e2d337a41b4aef7fc531f933f7fdb1c4667cf4b588fbdff67fceb46",
+     "task_id": "s2026-charts-014-small_multiples_grid-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "charts",
+   "edit": "right-axis value of 'Series W' at Jul: 129 -> 97",
+   "file": "pairs/s2026-charts-015-dual_axis_mismatch-adversarial.json",
+   "pair_id": "s2026-charts-015-dual_axis_mismatch-adversarial",
+   "pair_sha256": "8391ce60aa9ed9c686f380bab2ae170c0c7d3b4c81e903a496311f782b46f286",
+   "realism": "phone_capture",
+   "subtype": "dual_axis_mismatch",
+   "tasks": [
+    {
+     "answer": "Series W",
+     "graph_sha256": "8d8b4da634d1534dade1492908ec811ecd635eec3094e096232324bb4d1e3a1a",
+     "image": "images/s2026-charts-015-dual_axis_mismatch-adversarial.o.png",
+     "image_sha256": "7a57222753f1d4cd2fda4f21229702dbec2fef3f473114c13685a149734f869e",
+     "receipt_sha256": "551f7ff9d9fbdbd0f2c100a0d74a00e965ee610b5f4261d7851f21993574643a",
+     "task_id": "s2026-charts-015-dual_axis_mismatch-adversarial.o"
+    },
+    {
+     "answer": "Series Z",
+     "graph_sha256": "97a5d6d6990d46b6e2e2cab71f46e68b85dd1912fe5fed94736ad558ca900123",
+     "image": "images/s2026-charts-015-dual_axis_mismatch-adversarial.c.png",
+     "image_sha256": "4d46625fc61267f45561b6382baf3e8df09ccee0788f48a6cddf3336713838bb",
+     "receipt_sha256": "42ffd4ea8d268319ec86e1f95ff0ab696fc47127ddfea86a0a188494271f2d11",
+     "task_id": "s2026-charts-015-dual_axis_mismatch-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "charts",
+   "edit": "Draco FY25: 5000 -> 500",
+   "file": "pairs/s2026-charts-016-log_scale_trap-easy.json",
+   "pair_id": "s2026-charts-016-log_scale_trap-easy",
+   "pair_sha256": "0ea110d72e293e0ff9df066a50c8e42ea3a741130cfa8c971aef7c9fa6ad30ae",
+   "realism": "phone_capture",
+   "subtype": "log_scale_trap",
+   "tasks": [
+    {
+     "answer": "Draco",
+     "graph_sha256": "1b7786d632a9037968f9a59c9fef96683b28a1bb5f88f6e88cc04d68c1b4e5e0",
+     "image": "images/s2026-charts-016-log_scale_trap-easy.o.png",
+     "image_sha256": "b26f2b440e29c4a7bfc60b0ae40b44750f1b2630f28c12c100366fa781ded640",
+     "receipt_sha256": "b032237c1f2cbac5453b7f8232096b09044a12401ea55ba9b7c8992d17321639",
+     "task_id": "s2026-charts-016-log_scale_trap-easy.o"
+    },
+    {
+     "answer": "Corvus",
+     "graph_sha256": "bf836b86c4f225a075e17ca3dabfa0c336cd814d8b4cab4127f7efc323f30253",
+     "image": "images/s2026-charts-016-log_scale_trap-easy.c.png",
+     "image_sha256": "508e99cd109f0385401ef3b1c7a2e8915b2beebc24d48e06eedee324cb1601ab",
+     "receipt_sha256": "46edd13181903ebf41d435ee32bbad1a99544bd860a11784ee69b310ddaf32a4",
+     "task_id": "s2026-charts-016-log_scale_trap-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "charts",
+   "edit": "delta of 'Adj B': 360 -> -360",
+   "file": "pairs/s2026-charts-017-stacked_waterfall-medium.json",
+   "pair_id": "s2026-charts-017-stacked_waterfall-medium",
+   "pair_sha256": "a487b790bb930e44f6681bcc9a42561ba494d35ce203e2ef8a6a4f10505f4ae0",
+   "realism": "clean",
+   "subtype": "stacked_waterfall",
+   "tasks": [
+    {
+     "answer": "2320",
+     "graph_sha256": "c52321769eac0222fb3da56c776d6b52d610c89144200daee4b5c9e329613209",
+     "image": "images/s2026-charts-017-stacked_waterfall-medium.o.png",
+     "image_sha256": "981276c58cb3b2e64ec5f2683223104b5d0f875cd626ef7a7cfd5b695e845eab",
+     "receipt_sha256": "2e7c792616cf74ba69b61f639d9747963946cb84732f6cb5edbe3869359572b9",
+     "task_id": "s2026-charts-017-stacked_waterfall-medium.o"
+    },
+    {
+     "answer": "1600",
+     "graph_sha256": "b51ef5382db04f58ab7695a5ac91dc1c00b5fc5f127923d70c39f15a8f31d435",
+     "image": "images/s2026-charts-017-stacked_waterfall-medium.c.png",
+     "image_sha256": "e9c7abbb18b78bfb31353c85fe2ea3400ba109b9ded2aac37757f613def8fdea",
+     "receipt_sha256": "782a4b4a1a01f7c8470256a247e28ada3d90f40f823b785ba665ffe46b134a3c",
+     "task_id": "s2026-charts-017-stacked_waterfall-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "charts",
+   "edit": "value of Pyxis: 9720 -> 9880",
+   "file": "pairs/s2026-charts-018-broken_truncated_axis-hard.json",
+   "pair_id": "s2026-charts-018-broken_truncated_axis-hard",
+   "pair_sha256": "75bfa9582cd50b6efe804f8007a2f83c3046eb4951d3cd5671265e96d625a11f",
+   "realism": "clean",
+   "subtype": "broken_truncated_axis",
+   "tasks": [
+    {
+     "answer": "230",
+     "graph_sha256": "eaba8cfe16be9f2633038ed82057a457f713857133351e29485f80c091620a57",
+     "image": "images/s2026-charts-018-broken_truncated_axis-hard.o.png",
+     "image_sha256": "a152f6cb883654fc00d8910fe26a5eb6ed5395827fdb770b7b0e0f61cdc4e895",
+     "receipt_sha256": "0f34b43321db2bc8aed85a8acf1b9e254df9cf200e198330d0622ceb2585f951",
+     "task_id": "s2026-charts-018-broken_truncated_axis-hard.o"
+    },
+    {
+     "answer": "390",
+     "graph_sha256": "bfcb5f189fca1a052e0648ba7acd32cbfa9de9ba734c19680d444d8e2879c44b",
+     "image": "images/s2026-charts-018-broken_truncated_axis-hard.c.png",
+     "image_sha256": "929bfc66acbdc393bbbf4254f1eef4f862be1e98ffb8718cad36753a707fed33",
+     "receipt_sha256": "874e499c2d9829a0f0613a9bddf702e8a2dad946749b02f26e7600e5aa808e92",
+     "task_id": "s2026-charts-018-broken_truncated_axis-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "charts",
+   "edit": "point 6 of panel Norma: 320 -> 600",
+   "file": "pairs/s2026-charts-019-small_multiples_grid-adversarial.json",
+   "pair_id": "s2026-charts-019-small_multiples_grid-adversarial",
+   "pair_sha256": "2a3dbd61f9120a8895ca789bc473dd7ffedf74a3c595e87c213382e9de31ff2b",
+   "realism": "clean",
+   "subtype": "small_multiples_grid",
+   "tasks": [
+    {
+     "answer": "Lyra",
+     "graph_sha256": "93c892c861ed6f9668ef33ede84b1e8e21527acea1490588d57b82f43c68fb4f",
+     "image": "images/s2026-charts-019-small_multiples_grid-adversarial.o.png",
+     "image_sha256": "2f8d9023c6906e17d2d49587f1592b4d6cbdf0807f886c012accacc4df345f84",
+     "receipt_sha256": "66788d87f7c79fe1f2e53d74ad2bec3923ad1f343009a0f5bd64e836c15f55ed",
+     "task_id": "s2026-charts-019-small_multiples_grid-adversarial.o"
+    },
+    {
+     "answer": "Norma",
+     "graph_sha256": "141cccb4f42b919c08dfa4f24aa155c8cb5c79070f7b414d75a90ffe7534e254",
+     "image": "images/s2026-charts-019-small_multiples_grid-adversarial.c.png",
+     "image_sha256": "68077099e9c9e0c838bfe43c311e55af143e46780dc02d0f292a2ac50edc2889",
+     "receipt_sha256": "cc2b74ac9c0685961256976ffdd59e93e0df4561b01b10e5d12ff6f6830c2d68",
+     "task_id": "s2026-charts-019-small_multiples_grid-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "charts",
+   "edit": "right-axis value of 'Series T' at Mar: 49 -> 9",
+   "file": "pairs/s2026-charts-020-dual_axis_mismatch-easy.json",
+   "pair_id": "s2026-charts-020-dual_axis_mismatch-easy",
+   "pair_sha256": "dcbbd385f7901cc9d6e3cab580b63aec86a7e84790f5bd8f1e8ac48be4018616",
+   "realism": "clean",
+   "subtype": "dual_axis_mismatch",
+   "tasks": [
+    {
+     "answer": "Series T",
+     "graph_sha256": "53c68029863edbeb48b928f55884b131cfd2f7b0b4ee583f993620b698343a9f",
+     "image": "images/s2026-charts-020-dual_axis_mismatch-easy.o.png",
+     "image_sha256": "910e9d3ceda2bb3a984d06df0466ada84b98894cb93f57f40cc5158e2b4fd4a8",
+     "receipt_sha256": "ea7193f88c7c6357f7ef14615393cf9cc577874a99e9299c0ebae8680d4df885",
+     "task_id": "s2026-charts-020-dual_axis_mismatch-easy.o"
+    },
+    {
+     "answer": "Series M",
+     "graph_sha256": "ffe228291543b0568b002a0af0e641d1ab46a8185ba52e99585e93aefe4cffe4",
+     "image": "images/s2026-charts-020-dual_axis_mismatch-easy.c.png",
+     "image_sha256": "b5d5428e56222cd3d3e8e861ca9db70d8dbc9ed3ba6b85edb483ff44effc24c5",
+     "receipt_sha256": "345e0cd8999e7ac01617b52de707831037927002ff29afc52ae98401490b4c5d",
+     "task_id": "s2026-charts-020-dual_axis_mismatch-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "charts",
+   "edit": "Cygnus FY25: 1000 -> 10000",
+   "file": "pairs/s2026-charts-021-log_scale_trap-medium.json",
+   "pair_id": "s2026-charts-021-log_scale_trap-medium",
+   "pair_sha256": "bc6bffcaa3644b263e1e72826e6a1a5bd3fd6ff796c6c68822495a004b0c1d4b",
+   "realism": "clean",
+   "subtype": "log_scale_trap",
+   "tasks": [
+    {
+     "answer": "Pavo",
+     "graph_sha256": "1a3907381853379ec2fc6ccd46ba4a5607dfa0ad2feccb38503834f87b89766f",
+     "image": "images/s2026-charts-021-log_scale_trap-medium.o.png",
+     "image_sha256": "7cbcb9343210acda35d76c491fb1a27490a6e385ce0c8b0c8e1e3bfa5e43b640",
+     "receipt_sha256": "a2acb32ab9bbdd6e57ab5e34262991071cbbed89d1a7690fd499b1f1e1342b9a",
+     "task_id": "s2026-charts-021-log_scale_trap-medium.o"
+    },
+    {
+     "answer": "Cygnus",
+     "graph_sha256": "a13cdc1b29bf8f3f52da3e3ffee990fe01b607de78f1a31c456c3ab10099b720",
+     "image": "images/s2026-charts-021-log_scale_trap-medium.c.png",
+     "image_sha256": "ff2158b23b6a68230f1197fbaf9b52a189ad5192159ec3f99b1abe9f3260fafe",
+     "receipt_sha256": "1d4272ce0e6f2d75ef7c129e7e947319274e4f78165ef1662bda721b245f5da7",
+     "task_id": "s2026-charts-021-log_scale_trap-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "charts",
+   "edit": "delta of 'Adj B': -220 -> -445",
+   "file": "pairs/s2026-charts-022-stacked_waterfall-hard.json",
+   "pair_id": "s2026-charts-022-stacked_waterfall-hard",
+   "pair_sha256": "fbfc5ddb747c3a82736e9e35d4294c7e007f5ebd64775d1b387d08567b77b69a",
+   "realism": "clean",
+   "subtype": "stacked_waterfall",
+   "tasks": [
+    {
+     "answer": "2150",
+     "graph_sha256": "a906be975c81326270367fa399a876ae5f0bbc8b4fcd0c352333fc3fd1ad6c1f",
+     "image": "images/s2026-charts-022-stacked_waterfall-hard.o.png",
+     "image_sha256": "94af0133dd01576b5e25f4989b5a758dd7af2dc67e5e1032432250d686f8aa81",
+     "receipt_sha256": "4cfae71644259bce02785cada4941c0b393b975fb9eae3105025de5ce108b7c6",
+     "task_id": "s2026-charts-022-stacked_waterfall-hard.o"
+    },
+    {
+     "answer": "1925",
+     "graph_sha256": "8a0e8fbdf4d6507e398bd89591aa69d44a03e8640e079da6fb916f2f0db6df38",
+     "image": "images/s2026-charts-022-stacked_waterfall-hard.c.png",
+     "image_sha256": "d5530988a80fb24fadde694fa5359bdd3867a75eb86ec0a44b2402ba69cc7b5c",
+     "receipt_sha256": "9a8c150c6645cf03c56755359b42ee82dfd4589c4e9b73d500669be23e2d69cd",
+     "task_id": "s2026-charts-022-stacked_waterfall-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "charts",
+   "edit": "value of Volans: 9530 -> 9690",
+   "file": "pairs/s2026-charts-023-broken_truncated_axis-adversarial.json",
+   "pair_id": "s2026-charts-023-broken_truncated_axis-adversarial",
+   "pair_sha256": "6865ea845e2b71d2f9b8fb4c9b9f19464b5c1a9dad89e243e8382cc39b1be37d",
+   "realism": "clean",
+   "subtype": "broken_truncated_axis",
+   "tasks": [
+    {
+     "answer": "370",
+     "graph_sha256": "c8a7c8ee16c1c0b28ec67377c06b3c6c67cb4ce23cb66b539f2835ba73e52266",
+     "image": "images/s2026-charts-023-broken_truncated_axis-adversarial.o.png",
+     "image_sha256": "b986614c0d48777fe9b1ea055b684f415c232c323c04de004e3ce0c6030ce2c9",
+     "receipt_sha256": "f14da198319a829e3cdcde37a7675578ff4b59f275c911a50b64e6fba8e515d8",
+     "task_id": "s2026-charts-023-broken_truncated_axis-adversarial.o"
+    },
+    {
+     "answer": "530",
+     "graph_sha256": "16dbb52f5576c6d1d771a02fbd6e96d7b6f9546cc79285e9110f0962848ca197",
+     "image": "images/s2026-charts-023-broken_truncated_axis-adversarial.c.png",
+     "image_sha256": "c1350b07eff0dcd8f796d47f9f74772c9faf45cbbbe0c2e7e3e4f19d8d67a432",
+     "receipt_sha256": "b4b5cbdf312e7d5ece0a4963f6c7f241b93c1b656638b5e01f1046a2828e9409",
+     "task_id": "s2026-charts-023-broken_truncated_axis-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "charts",
+   "edit": "point 2 of panel Lyra: 160 -> 360",
+   "file": "pairs/s2026-charts-024-small_multiples_grid-easy.json",
+   "pair_id": "s2026-charts-024-small_multiples_grid-easy",
+   "pair_sha256": "882062d9d66c0a61afa3ea620bf49508f0f579eb931ecde2605f2d458046d5b8",
+   "realism": "clean",
+   "subtype": "small_multiples_grid",
+   "tasks": [
+    {
+     "answer": "Lepus",
+     "graph_sha256": "6f9f1b829abf9c59150eeee2fb65237ac9ea6f06ead38b1793b34c84d6cb46fe",
+     "image": "images/s2026-charts-024-small_multiples_grid-easy.o.png",
+     "image_sha256": "ba5a441fac86bf48a3a2d1707ffd5c5166eca809d808a26d272151438ef03007",
+     "receipt_sha256": "356724237c3942c27f9d89ade09c411381fce3dfcf010ae743e8e57b41fe7c86",
+     "task_id": "s2026-charts-024-small_multiples_grid-easy.o"
+    },
+    {
+     "answer": "Lyra",
+     "graph_sha256": "8bf705c2fb51ac2e1e65ec1e0be2cd08d5163bde71fa2b223ebabfe3933c0129",
+     "image": "images/s2026-charts-024-small_multiples_grid-easy.c.png",
+     "image_sha256": "8a9605cb6baccc870c77d4cbf6a1648dc7e148ac755702fbcd0f8c52884826b3",
+     "receipt_sha256": "31f434d898d208b8b04299e8d509deda142080952058b904d1ab0482e3378183",
+     "task_id": "s2026-charts-024-small_multiples_grid-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "topologies",
+   "edit": "comparator of decision n1: x <= 28 -> x > 28",
+   "file": "pairs/s2026-topologies-000-conditional_flowchart-easy.json",
+   "pair_id": "s2026-topologies-000-conditional_flowchart-easy",
+   "pair_sha256": "4f1ae68effa00dd6c510cbb66c1171bf99dd63b549d5332848736ba29100fca8",
+   "realism": "clean",
+   "subtype": "conditional_flowchart",
+   "tasks": [
+    {
+     "answer": "Vega",
+     "graph_sha256": "9185c75afe301c0997a7bbdb3a5a421bb0d0030e0317a550c27589455184dd74",
+     "image": "images/s2026-topologies-000-conditional_flowchart-easy.o.png",
+     "image_sha256": "e06ad2d926eab324c7970a01f1a34b3ae48629d74740d1a313e557fdfb03219d",
+     "receipt_sha256": "37ffac35f569d40daf361c854cd6d5d7e47c476ce4fd9edada135d887412ab22",
+     "task_id": "s2026-topologies-000-conditional_flowchart-easy.o"
+    },
+    {
+     "answer": "Corvus",
+     "graph_sha256": "4b77c40c441c16614ea1f25f0e96cdc012d1ea93184d6024e9c79449ce97bbc9",
+     "image": "images/s2026-topologies-000-conditional_flowchart-easy.c.png",
+     "image_sha256": "7fe2090fef2b0d4bec38bfdba46ba798473113f4afd34f0f768e80704c394bf6",
+     "receipt_sha256": "7f80487a460d2f1f38a348a54a0093d9549c10572bf3ecc1f749fe009c067f30",
+     "task_id": "s2026-topologies-000-conditional_flowchart-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "topologies",
+   "edit": "latency of edge Lyra -> Lepus: 30 -> 80",
+   "file": "pairs/s2026-topologies-001-dag_pipeline-medium.json",
+   "pair_id": "s2026-topologies-001-dag_pipeline-medium",
+   "pair_sha256": "8a81a4654f63654752a759fd074e76b6ebdf6a1aa9b0ebd6d1dee471acaa3096",
+   "realism": "clean",
+   "subtype": "dag_pipeline",
+   "tasks": [
+    {
+     "answer": "125",
+     "graph_sha256": "3f6c1a5787dc4b5485bade8dd7b8b9057a5f9bd937c743edbe4edcfeae9f336f",
+     "image": "images/s2026-topologies-001-dag_pipeline-medium.o.png",
+     "image_sha256": "98af86b32498dc1407228aecc6e24e26ef5dae31ba6a59ced859a0b4797762af",
+     "receipt_sha256": "c0c285809af28ad42d4f9b3f0217873c604eaeff67eebd3a3b34406007c0781f",
+     "task_id": "s2026-topologies-001-dag_pipeline-medium.o"
+    },
+    {
+     "answer": "150",
+     "graph_sha256": "e6785c953ff640c4f8c0f840a2359dac479869b0fb13e8e677290ee43e7bcb5f",
+     "image": "images/s2026-topologies-001-dag_pipeline-medium.c.png",
+     "image_sha256": "a69e2c43c4324829ac9706711de5812884ed17e63c3d790d9f49c7825b6c7e48",
+     "receipt_sha256": "bde2ab70485c55a19f3d5e5b9d94ef1af3dace27a5225518d5fc8c260a8e88e7",
+     "task_id": "s2026-topologies-001-dag_pipeline-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "topologies",
+   "edit": "wire from A5 retargeted: B6 -> B7",
+   "file": "pairs/s2026-topologies-002-crossed_bus_routing-hard.json",
+   "pair_id": "s2026-topologies-002-crossed_bus_routing-hard",
+   "pair_sha256": "56d2627536e882fd9c77719f465fc54d4343b39faa4dadbc18c4e5d971835e2f",
+   "realism": "clean",
+   "subtype": "crossed_bus_routing",
+   "tasks": [
+    {
+     "answer": "B6",
+     "graph_sha256": "018e6ad0671549ee90d19af4d2871fdbc2f0882b8f9f323a6f26be9b306f1f59",
+     "image": "images/s2026-topologies-002-crossed_bus_routing-hard.o.png",
+     "image_sha256": "fdf600cb90a2d6cd3c5eedca4151e3654350fede58b5cf8df7146d8c78ac42dc",
+     "receipt_sha256": "76a2fe33db0d80d1d0f5710d30bdac81be97091ef9ace960425c1af44a866892",
+     "task_id": "s2026-topologies-002-crossed_bus_routing-hard.o"
+    },
+    {
+     "answer": "B7",
+     "graph_sha256": "bb57c39f6f5f6fa0648a7dad09995efcb216580226e012f0810c518dcc39e874",
+     "image": "images/s2026-topologies-002-crossed_bus_routing-hard.c.png",
+     "image_sha256": "748f685c416b16225eed1d30555416696e7def983d572638a298e2aad6a9e6fc",
+     "receipt_sha256": "97911814c4b24812dbe748eef9bd557738a81494998acd0eb6bd81145b9d5ad5",
+     "task_id": "s2026-topologies-002-crossed_bus_routing-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "topologies",
+   "edit": "comparator of decision n2: x <= 10 -> x > 10",
+   "file": "pairs/s2026-topologies-003-conditional_flowchart-medium.json",
+   "pair_id": "s2026-topologies-003-conditional_flowchart-medium",
+   "pair_sha256": "a806c9aa1272b572deee467741957f17e9fc6340df008dbf1e8c9715c3495100",
+   "realism": "clean",
+   "subtype": "conditional_flowchart",
+   "tasks": [
+    {
+     "answer": "Fornax",
+     "graph_sha256": "137a9eaf063e97ec4afdf86eff2c1d0ed35a2935c1efc4e16c49f71d670f1edf",
+     "image": "images/s2026-topologies-003-conditional_flowchart-medium.o.png",
+     "image_sha256": "b6b4024976f3672428ac88c8559fc03049a6123b826bb8afeb7230801193a380",
+     "receipt_sha256": "7ea1b9472bc6ca9ff2a191ee73c1ed5b895b09cfdfc816b9548018cde43952b5",
+     "task_id": "s2026-topologies-003-conditional_flowchart-medium.o"
+    },
+    {
+     "answer": "Indus",
+     "graph_sha256": "134715486a9897a0f874fdefb3960dbab89c560687c19e900086e6efb35661d2",
+     "image": "images/s2026-topologies-003-conditional_flowchart-medium.c.png",
+     "image_sha256": "d45d084d6a54d3834a6d1992db0997cb913f7baa48bd2ebf3b3be1d4cbc2078f",
+     "receipt_sha256": "b31ba632bfe61092c4104263e5e7cbeebcfd7d6a5c6a69d5d6152dfdfadde0c7",
+     "task_id": "s2026-topologies-003-conditional_flowchart-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "topologies",
+   "edit": "latency of edge SRC -> Fornax: 18 -> 53",
+   "file": "pairs/s2026-topologies-004-dag_pipeline-hard.json",
+   "pair_id": "s2026-topologies-004-dag_pipeline-hard",
+   "pair_sha256": "2d085e2562632d910fad98dbed88ff1a870c2c0c0ae616bb6d5ec479df465be5",
+   "realism": "scan_print",
+   "subtype": "dag_pipeline",
+   "tasks": [
+    {
+     "answer": "121",
+     "graph_sha256": "5f2ff3683abe478651b13c718d204d0cfa632d64ef3c4b770a64b3cc28cd3365",
+     "image": "images/s2026-topologies-004-dag_pipeline-hard.o.png",
+     "image_sha256": "6649b9580470c515747a78cb3fcc90922bccc2fcff4f7c7b905b438a7ba555c7",
+     "receipt_sha256": "830d7f4f9f688f3d812ec64d2c270f6495754d538b88e5231e17a06b90db9c3c",
+     "task_id": "s2026-topologies-004-dag_pipeline-hard.o"
+    },
+    {
+     "answer": "123",
+     "graph_sha256": "27b871b7b7f3eb125c545e052aebf3bd7a9e11f6ee2f361aba04bff89eb754f5",
+     "image": "images/s2026-topologies-004-dag_pipeline-hard.c.png",
+     "image_sha256": "c00b4264aebf8a9716202ccdb1d78c1e50d9d8e50e600caf4525d8a9129cc90d",
+     "receipt_sha256": "6b1b9c92058d8f13356ba720f13c1a55e510387c9ef94019fb5d53faf44c03cd",
+     "task_id": "s2026-topologies-004-dag_pipeline-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "topologies",
+   "edit": "wire from A5 retargeted: B11 -> B7",
+   "file": "pairs/s2026-topologies-005-crossed_bus_routing-adversarial.json",
+   "pair_id": "s2026-topologies-005-crossed_bus_routing-adversarial",
+   "pair_sha256": "78b4e79b3f12afbf78fb1c9c02ce97d7f5f758faaee4fb39370a0dffbb2c0163",
+   "realism": "phone_capture",
+   "subtype": "crossed_bus_routing",
+   "tasks": [
+    {
+     "answer": "B11",
+     "graph_sha256": "a5264f37a58e26dfba904fc500b0cdce698f775af4c32f77cb82a538fc8d91d9",
+     "image": "images/s2026-topologies-005-crossed_bus_routing-adversarial.o.png",
+     "image_sha256": "706a01ec9e66f7f130b73cb5e5434aa18a66515da420f2d95d8af1182c6c9343",
+     "receipt_sha256": "851eb6ce7cae3bbe01f2d574fef49b22a21fac045d0ca394ece0959e8e8b796e",
+     "task_id": "s2026-topologies-005-crossed_bus_routing-adversarial.o"
+    },
+    {
+     "answer": "B7",
+     "graph_sha256": "44d7b7b7e3368ddb99bf046f8db23bced8211ff03ce029618c23c63ce4f89208",
+     "image": "images/s2026-topologies-005-crossed_bus_routing-adversarial.c.png",
+     "image_sha256": "4fd83ee6062f36b88da8aa2386b34add21cf12f583bd555d749771112879cb6f",
+     "receipt_sha256": "13504190bdfd3d056472ef2ec5b8b6650ce57bea262895cfeea6f79fb0ce61ee",
+     "task_id": "s2026-topologies-005-crossed_bus_routing-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "topologies",
+   "edit": "comparator of decision n5: x < 64 -> x >= 64",
+   "file": "pairs/s2026-topologies-006-conditional_flowchart-hard.json",
+   "pair_id": "s2026-topologies-006-conditional_flowchart-hard",
+   "pair_sha256": "d807817193818a7d7d1d45cf5f87cfe99d113c62b3da40d3dfe2952ec3836596",
+   "realism": "glare_jpeg",
+   "subtype": "conditional_flowchart",
+   "tasks": [
+    {
+     "answer": "Mensa",
+     "graph_sha256": "d5c51c93fd6ebc64c13ac4bfe4a1d5ad062faaafe00675f2e45f914ebd36a728",
+     "image": "images/s2026-topologies-006-conditional_flowchart-hard.o.png",
+     "image_sha256": "9cf93b999bdcf08ab5607c37f1dedafe8cf5c9df6b40c42b73824ce4ec8595ab",
+     "receipt_sha256": "960a1bb095ba72842f288704288c027e637ea1a57b2cad8e56a4fcb359e5b685",
+     "task_id": "s2026-topologies-006-conditional_flowchart-hard.o"
+    },
+    {
+     "answer": "Cygnus",
+     "graph_sha256": "f66ac083ea26d4b6f6df134c24993d6f38455f4f61edef2ffefe9be1f1f80ea3",
+     "image": "images/s2026-topologies-006-conditional_flowchart-hard.c.png",
+     "image_sha256": "c9691049ea68394dedb2259b5d82c3e9cef39563012476b39a291f37d86d4214",
+     "receipt_sha256": "f6ed713b9a6baceb88fd89bd78a5559d9e636c3a815e56fa3c9c2ee4ad2daa11",
+     "task_id": "s2026-topologies-006-conditional_flowchart-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "topologies",
+   "edit": "latency of edge Mensa -> Carina: 17 -> 67",
+   "file": "pairs/s2026-topologies-007-dag_pipeline-adversarial.json",
+   "pair_id": "s2026-topologies-007-dag_pipeline-adversarial",
+   "pair_sha256": "2cb4a956c824574454cf9dcf7602261b88ed1778f796fc2a8e1d21ce29d240b4",
+   "realism": "scan_print",
+   "subtype": "dag_pipeline",
+   "tasks": [
+    {
+     "answer": "237",
+     "graph_sha256": "0852734db444f37cb6a2d87d06e3f76bbb0cc598b9e1fd3bd463930ba4d41b83",
+     "image": "images/s2026-topologies-007-dag_pipeline-adversarial.o.png",
+     "image_sha256": "131196f589a32ec7c41e546f9018c465e4d54e1ba4815b830abdd48a38858e70",
+     "receipt_sha256": "a36fd8dd7719304795d88b1a2e61d6d6c00bac5a273ea8399880dec5b8ac2a13",
+     "task_id": "s2026-topologies-007-dag_pipeline-adversarial.o"
+    },
+    {
+     "answer": "241",
+     "graph_sha256": "8709b7ce1b0bc911906789303fb8991d0628b82cfed309459d106608f960dfe8",
+     "image": "images/s2026-topologies-007-dag_pipeline-adversarial.c.png",
+     "image_sha256": "ad8e8c4fd7b05411e83e62f6f13e1871346d43977fcc2c7a81198001982b8de1",
+     "receipt_sha256": "fadb39fbe1660dac5161f5418308ad4941c18a8be15efc4ca4b740823795e57e",
+     "task_id": "s2026-topologies-007-dag_pipeline-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "topologies",
+   "edit": "wire from A4 retargeted: B6 -> B2",
+   "file": "pairs/s2026-topologies-008-crossed_bus_routing-easy.json",
+   "pair_id": "s2026-topologies-008-crossed_bus_routing-easy",
+   "pair_sha256": "6f78f91dafc2372c36ea2edf3436d1070ddb996d453f39932a880c6748c74bd6",
+   "realism": "glare_jpeg",
+   "subtype": "crossed_bus_routing",
+   "tasks": [
+    {
+     "answer": "B6",
+     "graph_sha256": "c3b60a52abb460a806f7d5df51cf2335585951be4375055e5d5e8de58dee6d79",
+     "image": "images/s2026-topologies-008-crossed_bus_routing-easy.o.png",
+     "image_sha256": "a82132d60b3db371beadb844294725c6be67191b864637fffb7a3e829cf30a66",
+     "receipt_sha256": "4420c556ec11cbe022338c03efb81ece58661a1e8d59ea43c2e8f0cd197ee052",
+     "task_id": "s2026-topologies-008-crossed_bus_routing-easy.o"
+    },
+    {
+     "answer": "B2",
+     "graph_sha256": "71e477f57e8e8b5f610a6456c4a8d9fe938302ed885a36b19bf06785d85ef758",
+     "image": "images/s2026-topologies-008-crossed_bus_routing-easy.c.png",
+     "image_sha256": "c851228bb9c814760642307f608ccdbba5979a12a5f6857f14732f88def8f2bb",
+     "receipt_sha256": "0f978c14cd878d22f9ba910452d99b5547f63713e84423e77a8ad633cf359395",
+     "task_id": "s2026-topologies-008-crossed_bus_routing-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "topologies",
+   "edit": "comparator of decision n1: x < 36 -> x >= 36",
+   "file": "pairs/s2026-topologies-009-conditional_flowchart-adversarial.json",
+   "pair_id": "s2026-topologies-009-conditional_flowchart-adversarial",
+   "pair_sha256": "61c8b945afc0c506e34bf12cff96f523bf2ed7a39e51d140d5ae345eab93861f",
+   "realism": "scan_print",
+   "subtype": "conditional_flowchart",
+   "tasks": [
+    {
+     "answer": "Draco",
+     "graph_sha256": "51efcfa6d53d0d215a91534bce41432d712c0f9af72f3952b93a4b66deebc103",
+     "image": "images/s2026-topologies-009-conditional_flowchart-adversarial.o.png",
+     "image_sha256": "3ae6381e5c6e4e8c9a18b585d6ad1bac32fa8874fd8a36030a2aa5bb738d9336",
+     "receipt_sha256": "073fafd515552de526a0c7d8bdf00ccd43229ab0d0a590d60ed3c06901e7f630",
+     "task_id": "s2026-topologies-009-conditional_flowchart-adversarial.o"
+    },
+    {
+     "answer": "Volans",
+     "graph_sha256": "1c881da9bcd82e5d4440d4e5581fd305fdf06808025dac85c3ccbfc005fc6524",
+     "image": "images/s2026-topologies-009-conditional_flowchart-adversarial.c.png",
+     "image_sha256": "838ce39c1d1a2eb525bf80c669eaea734bed75831e01e39d9fe0947dc78f8165",
+     "receipt_sha256": "a85e59420976134e111557d6df612122af8ace26774153df6adf0be4f28760ad",
+     "task_id": "s2026-topologies-009-conditional_flowchart-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "topologies",
+   "edit": "latency of edge Carina -> SINK: 30 -> 80",
+   "file": "pairs/s2026-topologies-010-dag_pipeline-easy.json",
+   "pair_id": "s2026-topologies-010-dag_pipeline-easy",
+   "pair_sha256": "6cdfde90a621cd03eb882b467d1f9307c5778b823f4133df9d1227c659c5db18",
+   "realism": "glare_jpeg",
+   "subtype": "dag_pipeline",
+   "tasks": [
+    {
+     "answer": "130",
+     "graph_sha256": "b6eff9c51380eb2c0c4c1a24d26b3ac613a49de62fffa66abfb2815c87357428",
+     "image": "images/s2026-topologies-010-dag_pipeline-easy.o.png",
+     "image_sha256": "b188e12dc99c3ce8639be063df286ee700847ab140cf9ee5dd5cf0486f0fd4ac",
+     "receipt_sha256": "e5dd286787e741780fa0cc7c076962d463390b8667f07e0a4f4b554cd71ae4d0",
+     "task_id": "s2026-topologies-010-dag_pipeline-easy.o"
+    },
+    {
+     "answer": "165",
+     "graph_sha256": "2d4bf44669e358ac86243c89fdb64a373708b61ee0e2ad33154265f18a58afe8",
+     "image": "images/s2026-topologies-010-dag_pipeline-easy.c.png",
+     "image_sha256": "16e2bab21324ab6595d33b78fbb662411ec4a6dc046f5c3e33b179ad59fac4b9",
+     "receipt_sha256": "cb9e7053432ef2cae8e68eac417ef4473b27dfa6b8fe3df610802748abddab2d",
+     "task_id": "s2026-topologies-010-dag_pipeline-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "topologies",
+   "edit": "wire from A3 retargeted: B4 -> B6",
+   "file": "pairs/s2026-topologies-011-crossed_bus_routing-medium.json",
+   "pair_id": "s2026-topologies-011-crossed_bus_routing-medium",
+   "pair_sha256": "6ef150eb158b81081cf6281786ac7c0831300c31782f7f8c717f3a383964eeef",
+   "realism": "scan_print",
+   "subtype": "crossed_bus_routing",
+   "tasks": [
+    {
+     "answer": "B4",
+     "graph_sha256": "a013e0dca9f198e47ec7e54cbedf27df935c3328708892a107f178d198730a16",
+     "image": "images/s2026-topologies-011-crossed_bus_routing-medium.o.png",
+     "image_sha256": "c2e95d7197d332ca35d2b47e7e2176daf8939e2ced3601893c840b03eb3eed34",
+     "receipt_sha256": "5d2298e1b24aa5fdf3caaa0f28d35c180914341546cb508f9bced78ebda93d6a",
+     "task_id": "s2026-topologies-011-crossed_bus_routing-medium.o"
+    },
+    {
+     "answer": "B6",
+     "graph_sha256": "d6736f868deb389c70bb093797a02ba1ecd2ee4719e937cafa740f11b1f3e3c2",
+     "image": "images/s2026-topologies-011-crossed_bus_routing-medium.c.png",
+     "image_sha256": "8d97d494a68fd9576833cbb52014550e50db0ad5724b546d351a51f58bca871f",
+     "receipt_sha256": "f853978c611c820e27da26fa2bd5a3cd9a9c8089a80eecc3abbf863d3444da0d",
+     "task_id": "s2026-topologies-011-crossed_bus_routing-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "topologies",
+   "edit": "comparator of decision n0: x <= 39 -> x > 39",
+   "file": "pairs/s2026-topologies-012-conditional_flowchart-easy.json",
+   "pair_id": "s2026-topologies-012-conditional_flowchart-easy",
+   "pair_sha256": "405fc023e451208c4128180feaa3d75fdd8a5320303bba820ca67b4404168659",
+   "realism": "clean",
+   "subtype": "conditional_flowchart",
+   "tasks": [
+    {
+     "answer": "Fornax",
+     "graph_sha256": "78ce906d0b7ca7ac7f9d984e567afcd5dc6954a1abb54a4952d81800114cc781",
+     "image": "images/s2026-topologies-012-conditional_flowchart-easy.o.png",
+     "image_sha256": "573dc65a14fbdaf589f28157deb382ac238e1427f00f2793c1175f99bd9d9951",
+     "receipt_sha256": "935e5531ccca58b592132df55afc3dc5af01db979a5ab39784c7f0dffeb7013e",
+     "task_id": "s2026-topologies-012-conditional_flowchart-easy.o"
+    },
+    {
+     "answer": "Carina",
+     "graph_sha256": "b90741975a9ae998deddad57974e58032fc9098e1e0188de77e5d5ba4a13e9c9",
+     "image": "images/s2026-topologies-012-conditional_flowchart-easy.c.png",
+     "image_sha256": "0727721069e02e1609852dc2016b9a1ed68ebfbc40c5ee109a1ed1b81ee3895b",
+     "receipt_sha256": "f1396d2c0f728c7b1aa3d5a2c2ce99971a1e284842411262ab6af78e89415ca4",
+     "task_id": "s2026-topologies-012-conditional_flowchart-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "topologies",
+   "edit": "latency of edge Norma -> SINK: 70 -> 120",
+   "file": "pairs/s2026-topologies-013-dag_pipeline-medium.json",
+   "pair_id": "s2026-topologies-013-dag_pipeline-medium",
+   "pair_sha256": "d0df94208a8ef27201568cf594787bd004c7470c76d7738fac4a5adcb283a6a6",
+   "realism": "clean",
+   "subtype": "dag_pipeline",
+   "tasks": [
+    {
+     "answer": "230",
+     "graph_sha256": "3190689eb1d0b5b7e852d6f7e9b821ebfff4980a5dd4703cc8928656f11af390",
+     "image": "images/s2026-topologies-013-dag_pipeline-medium.o.png",
+     "image_sha256": "53cc4e6802392edc62a314f81105c9b090c863e2e005e29c60b47a9f83fd25fa",
+     "receipt_sha256": "398699356d5c90755d88fab928203164adbc07f946963fcfc6b1ba7c47ba3c63",
+     "task_id": "s2026-topologies-013-dag_pipeline-medium.o"
+    },
+    {
+     "answer": "270",
+     "graph_sha256": "2bfa9730f67b79dd6ef8df97502e004318315ae30d568f50051ea29c2731eaad",
+     "image": "images/s2026-topologies-013-dag_pipeline-medium.c.png",
+     "image_sha256": "fb3dfcd4acca9c9e9f28272fbb5f3ff42537d36d959bc473558c250d3a8abb8c",
+     "receipt_sha256": "98caa41dc501288513633e7ab6a83abcbad41d8e52afce651eafc86b50fceaa9",
+     "task_id": "s2026-topologies-013-dag_pipeline-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "topologies",
+   "edit": "wire from A7 retargeted: B4 -> B1",
+   "file": "pairs/s2026-topologies-014-crossed_bus_routing-hard.json",
+   "pair_id": "s2026-topologies-014-crossed_bus_routing-hard",
+   "pair_sha256": "64e42b4a4fa7f20d83c65538f5da6f3c5d453fd24c5155c1be69e2200e3f4f49",
+   "realism": "phone_capture",
+   "subtype": "crossed_bus_routing",
+   "tasks": [
+    {
+     "answer": "B4",
+     "graph_sha256": "57925ba4a1d48b425e7db01240196c0182ba750e2a0e58e869bace9d7aca2208",
+     "image": "images/s2026-topologies-014-crossed_bus_routing-hard.o.png",
+     "image_sha256": "79414064eb7f397c2dec0c48f78f5d86ac72568e1a0cdc23fa536c68dcc52ff2",
+     "receipt_sha256": "663553a49dfc34855b5c37a0b784b8c6e4d2a341b2f0cdcc7394366266594c51",
+     "task_id": "s2026-topologies-014-crossed_bus_routing-hard.o"
+    },
+    {
+     "answer": "B1",
+     "graph_sha256": "6e8b531bde0fc3d84cce07a5a589f8f02bbc122823593d230854d356de27a38c",
+     "image": "images/s2026-topologies-014-crossed_bus_routing-hard.c.png",
+     "image_sha256": "469fc5f8da6208f19f18b4345fb775b3a26805d30cfddaf3b5da582b2ea75d34",
+     "receipt_sha256": "a2dbd6e5ac6d5889f146a660ca379c84b23d8b9f224dbc5dbb2b693c478234ab",
+     "task_id": "s2026-topologies-014-crossed_bus_routing-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "topologies",
+   "edit": "comparator of decision n0: x <= 80 -> x > 80",
+   "file": "pairs/s2026-topologies-015-conditional_flowchart-medium.json",
+   "pair_id": "s2026-topologies-015-conditional_flowchart-medium",
+   "pair_sha256": "1ad2a93fd4540c712283f8e4c954ed492095b37ee8bc2a5835be7fadfecb7d57",
+   "realism": "glare_jpeg",
+   "subtype": "conditional_flowchart",
+   "tasks": [
+    {
+     "answer": "Norma",
+     "graph_sha256": "425ba50da8a9253b151ee058ccdf57cdd23c04fc1c3e4cf29790f2e5579a58b4",
+     "image": "images/s2026-topologies-015-conditional_flowchart-medium.o.png",
+     "image_sha256": "d1e1e371bb1087387d40b0d5e6c19288e4a8592080e3960d08adf679a09fab86",
+     "receipt_sha256": "e6a507801dbbff73c583278fc19fc7569bd1e8a71db7e489a676d41ad3c7e4bf",
+     "task_id": "s2026-topologies-015-conditional_flowchart-medium.o"
+    },
+    {
+     "answer": "Orion",
+     "graph_sha256": "db46fa908d56f71d2a2cdf9828db8cef19dce9e0034336b2c9f9ec29aa096709",
+     "image": "images/s2026-topologies-015-conditional_flowchart-medium.c.png",
+     "image_sha256": "b0fc04ea37a77a507afd4cec2e86551e0c0062bc62a8213a00f47654c5f0a82b",
+     "receipt_sha256": "f30be42054611257d9f4d7173be8a02fc351f8d8e58d36326c889db99bb5a818",
+     "task_id": "s2026-topologies-015-conditional_flowchart-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "topologies",
+   "edit": "latency of edge Norma -> SINK: 25 -> 75",
+   "file": "pairs/s2026-topologies-016-dag_pipeline-hard.json",
+   "pair_id": "s2026-topologies-016-dag_pipeline-hard",
+   "pair_sha256": "791c74f8f2dabfd7faea5ce8c6660acf54842b8f4794c1030d86393dec379a6e",
+   "realism": "clean",
+   "subtype": "dag_pipeline",
+   "tasks": [
+    {
+     "answer": "132",
+     "graph_sha256": "70d596e428576f15af200123839561233cb9c085c0fe3fb9881c7faae97a613e",
+     "image": "images/s2026-topologies-016-dag_pipeline-hard.o.png",
+     "image_sha256": "89801f6badc6b27e0d540b71cffe4d2045f5bfa1f6305f1ef0709697a7fefd4a",
+     "receipt_sha256": "ba95d1e5f99b11e87bb4756d084b9366f0be6e46066d40f9d7067c57248798c1",
+     "task_id": "s2026-topologies-016-dag_pipeline-hard.o"
+    },
+    {
+     "answer": "157",
+     "graph_sha256": "530e88758ff12cc984952a6e6a1dbb22654e643ff36da9cd60f4c1a7df159b4c",
+     "image": "images/s2026-topologies-016-dag_pipeline-hard.c.png",
+     "image_sha256": "3474f929838a22cf1db25a02c560755330a2315ce927dbd9f1d8282746f7c190",
+     "receipt_sha256": "d103fbed7c067691f9cd935bdf6d56aab44b16c31481c3377bb81c7a5141efde",
+     "task_id": "s2026-topologies-016-dag_pipeline-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "topologies",
+   "edit": "wire from A9 retargeted: B2 -> B11",
+   "file": "pairs/s2026-topologies-017-crossed_bus_routing-adversarial.json",
+   "pair_id": "s2026-topologies-017-crossed_bus_routing-adversarial",
+   "pair_sha256": "ba5e38666e7d94884b4d7ac8eac5180936229f1cb4c22092ca77a59b0e5a9802",
+   "realism": "clean",
+   "subtype": "crossed_bus_routing",
+   "tasks": [
+    {
+     "answer": "B2",
+     "graph_sha256": "7a1062396ec175f83694cad9ec0a62f89bf292ac2d69f189182efe59099d38b0",
+     "image": "images/s2026-topologies-017-crossed_bus_routing-adversarial.o.png",
+     "image_sha256": "218f76151076270d9cfd6d2d964bb88f97f16a9a407279653537303f82b090ab",
+     "receipt_sha256": "cde89d2bdf34716f4460e18fd751d887526cf64f4d5c50b396cadd9af667360b",
+     "task_id": "s2026-topologies-017-crossed_bus_routing-adversarial.o"
+    },
+    {
+     "answer": "B11",
+     "graph_sha256": "46c1b11a48d195ec74a0c703131d2e588eaac09df63ad049bf7f772347ede29a",
+     "image": "images/s2026-topologies-017-crossed_bus_routing-adversarial.c.png",
+     "image_sha256": "04c5287b0659a0d9b77e75a3289ef508a5f6fc8ff8cd69af92fc6ae8941c2332",
+     "receipt_sha256": "fcc53313c53c517fa55e6529ec1a2877b04bbe8da9c219799b83159f7c762b59",
+     "task_id": "s2026-topologies-017-crossed_bus_routing-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "topologies",
+   "edit": "comparator of decision n0: x >= 63 -> x < 63",
+   "file": "pairs/s2026-topologies-018-conditional_flowchart-hard.json",
+   "pair_id": "s2026-topologies-018-conditional_flowchart-hard",
+   "pair_sha256": "ae0f7f44e89e7cd5ba9cbc9ac23b76083673eb68c07fbe847bba0b3627c05e24",
+   "realism": "clean",
+   "subtype": "conditional_flowchart",
+   "tasks": [
+    {
+     "answer": "Lepus",
+     "graph_sha256": "73a229342e4e3ea0e5db40f6455813f188774f081ed75128c89598a49fd56b98",
+     "image": "images/s2026-topologies-018-conditional_flowchart-hard.o.png",
+     "image_sha256": "efe7a887fa6531a31c370f996429103018c43bf87123f1a4e64828df99c50ed3",
+     "receipt_sha256": "2659e9f193620fbaa8670663e4d3eb4a4042c28ac2cb82736f8da68df5be97da",
+     "task_id": "s2026-topologies-018-conditional_flowchart-hard.o"
+    },
+    {
+     "answer": "Volans",
+     "graph_sha256": "6a7447a045f11581aa74919540225aea5e75e15fae9a4f14637ef9ad157baeab",
+     "image": "images/s2026-topologies-018-conditional_flowchart-hard.c.png",
+     "image_sha256": "c74b58919966c79fc8a75f8fee433a9f2d74a9fb173c1842a809c7505fe9dc74",
+     "receipt_sha256": "86068745116ad99c1aebee11994b55fa89bc4f1a19ef62ce30538eef1bcc67c5",
+     "task_id": "s2026-topologies-018-conditional_flowchart-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "topologies",
+   "edit": "latency of edge Pyxis -> Mensa: 8 -> 58",
+   "file": "pairs/s2026-topologies-019-dag_pipeline-adversarial.json",
+   "pair_id": "s2026-topologies-019-dag_pipeline-adversarial",
+   "pair_sha256": "3fcbd31b1e16c8be838af3997028b5c63bd5adf12c9e12a2484dac3717738b54",
+   "realism": "clean",
+   "subtype": "dag_pipeline",
+   "tasks": [
+    {
+     "answer": "108",
+     "graph_sha256": "b4ecba4284cdb000593a9c043255cf78dbcf06c0253e0defb69c2e225ca5bdc3",
+     "image": "images/s2026-topologies-019-dag_pipeline-adversarial.o.png",
+     "image_sha256": "ae93774f6dc567f194cfde345fe0ceb98f2edcfb651da78ffc11b15cefd6931a",
+     "receipt_sha256": "ba61f8ecd5732d52c7a700a1be576f5ed93b9094b0199a0ed9f2b9e00b8192e4",
+     "task_id": "s2026-topologies-019-dag_pipeline-adversarial.o"
+    },
+    {
+     "answer": "158",
+     "graph_sha256": "62b1ffcddb394309321e5e630ee907b50ea2a140a066173a4cffd4d7ed3d451c",
+     "image": "images/s2026-topologies-019-dag_pipeline-adversarial.c.png",
+     "image_sha256": "cdbc0bafe03dc32611eae610e93e6345264f7fa6806129093edde1dccf2f6276",
+     "receipt_sha256": "fee6b9671852dbc1af89da53615aa1b2a2fd4a756986fd25810ba1cd3c93d1a9",
+     "task_id": "s2026-topologies-019-dag_pipeline-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "topologies",
+   "edit": "wire from A2 retargeted: B1 -> B2",
+   "file": "pairs/s2026-topologies-020-crossed_bus_routing-easy.json",
+   "pair_id": "s2026-topologies-020-crossed_bus_routing-easy",
+   "pair_sha256": "8f4ee71b632a5fa64b9e79b8e79e6f5d3611b24deb6fa7f7fcda010c635359b9",
+   "realism": "phone_capture",
+   "subtype": "crossed_bus_routing",
+   "tasks": [
+    {
+     "answer": "B1",
+     "graph_sha256": "f7be6d5bbdc9bedd369da30835849188e95c9a5cb4b668e41153eb80d2fea624",
+     "image": "images/s2026-topologies-020-crossed_bus_routing-easy.o.png",
+     "image_sha256": "09128ecadf159175af5ba073edbb7b2426b0a351dc7b55bae63c0001beb1b1de",
+     "receipt_sha256": "3a5acf5a7511445d909260cb290171f8fac10afcc9d0798a6038f1bd96173f71",
+     "task_id": "s2026-topologies-020-crossed_bus_routing-easy.o"
+    },
+    {
+     "answer": "B2",
+     "graph_sha256": "e391ad948c3c6f00a633e5a3b2a2514828372f2a3fca7e6229f7be545fe72539",
+     "image": "images/s2026-topologies-020-crossed_bus_routing-easy.c.png",
+     "image_sha256": "c5f0628308ddc448fce172db6c1786e24e97de65f2833a03b45c36fd8800622a",
+     "receipt_sha256": "edd8220fc614860ad3b23049f635c25db95c10a3098450a564d6b9e83ecd4c8c",
+     "task_id": "s2026-topologies-020-crossed_bus_routing-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "topologies",
+   "edit": "comparator of decision n2: x >= 72 -> x < 72",
+   "file": "pairs/s2026-topologies-021-conditional_flowchart-adversarial.json",
+   "pair_id": "s2026-topologies-021-conditional_flowchart-adversarial",
+   "pair_sha256": "cf08f18419dce7dc9970842be1093f62c6eb0e7b701f91c452b71e179ad1ffbd",
+   "realism": "clean",
+   "subtype": "conditional_flowchart",
+   "tasks": [
+    {
+     "answer": "Indus",
+     "graph_sha256": "11da804d84ccda7070ec4edccf8bb2b159dac3dc197b891078e91e700529df67",
+     "image": "images/s2026-topologies-021-conditional_flowchart-adversarial.o.png",
+     "image_sha256": "32c19a66f426fd0561744d337a9ab76fc3614ea2b7cdca76342df2e54f487d55",
+     "receipt_sha256": "80be10e1094148d7a56c1c2445348355155c0fb825db9a114067d8e4fd79a363",
+     "task_id": "s2026-topologies-021-conditional_flowchart-adversarial.o"
+    },
+    {
+     "answer": "Cygnus",
+     "graph_sha256": "e445b506ff5aa90ca572fe365baeafffe54018dbf5198d762384fbebd54ce678",
+     "image": "images/s2026-topologies-021-conditional_flowchart-adversarial.c.png",
+     "image_sha256": "44bd7ebef6ed79fe0342d40ba9d7332a3671c639b487dc1da152502d00decb3c",
+     "receipt_sha256": "a00c8910dc020513e5bccd85b8dfa31be71957e5912315dc19139ebad0d45457",
+     "task_id": "s2026-topologies-021-conditional_flowchart-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "topologies",
+   "edit": "latency of edge Pyxis -> Pavo: 10 -> 60",
+   "file": "pairs/s2026-topologies-022-dag_pipeline-easy.json",
+   "pair_id": "s2026-topologies-022-dag_pipeline-easy",
+   "pair_sha256": "74bc028595ee5121e81523f646cb8633edd47be2815b48449d9ff08135ae279b",
+   "realism": "glare_jpeg",
+   "subtype": "dag_pipeline",
+   "tasks": [
+    {
+     "answer": "105",
+     "graph_sha256": "58af99bcea2385cfbaf627e707ed169880c31fef37c053f5615590e50731551a",
+     "image": "images/s2026-topologies-022-dag_pipeline-easy.o.png",
+     "image_sha256": "841ec0fefb7c5c030b6582ee784945ee0cb37f4d42ff7bafe3f1459217c89875",
+     "receipt_sha256": "958e4946cf141c9d374e801a95a4c89f7b1d5194afe6a4a1e2f9b57c8d94efae",
+     "task_id": "s2026-topologies-022-dag_pipeline-easy.o"
+    },
+    {
+     "answer": "155",
+     "graph_sha256": "8e7af47a236893c1a700c0e149e93c4ca608b669c4d74d06531d694594ac8b53",
+     "image": "images/s2026-topologies-022-dag_pipeline-easy.c.png",
+     "image_sha256": "d3f1318437248f21b1570a033cc183d968442fba2b851a8885cf24344dc996b8",
+     "receipt_sha256": "3588dadc4fb06526386acb8b9a03dff6d43a697f8104926b84ac44c37cd087ad",
+     "task_id": "s2026-topologies-022-dag_pipeline-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "topologies",
+   "edit": "wire from A4 retargeted: B7 -> B4",
+   "file": "pairs/s2026-topologies-023-crossed_bus_routing-medium.json",
+   "pair_id": "s2026-topologies-023-crossed_bus_routing-medium",
+   "pair_sha256": "8862fc575ef0ba0fbf07d5eda57f04fd7091e9c672d9a20912b092053b056a71",
+   "realism": "scan_print",
+   "subtype": "crossed_bus_routing",
+   "tasks": [
+    {
+     "answer": "B7",
+     "graph_sha256": "eee88e3ee6c3d3bc8abc30190c7ad8e3a3bcf287638040cc5e0e78c7ee3119f7",
+     "image": "images/s2026-topologies-023-crossed_bus_routing-medium.o.png",
+     "image_sha256": "14a7ed01d45978091d6060d9891f265e91695c87628b3c294b3c1d21ea91d386",
+     "receipt_sha256": "11c74dee6311be6e36139b634ce2f3f4733d778aeba8a5f9cce273633def501e",
+     "task_id": "s2026-topologies-023-crossed_bus_routing-medium.o"
+    },
+    {
+     "answer": "B4",
+     "graph_sha256": "69513c6d6188685c4690328337c4f9bd2276963cb5ad204aa714ed6225d17c67",
+     "image": "images/s2026-topologies-023-crossed_bus_routing-medium.c.png",
+     "image_sha256": "d4c09fdcd1b85adbde20367570958459f47bd9ff47295c7388d986835de726cb",
+     "receipt_sha256": "251d73969578b631ec2f201e519286a142a79e2627552db706b24e6337e46001",
+     "task_id": "s2026-topologies-023-crossed_bus_routing-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "topologies",
+   "edit": "comparator of decision n1: x <= 40 -> x > 40",
+   "file": "pairs/s2026-topologies-024-conditional_flowchart-easy.json",
+   "pair_id": "s2026-topologies-024-conditional_flowchart-easy",
+   "pair_sha256": "e5b08d98dedd55989439a327b2b25d44f31d9c66f46f2ae8ffbecf982343b70c",
+   "realism": "phone_capture",
+   "subtype": "conditional_flowchart",
+   "tasks": [
+    {
+     "answer": "Hydra",
+     "graph_sha256": "f5f42eb2447b8c5a3e282e6ed506c71c993d804051b6d9dadeca4e2a9c7d425f",
+     "image": "images/s2026-topologies-024-conditional_flowchart-easy.o.png",
+     "image_sha256": "90fbf30c258436a0dca15dc9afbc1af79e49491f39605c46111af3aa66ebe691",
+     "receipt_sha256": "afe1bf00b01bd34fc5b96da3b376c9b5cc4fe5b2844ef888d454d4bea2dde5be",
+     "task_id": "s2026-topologies-024-conditional_flowchart-easy.o"
+    },
+    {
+     "answer": "Volans",
+     "graph_sha256": "8d3a73d83669157a76d1b1f1506c445bf6f5378eb8ed32d278ca5a36d27967f0",
+     "image": "images/s2026-topologies-024-conditional_flowchart-easy.c.png",
+     "image_sha256": "7a90a2986e7fe019d62a3f4a5efce8300f301fbb506e2da5c09f632f7509869f",
+     "receipt_sha256": "5714eef1ef14666b4482e366ea948dbfcbf84c11ab57fe41da4db01d524a74de",
+     "task_id": "s2026-topologies-024-conditional_flowchart-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "toggle 'Manage keys' for role 'Contractor': OFF -> ON",
+   "file": "pairs/s2026-enterprise_ui-000-rbac_permission_matrix-easy.json",
+   "pair_id": "s2026-enterprise_ui-000-rbac_permission_matrix-easy",
+   "pair_sha256": "48c0986efa47be2e7d9454b6865b9dd2ca4e164eea296feb5b7cf1b6753a14f3",
+   "realism": "clean",
+   "subtype": "rbac_permission_matrix",
+   "tasks": [
+    {
+     "answer": "no",
+     "graph_sha256": "03d691bd14007ff116a89f7d04ddb649f1ed6b75350ad67b4d389fbf29e22d1f",
+     "image": "images/s2026-enterprise_ui-000-rbac_permission_matrix-easy.o.png",
+     "image_sha256": "3c7b557273c531054e1624c79218a7ebf53d3007da6fe40e5dfbf3fc2e5811c9",
+     "receipt_sha256": "b4fee045b4d8646a7d4aa010bd915102eea7ce6fdbdc086a1178455d7a0a44a1",
+     "task_id": "s2026-enterprise_ui-000-rbac_permission_matrix-easy.o"
+    },
+    {
+     "answer": "yes",
+     "graph_sha256": "d783e66d28239dbf3289d596f407be7c683b522d1be71fff50ec7416778640ea",
+     "image": "images/s2026-enterprise_ui-000-rbac_permission_matrix-easy.c.png",
+     "image_sha256": "606051649a0e209cebc68eb2ca2b09206ffb601f6691cd651f1626b19f46161f",
+     "receipt_sha256": "2e5e6c3ccf51cd4939f3462f1e3e8eaec129387d478dd520b5b5154253187db6",
+     "task_id": "s2026-enterprise_ui-000-rbac_permission_matrix-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "cell Metro Desk / Transfers / FY2024.Q2: (3,574.97) -> 3,574.97",
+   "file": "pairs/s2026-enterprise_ui-001-financial_merged_table-medium.json",
+   "pair_id": "s2026-enterprise_ui-001-financial_merged_table-medium",
+   "pair_sha256": "bc0315da0b80b6264d23ea4acfd0d562f566d3aee753b9e7437ab534c70c42d9",
+   "realism": "clean",
+   "subtype": "financial_merged_table",
+   "tasks": [
+    {
+     "answer": "-3574.97",
+     "graph_sha256": "f2cabe9c729bcfa002333eb7d3d9c47009bced6866f12063416d8acb662296d1",
+     "image": "images/s2026-enterprise_ui-001-financial_merged_table-medium.o.png",
+     "image_sha256": "4e8e941dcb84cca91633353337f0ef059230c03778b4e804be1b19ecd0c4c674",
+     "receipt_sha256": "3ecb01659b1a55ee373c675238314e35c336e389f7008064d3dc46a3e88c52d2",
+     "task_id": "s2026-enterprise_ui-001-financial_merged_table-medium.o"
+    },
+    {
+     "answer": "3574.97",
+     "graph_sha256": "9545ac494efbbaa4e45e48c5d359e7350b55075504cdbca7c0c1f09059587046",
+     "image": "images/s2026-enterprise_ui-001-financial_merged_table-medium.c.png",
+     "image_sha256": "ed02621bae106b5a245fb4e28b82e89e685f1b76461468abe7ea1e3fde98ab93",
+     "receipt_sha256": "05672b0b8475048fca3d94cae635da17cb95c50367d0e345e4381640a81a9056",
+     "task_id": "s2026-enterprise_ui-001-financial_merged_table-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "status of ACC-2859: Active -> Trial",
+   "file": "pairs/s2026-enterprise_ui-002-saas_billing_dashboard-hard.json",
+   "pair_id": "s2026-enterprise_ui-002-saas_billing_dashboard-hard",
+   "pair_sha256": "0f8a78230f198e91fa6976fea3e2b06a8da0b856fb29c150f9e55c41dbaece8e",
+   "realism": "phone_capture",
+   "subtype": "saas_billing_dashboard",
+   "tasks": [
+    {
+     "answer": "Active",
+     "graph_sha256": "9016836c45c9132e535310e4d6da28a339c881ce78acb2fb62a0b7a256d5df75",
+     "image": "images/s2026-enterprise_ui-002-saas_billing_dashboard-hard.o.png",
+     "image_sha256": "ae8167a3d6343d3c265169f035cf5c604ab55b588fd8458dc409f1b6bbfc2c55",
+     "receipt_sha256": "8ba4b61c6ab250f3ba42d75d28873b1426a97d7ac2d48a126dca79b6e336f13a",
+     "task_id": "s2026-enterprise_ui-002-saas_billing_dashboard-hard.o"
+    },
+    {
+     "answer": "Trial",
+     "graph_sha256": "423494d032e479a01212c24d440f78d0adc5b8b8e04778bccd256de8f780090c",
+     "image": "images/s2026-enterprise_ui-002-saas_billing_dashboard-hard.c.png",
+     "image_sha256": "ec3b3c00ad70486db6006ce5c9c44b309786b6f410cf50139d652ce2393a8859",
+     "receipt_sha256": "4ceacda2bd449aa71da57d330f8ad875bea45bae319d8c9f5574240ab109d71e",
+     "task_id": "s2026-enterprise_ui-002-saas_billing_dashboard-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "toggle 'Delete records' for role 'Analyst L2': OFF -> ON",
+   "file": "pairs/s2026-enterprise_ui-003-rbac_permission_matrix-medium.json",
+   "pair_id": "s2026-enterprise_ui-003-rbac_permission_matrix-medium",
+   "pair_sha256": "f54849e936e79410007b82fefe9827c3eb519cb6161e1f2e899a1c185a433692",
+   "realism": "clean",
+   "subtype": "rbac_permission_matrix",
+   "tasks": [
+    {
+     "answer": "2",
+     "graph_sha256": "0b309b05ff412cc7f18a42d0c735fd2501462b697adf96b4457db0c033773e31",
+     "image": "images/s2026-enterprise_ui-003-rbac_permission_matrix-medium.o.png",
+     "image_sha256": "b94da909ff044b3e3d01ca175ddc4c9f73562cdcbbbd945a178db1cfac3efa4e",
+     "receipt_sha256": "9576bcd6c77c58bc51463b136043f00dd8a42f83fe4d04951e05f6b7de6f5bce",
+     "task_id": "s2026-enterprise_ui-003-rbac_permission_matrix-medium.o"
+    },
+    {
+     "answer": "3",
+     "graph_sha256": "eb682df0244a42439c5e83388c12aeff4320049460b66e9a14e2e78812e81feb",
+     "image": "images/s2026-enterprise_ui-003-rbac_permission_matrix-medium.c.png",
+     "image_sha256": "1517da9b3404b739b28f6367ad78cec528acfea7b6257d151fe496e34de6a75b",
+     "receipt_sha256": "e09ce853094f0d4d512d52fe5430d92ce3c257214beb0bac9612c4b0d89171a9",
+     "task_id": "s2026-enterprise_ui-003-rbac_permission_matrix-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "cell Northern Hub / Accruals / FY2024.Q3: 6,913.91 -> 9,613.91",
+   "file": "pairs/s2026-enterprise_ui-004-financial_merged_table-hard.json",
+   "pair_id": "s2026-enterprise_ui-004-financial_merged_table-hard",
+   "pair_sha256": "182e9f12783c6c63a3f1da0483a611f45aed5a5284137f1ebf695535a63dd894",
+   "realism": "clean",
+   "subtype": "financial_merged_table",
+   "tasks": [
+    {
+     "answer": "13222.35",
+     "graph_sha256": "59bd86fb41ebd64bff98a02ada99b088dd12710b073b541e7327fec3b6b99166",
+     "image": "images/s2026-enterprise_ui-004-financial_merged_table-hard.o.png",
+     "image_sha256": "2973075db56176a7eb35b5e04e49d6155fc61c196622586a8a8005932e382d99",
+     "receipt_sha256": "e9ddc813fce972a764d84fbdf5315138174a54adc46de4b5125ea62e225f5423",
+     "task_id": "s2026-enterprise_ui-004-financial_merged_table-hard.o"
+    },
+    {
+     "answer": "15922.35",
+     "graph_sha256": "ded45d71104981317c501ff1bc98ff80b5958aa60d03fa2fd841347266dd5f7f",
+     "image": "images/s2026-enterprise_ui-004-financial_merged_table-hard.c.png",
+     "image_sha256": "3aad37991d32c5b6793cb6b95b45ea9331f49f766aa94876ea71546d31643d27",
+     "receipt_sha256": "9201ec0eeda50551823331dd12f97f1cb07e0c36ae4da3001ccf94b6059afef6",
+     "task_id": "s2026-enterprise_ui-004-financial_merged_table-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "status of ACC-9288: Trial -> Suspended",
+   "file": "pairs/s2026-enterprise_ui-005-saas_billing_dashboard-adversarial.json",
+   "pair_id": "s2026-enterprise_ui-005-saas_billing_dashboard-adversarial",
+   "pair_sha256": "914ee3abfbcbf1248fb3eac1104c0b175b88d8d348775ffc22e55ab001269cbe",
+   "realism": "clean",
+   "subtype": "saas_billing_dashboard",
+   "tasks": [
+    {
+     "answer": "Trial",
+     "graph_sha256": "48f4eb9010c76c79f22498a75d56788663f4123811ad98c6a5735b7ca844a514",
+     "image": "images/s2026-enterprise_ui-005-saas_billing_dashboard-adversarial.o.png",
+     "image_sha256": "64e6d73b9586c48db0378fab02ea61ea5c497195f849ca31b1488e0e56bcfb34",
+     "receipt_sha256": "2c5dcea040a65455a5a3a9f260d10feec2f4500e374d22d0b3f855db9bff2b20",
+     "task_id": "s2026-enterprise_ui-005-saas_billing_dashboard-adversarial.o"
+    },
+    {
+     "answer": "Suspended",
+     "graph_sha256": "c7114cef66ca6af57d078253277638c220d2934db379c32a56099fcefba84c51",
+     "image": "images/s2026-enterprise_ui-005-saas_billing_dashboard-adversarial.c.png",
+     "image_sha256": "de81ada025613182db3700cc74ae5ed201497f50757929c2c750f3c8bff44e31",
+     "receipt_sha256": "3d708d5058a4ce2d4bd02952273d51ce47f74f2da786d758e7ab804fa00f970d",
+     "task_id": "s2026-enterprise_ui-005-saas_billing_dashboard-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "toggle 'Delete records' for role 'Ops Tier 2': ON -> OFF",
+   "file": "pairs/s2026-enterprise_ui-006-rbac_permission_matrix-hard.json",
+   "pair_id": "s2026-enterprise_ui-006-rbac_permission_matrix-hard",
+   "pair_sha256": "9d5bf64d248de3638a7916c244486b86c4ee11852d2302fc3565705160ae59a1",
+   "realism": "phone_capture",
+   "subtype": "rbac_permission_matrix",
+   "tasks": [
+    {
+     "answer": "1",
+     "graph_sha256": "b5356141ff706380aaba8e6619c8aeb31a720b14fea8f46a87bb0432d475938a",
+     "image": "images/s2026-enterprise_ui-006-rbac_permission_matrix-hard.o.png",
+     "image_sha256": "25e0aa7452883aabcebf806cea3569064c32a903849761e63f7d3e05d46babfa",
+     "receipt_sha256": "d453d61964be5c66fb840301e65f9dd9440fb59346c4d38e57531fc98aa0e965",
+     "task_id": "s2026-enterprise_ui-006-rbac_permission_matrix-hard.o"
+    },
+    {
+     "answer": "0",
+     "graph_sha256": "5ed3be1938bbd16bb342eddd2b71ff9faecd35957bebf7885dbca91d45ce64ef",
+     "image": "images/s2026-enterprise_ui-006-rbac_permission_matrix-hard.c.png",
+     "image_sha256": "9e1c586ab109fcb41580bdd0f12fd09ab78cd68bfdf3012deb703c157bb62a1a",
+     "receipt_sha256": "636cd65786797360ba8728c05e6a537646aa73780dba104d4b9874127b740a79",
+     "task_id": "s2026-enterprise_ui-006-rbac_permission_matrix-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "cell Coastal Unit / Adjustments / FY2025.Q1: 8,246.28 -> 8,246.82",
+   "file": "pairs/s2026-enterprise_ui-007-financial_merged_table-adversarial.json",
+   "pair_id": "s2026-enterprise_ui-007-financial_merged_table-adversarial",
+   "pair_sha256": "c64fbdc217972527e379959d4543bef8fe35453ea42910b11f44da044e69fe38",
+   "realism": "phone_capture",
+   "subtype": "financial_merged_table",
+   "tasks": [
+    {
+     "answer": "8246.28",
+     "graph_sha256": "aa49d3b47795d602662f7b10bed70a0d9a505fee1d344ef8963d9ffa441c3e8a",
+     "image": "images/s2026-enterprise_ui-007-financial_merged_table-adversarial.o.png",
+     "image_sha256": "9c93610ca8911aa2a6481c9f439eff6948804c5e377594eaa77b6fcf553d80fb",
+     "receipt_sha256": "d57ab9d9def220bf615d194c6bb97e8db08674ba8ad53da9c02617d327251547",
+     "task_id": "s2026-enterprise_ui-007-financial_merged_table-adversarial.o"
+    },
+    {
+     "answer": "8246.82",
+     "graph_sha256": "bab8e58f46f0bbcb44b7f1d700ca2a5412c3c8b67788017324e8a3d1cef40abe",
+     "image": "images/s2026-enterprise_ui-007-financial_merged_table-adversarial.c.png",
+     "image_sha256": "ab5cd4262c30761a60447759804fe8b47022a29efc9116f07711ceb62da0b669",
+     "receipt_sha256": "7cd50dbd0ffc49cdb3e6f5183562c81006f563d12cf8e6f6071032ff6b685e5e",
+     "task_id": "s2026-enterprise_ui-007-financial_merged_table-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "status of ACC-9558: Past due -> Trial",
+   "file": "pairs/s2026-enterprise_ui-008-saas_billing_dashboard-easy.json",
+   "pair_id": "s2026-enterprise_ui-008-saas_billing_dashboard-easy",
+   "pair_sha256": "81ec68e3c339372d8013990959f42220915909dd4ffaf07d75188b6ba3e2ab62",
+   "realism": "glare_jpeg",
+   "subtype": "saas_billing_dashboard",
+   "tasks": [
+    {
+     "answer": "Past due",
+     "graph_sha256": "6fbeabc7c177d21109468e78c66396f3d5a1513c8ba575711e349f0f6b757581",
+     "image": "images/s2026-enterprise_ui-008-saas_billing_dashboard-easy.o.png",
+     "image_sha256": "8dce597e44c8777faec1badeef5fb32ee19f3cf9eecc09e44341b780db0fb2ad",
+     "receipt_sha256": "890f8b4d620ef2cff57bdb164d3b9ce85ca33de7e9fc9da4d5386a89adbe51fe",
+     "task_id": "s2026-enterprise_ui-008-saas_billing_dashboard-easy.o"
+    },
+    {
+     "answer": "Trial",
+     "graph_sha256": "c710dc9f8a28a794db7593e0ac7fdaf67c0233197ff7b6bbd8272a280f8355d1",
+     "image": "images/s2026-enterprise_ui-008-saas_billing_dashboard-easy.c.png",
+     "image_sha256": "41937dc5dd86d967d6e97c81b96e03463e8bff63436802d29e12de17b9c1f048",
+     "receipt_sha256": "26060b1d118f7dc9c47d424dbd99b996ecad5ddde1574a8bfbe8b0b7a64f22fb",
+     "task_id": "s2026-enterprise_ui-008-saas_billing_dashboard-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "toggle 'Run payroll' for role 'Auditor US': OFF -> ON",
+   "file": "pairs/s2026-enterprise_ui-009-rbac_permission_matrix-adversarial.json",
+   "pair_id": "s2026-enterprise_ui-009-rbac_permission_matrix-adversarial",
+   "pair_sha256": "42b65f4a3b1191c09f79578b61c65b7c558b2e788d9d40487496881ff3f0b8f8",
+   "realism": "scan_print",
+   "subtype": "rbac_permission_matrix",
+   "tasks": [
+    {
+     "answer": "5",
+     "graph_sha256": "d37286e41e5de552f646ac042d8b39fda96a1773c598ec640a1161a0d3ba2315",
+     "image": "images/s2026-enterprise_ui-009-rbac_permission_matrix-adversarial.o.png",
+     "image_sha256": "204764911a7148a72730efd4563f3e0199d9668744160a8142f55000847709fe",
+     "receipt_sha256": "c3d2c925ae1233fcea8fdde551220730cf7e5015fda928fd22ad8e85e4903461",
+     "task_id": "s2026-enterprise_ui-009-rbac_permission_matrix-adversarial.o"
+    },
+    {
+     "answer": "6",
+     "graph_sha256": "0c4a3971697cb9832649ca2a9fe87bfef608cf2a85a1efa18872bb037309cbdc",
+     "image": "images/s2026-enterprise_ui-009-rbac_permission_matrix-adversarial.c.png",
+     "image_sha256": "46f91338aeaa504b323531fbf9bb703e99a02b8d8e31fc932da6b85a35033b81",
+     "receipt_sha256": "823698fac27f6b4f833d76b7bcd780dabe6bc142f987ff81b8734cd855f7fbd2",
+     "task_id": "s2026-enterprise_ui-009-rbac_permission_matrix-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "cell Inland Ops / Accruals / FY2025.Q1: (3,691.34) -> 3,691.34",
+   "file": "pairs/s2026-enterprise_ui-010-financial_merged_table-easy.json",
+   "pair_id": "s2026-enterprise_ui-010-financial_merged_table-easy",
+   "pair_sha256": "5f6e5df96b2c33e286aa4e4a6ffd846bfdbb91250cc9ee611e1f0bfe37b830c6",
+   "realism": "clean",
+   "subtype": "financial_merged_table",
+   "tasks": [
+    {
+     "answer": "-3691.34",
+     "graph_sha256": "d4769709c2b5d10d7242f8599935e3af8b8d992ee07c9eeb86ffad868c2c3511",
+     "image": "images/s2026-enterprise_ui-010-financial_merged_table-easy.o.png",
+     "image_sha256": "0dbf95cbe4021b42b952ce8f1ef99e8b46de41ff38d708f51067159ef0a2f36f",
+     "receipt_sha256": "5d190a36600f12322c96f39ab566a959cf2b0fec3dd223d259a209074cdc0ed9",
+     "task_id": "s2026-enterprise_ui-010-financial_merged_table-easy.o"
+    },
+    {
+     "answer": "3691.34",
+     "graph_sha256": "1ac12e78f9e320d21134b88ae4a348cfc4958eed8a560363ed0991c5057c91ba",
+     "image": "images/s2026-enterprise_ui-010-financial_merged_table-easy.c.png",
+     "image_sha256": "1c260dca5ca8f78bb5f6d2c710c1272e8a1164b8de6a4b728092fed867292640",
+     "receipt_sha256": "ec430d17e486f6bb376994e33e4a56286fc3230d71bcda70615d1cd65e38dfe7",
+     "task_id": "s2026-enterprise_ui-010-financial_merged_table-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "status of ACC-7237: Suspended -> Trial",
+   "file": "pairs/s2026-enterprise_ui-011-saas_billing_dashboard-medium.json",
+   "pair_id": "s2026-enterprise_ui-011-saas_billing_dashboard-medium",
+   "pair_sha256": "f926d08a5d4033670e057e98593736bc46e9b26a0bfdd518280f764d418c887c",
+   "realism": "scan_print",
+   "subtype": "saas_billing_dashboard",
+   "tasks": [
+    {
+     "answer": "Suspended",
+     "graph_sha256": "8a2a4bd77389a222d0ab9f1ac10b299f3461604ddfd406048ab742ef9f871f20",
+     "image": "images/s2026-enterprise_ui-011-saas_billing_dashboard-medium.o.png",
+     "image_sha256": "541449cb8511f1e96d9d9c69ed253e44bb5a68a465e703ba57061a9b791e97ed",
+     "receipt_sha256": "61b15bca3c16fd1fcefba9ba780c409a50b4a1ebb6930447e4272ac3eaf1a4f4",
+     "task_id": "s2026-enterprise_ui-011-saas_billing_dashboard-medium.o"
+    },
+    {
+     "answer": "Trial",
+     "graph_sha256": "b97b06c5645c2987e3483c8b23bf7d10d3f2b289390781c48498a4a186684efd",
+     "image": "images/s2026-enterprise_ui-011-saas_billing_dashboard-medium.c.png",
+     "image_sha256": "de13c480b1d2319bd4404cbe0a5291593250cbca31c53d124bc8eead6b66111f",
+     "receipt_sha256": "76cb26d62629f2d2be072aa1a6b0c0004d99848c8582f1c6292fe61544e4ab4a",
+     "task_id": "s2026-enterprise_ui-011-saas_billing_dashboard-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "toggle 'Export CSV' for role 'Auditor EU': OFF -> ON",
+   "file": "pairs/s2026-enterprise_ui-012-rbac_permission_matrix-easy.json",
+   "pair_id": "s2026-enterprise_ui-012-rbac_permission_matrix-easy",
+   "pair_sha256": "fbc06ddcbc2fa5608117ab1ee41ac96ea36d37c7cc62de441edcb4eb939df47f",
+   "realism": "scan_print",
+   "subtype": "rbac_permission_matrix",
+   "tasks": [
+    {
+     "answer": "no",
+     "graph_sha256": "f2ea462cf8de2a2f9ff74ca7694a78496e192acd65618bf1c02b54fd58aaa5cd",
+     "image": "images/s2026-enterprise_ui-012-rbac_permission_matrix-easy.o.png",
+     "image_sha256": "7ac07a15da970afefd1a2099a559c2ea732cff2397ab03b372d30907ecce63c9",
+     "receipt_sha256": "d607006352db3a264d205579db591d6916c6fae6f6c2d72d03e43985cf18a55f",
+     "task_id": "s2026-enterprise_ui-012-rbac_permission_matrix-easy.o"
+    },
+    {
+     "answer": "yes",
+     "graph_sha256": "6910d0dc12fcb5667084499f04efff37f15f5132a83fa58ca7881373f825f84c",
+     "image": "images/s2026-enterprise_ui-012-rbac_permission_matrix-easy.c.png",
+     "image_sha256": "a7df8501405cdc1338bcac65d5be6c9f99937ec4ec81ca6341a29b1c12cbee84",
+     "receipt_sha256": "33609d7ab089a6afc1f927d1c2743e2035b743ed7a35ac4eb3ae4d2c58cf71dc",
+     "task_id": "s2026-enterprise_ui-012-rbac_permission_matrix-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "cell Northern Hub / Net flows / FY2025.Q3: 8,186.66 -> (8,186.66)",
+   "file": "pairs/s2026-enterprise_ui-013-financial_merged_table-medium.json",
+   "pair_id": "s2026-enterprise_ui-013-financial_merged_table-medium",
+   "pair_sha256": "000284ed7eb22e310ae08c8fa44f50a906d5cc97e92eb7fb3230a7c137711407",
+   "realism": "glare_jpeg",
+   "subtype": "financial_merged_table",
+   "tasks": [
+    {
+     "answer": "8186.66",
+     "graph_sha256": "6c960f7ccd40024929c55900606a175d16208deaf7fe61e4760d6bf7f8dfea93",
+     "image": "images/s2026-enterprise_ui-013-financial_merged_table-medium.o.png",
+     "image_sha256": "34b3bc97d27782aac34cc6b4720af13d5990f55c80472e76c0f17abe1702f157",
+     "receipt_sha256": "eb7f9660ea6ef30395d3f2486df4f67d355c52d79eb25e8a00d8fe8683caecbc",
+     "task_id": "s2026-enterprise_ui-013-financial_merged_table-medium.o"
+    },
+    {
+     "answer": "-8186.66",
+     "graph_sha256": "fe5b96cc695a69f478d05b2ccc967057230b1d12cce1749c379dd07490d8a6a5",
+     "image": "images/s2026-enterprise_ui-013-financial_merged_table-medium.c.png",
+     "image_sha256": "02edf1009867722ba6fff7963a0251b0bd94c00900d6250ec078e490004a5312",
+     "receipt_sha256": "7892fe3273ce87e3ccae947be0fceab6e7919ab8b53f04ae1c38ab687a3b8a85",
+     "task_id": "s2026-enterprise_ui-013-financial_merged_table-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "status of ACC-7791: Trial -> Active",
+   "file": "pairs/s2026-enterprise_ui-014-saas_billing_dashboard-hard.json",
+   "pair_id": "s2026-enterprise_ui-014-saas_billing_dashboard-hard",
+   "pair_sha256": "2cebf41cb8c92ca8863f4a9b0b3a9e2eab06e0f09f5517908d0ead8c5db1f818",
+   "realism": "clean",
+   "subtype": "saas_billing_dashboard",
+   "tasks": [
+    {
+     "answer": "Trial",
+     "graph_sha256": "b6b7ce827d940c2f5b31341fd16331680a8770f7edbbdebc9f8ac28a4cfab5be",
+     "image": "images/s2026-enterprise_ui-014-saas_billing_dashboard-hard.o.png",
+     "image_sha256": "43edb191984aa2655ea5da969c2c4b647daa41650df51d8183f35d9cc0222955",
+     "receipt_sha256": "9ad614f836476d218e8ef8b1b999d41aadd32c35fd177c57629c7ce13a538303",
+     "task_id": "s2026-enterprise_ui-014-saas_billing_dashboard-hard.o"
+    },
+    {
+     "answer": "Active",
+     "graph_sha256": "10588849e8f9a3b75483e8d0e3804b090ff8443b1684ebd26aa17f3f0b0639ed",
+     "image": "images/s2026-enterprise_ui-014-saas_billing_dashboard-hard.c.png",
+     "image_sha256": "0f7214bec4bda867ed9bda962a76628e7c315836633f24c631944dafe2e2f4cb",
+     "receipt_sha256": "66d5b4c4ef47b43c0b1c1ecafdaacfc382a3b0b3ef8b0be80b54723cd8ad30cf",
+     "task_id": "s2026-enterprise_ui-014-saas_billing_dashboard-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "toggle 'Manage keys' for role 'Auditor EU': OFF -> ON",
+   "file": "pairs/s2026-enterprise_ui-015-rbac_permission_matrix-medium.json",
+   "pair_id": "s2026-enterprise_ui-015-rbac_permission_matrix-medium",
+   "pair_sha256": "a1ba69decfd7458970ab3f2a45a6f4b4738ee563e1ee762cedb53b63d7f96bc5",
+   "realism": "glare_jpeg",
+   "subtype": "rbac_permission_matrix",
+   "tasks": [
+    {
+     "answer": "0",
+     "graph_sha256": "b812830ef7bc10152b7b76d10019e9323bcd993c399c2a0d4592f5c6f5948857",
+     "image": "images/s2026-enterprise_ui-015-rbac_permission_matrix-medium.o.png",
+     "image_sha256": "d88140a568c0ed3123ad33ab5af5d9bf2e7e258fd4953d836f9c19f42d7ada3c",
+     "receipt_sha256": "17299c1cfccddc4be2024bf3e468c5d476d635d99c79bd7181250667027de321",
+     "task_id": "s2026-enterprise_ui-015-rbac_permission_matrix-medium.o"
+    },
+    {
+     "answer": "1",
+     "graph_sha256": "705fbb586497b5bf4f7f541998f05162ef41b15348c66c76b8283b1a04f1e836",
+     "image": "images/s2026-enterprise_ui-015-rbac_permission_matrix-medium.c.png",
+     "image_sha256": "45713d756b9533ca06606e42eb0f5f25f4211ccb0123bec3a0a47b05d1195069",
+     "receipt_sha256": "99649bbd41057e1644de14ac0012acb43aceff5be421756a1d512932184d242e",
+     "task_id": "s2026-enterprise_ui-015-rbac_permission_matrix-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "cell Harbor Group / Accruals / FY2025.Q3: (114.54) -> (114.45)",
+   "file": "pairs/s2026-enterprise_ui-016-financial_merged_table-hard.json",
+   "pair_id": "s2026-enterprise_ui-016-financial_merged_table-hard",
+   "pair_sha256": "817e41ac50140f9b699feb2252896aee6512cd051f4f8826824adabe912d7030",
+   "realism": "scan_print",
+   "subtype": "financial_merged_table",
+   "tasks": [
+    {
+     "answer": "-4970.38",
+     "graph_sha256": "d1e2c70c60b4d132f042eac9b0f38b84d9f9eefb75b88c125e9cc862c5c57a10",
+     "image": "images/s2026-enterprise_ui-016-financial_merged_table-hard.o.png",
+     "image_sha256": "a02cac608e83e8f874dec0cab402eef92910a3dc85fedefd9b66b9b83867bf1d",
+     "receipt_sha256": "1c40283ce10a6b5726b5c93b44909847b989777fa74ba4068d5978b41626a7a7",
+     "task_id": "s2026-enterprise_ui-016-financial_merged_table-hard.o"
+    },
+    {
+     "answer": "-4970.29",
+     "graph_sha256": "39a4da382710a3056895571f16cea3147d75eb4decbf3057c97ee443d715f867",
+     "image": "images/s2026-enterprise_ui-016-financial_merged_table-hard.c.png",
+     "image_sha256": "8149871c766f9642b384ce6df33bd8730f4f1135e293df83f99eb6b4b0485ff9",
+     "receipt_sha256": "5e9e764b8929c7e394d97a5cc53d8942ea045f244e69bbea62e2c0c7bf7a6795",
+     "task_id": "s2026-enterprise_ui-016-financial_merged_table-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "alert badge of ACC-4205: 19 -> 18",
+   "file": "pairs/s2026-enterprise_ui-017-saas_billing_dashboard-adversarial.json",
+   "pair_id": "s2026-enterprise_ui-017-saas_billing_dashboard-adversarial",
+   "pair_sha256": "874bf63b9eea05aa62b945996839b87c9c837180840e382c5b568e6e285c306e",
+   "realism": "clean",
+   "subtype": "saas_billing_dashboard",
+   "tasks": [
+    {
+     "answer": "19",
+     "graph_sha256": "2c1ed48654bc0c84affadb822f43e60e9e7cb030b2d87d0ccdf29b10b1f5adbd",
+     "image": "images/s2026-enterprise_ui-017-saas_billing_dashboard-adversarial.o.png",
+     "image_sha256": "5e06210b05a009de12c7d337f43c0d01c816bee42862e21b7eb9b5a9df2614b0",
+     "receipt_sha256": "60a0ed03fd329b1227e6b6ce4f7846d5ec3e787592a4c0dfe0b695f311c0733a",
+     "task_id": "s2026-enterprise_ui-017-saas_billing_dashboard-adversarial.o"
+    },
+    {
+     "answer": "18",
+     "graph_sha256": "b2ed951156037591975936a4fadf9f7508496235d21fb97905bb18151a7e1cac",
+     "image": "images/s2026-enterprise_ui-017-saas_billing_dashboard-adversarial.c.png",
+     "image_sha256": "620669b1de0367acb82bb9c65ee5bba2a4a4efc69b87913e60a819337267fd0b",
+     "receipt_sha256": "19621f56c2fac2da4d2a78852f6cfd61823e7a1a3577d8efc899878f264bd1af",
+     "task_id": "s2026-enterprise_ui-017-saas_billing_dashboard-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "toggle 'View invoices' for role 'Analyst L2': OFF -> ON",
+   "file": "pairs/s2026-enterprise_ui-018-rbac_permission_matrix-hard.json",
+   "pair_id": "s2026-enterprise_ui-018-rbac_permission_matrix-hard",
+   "pair_sha256": "89be2f1785116fed26f937507955d1b95526b6395a6311671195d3167e2980f5",
+   "realism": "clean",
+   "subtype": "rbac_permission_matrix",
+   "tasks": [
+    {
+     "answer": "2",
+     "graph_sha256": "b96a8b1da32291ea880032020739fd3543cf1b5ec541117080a70e954542fdc4",
+     "image": "images/s2026-enterprise_ui-018-rbac_permission_matrix-hard.o.png",
+     "image_sha256": "c242377dbc56a527ae7641e5c80bb4f724622d6cb39f8136efdb61aeb482291b",
+     "receipt_sha256": "9a42057bbb7f8fa4ea8a505b1f964bbf333732af6a9710f9ff16f2e3495477f0",
+     "task_id": "s2026-enterprise_ui-018-rbac_permission_matrix-hard.o"
+    },
+    {
+     "answer": "3",
+     "graph_sha256": "0374b787c88e39b5dac9c8815ebe72edd98349d2ec2daa81b46a55f7e639c3d7",
+     "image": "images/s2026-enterprise_ui-018-rbac_permission_matrix-hard.c.png",
+     "image_sha256": "fb8fda9a7757236db07260b92ae4582b97f70479fbc08462414c75f1ab5720d5",
+     "receipt_sha256": "5be3f2bad09b53158579a35ed968573e483aed1c9910fd76e631b090a2ae4ee2",
+     "task_id": "s2026-enterprise_ui-018-rbac_permission_matrix-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "cell Inland Ops / Reserves / FY2025.Q2: (1,391.09) -> (1,931.09)",
+   "file": "pairs/s2026-enterprise_ui-019-financial_merged_table-adversarial.json",
+   "pair_id": "s2026-enterprise_ui-019-financial_merged_table-adversarial",
+   "pair_sha256": "684bb1456192564e36ec8d4a04d8718ee2c495cb41dc8c23206cf0b6c6952190",
+   "realism": "scan_print",
+   "subtype": "financial_merged_table",
+   "tasks": [
+    {
+     "answer": "-1391.09",
+     "graph_sha256": "9db6a10fa0afc02e00c8493c036f254a68eaeb75d52f2d159cd6d2da35e5dbb6",
+     "image": "images/s2026-enterprise_ui-019-financial_merged_table-adversarial.o.png",
+     "image_sha256": "be3dd12edd82e621524196de39d616debed732e672bd1afc26b256df562d85f5",
+     "receipt_sha256": "e283867e57799dc166d80f1f8ebe2c45051e3c46230294e4db176bdda5be7ad9",
+     "task_id": "s2026-enterprise_ui-019-financial_merged_table-adversarial.o"
+    },
+    {
+     "answer": "-1931.09",
+     "graph_sha256": "f19fdfce2e53182922a2098640f5c2a355f66fd5c21dd4f0430958dd489ff55d",
+     "image": "images/s2026-enterprise_ui-019-financial_merged_table-adversarial.c.png",
+     "image_sha256": "9e36c10f56d771bad327ccedc9ad83de1f54c4f9ed1ffaa3ec74f003915514bc",
+     "receipt_sha256": "91b0c00c2d2dbb7feadf47038f78d5c997295590904468a181ef3ba04eafbe4b",
+     "task_id": "s2026-enterprise_ui-019-financial_merged_table-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "status of ACC-1063: Trial -> Past due",
+   "file": "pairs/s2026-enterprise_ui-020-saas_billing_dashboard-easy.json",
+   "pair_id": "s2026-enterprise_ui-020-saas_billing_dashboard-easy",
+   "pair_sha256": "91ddfa8feb7bd2790e6687e9953b6e30235d3ee03addde446c71f5f76ecdf0f2",
+   "realism": "scan_print",
+   "subtype": "saas_billing_dashboard",
+   "tasks": [
+    {
+     "answer": "Trial",
+     "graph_sha256": "e1c119ddfd1c3539ba976e9812fb53c3b1d068c410c7f4179059df457cf9a869",
+     "image": "images/s2026-enterprise_ui-020-saas_billing_dashboard-easy.o.png",
+     "image_sha256": "9800e7099d120eaec2ed78efcb085fcd03ba27c7a6e2c3d69fc6a55464c3558b",
+     "receipt_sha256": "df2c122180205cde4f7b181be8c473999e51c6e976b69227529cf4707dd2e601",
+     "task_id": "s2026-enterprise_ui-020-saas_billing_dashboard-easy.o"
+    },
+    {
+     "answer": "Past due",
+     "graph_sha256": "a7e8fe07ab08630abf6f561471cbf216f29b1af12304adbe1cbbaa0428948da8",
+     "image": "images/s2026-enterprise_ui-020-saas_billing_dashboard-easy.c.png",
+     "image_sha256": "8efb2cf863dd8d82bf9c578a32c065707ef00dccccadb3ffa80315facde240f5",
+     "receipt_sha256": "72cc534f91c02a496fa9749974f826b3f0c7e9b583c62f0586b70c1931a1d496",
+     "task_id": "s2026-enterprise_ui-020-saas_billing_dashboard-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "toggle 'Delete records' for role 'Auditor EU': OFF -> ON",
+   "file": "pairs/s2026-enterprise_ui-021-rbac_permission_matrix-adversarial.json",
+   "pair_id": "s2026-enterprise_ui-021-rbac_permission_matrix-adversarial",
+   "pair_sha256": "9a262a131baeb6b10477e8eaee8c4c48f067cc676ff3116178ce7303e93f8892",
+   "realism": "scan_print",
+   "subtype": "rbac_permission_matrix",
+   "tasks": [
+    {
+     "answer": "6",
+     "graph_sha256": "e625949f96c0e3c8884993b450a6b38325e7e23adcbe8e3a91f0362c98c4a139",
+     "image": "images/s2026-enterprise_ui-021-rbac_permission_matrix-adversarial.o.png",
+     "image_sha256": "5cfc4bceba1fb2c8bf89e6249b6b74bc1552bd650122032b012d79606fa17031",
+     "receipt_sha256": "e468be62c6fdd5f5ede38ecfc3a3fc7bc62139f2ac64369202e3cc7af8484b3a",
+     "task_id": "s2026-enterprise_ui-021-rbac_permission_matrix-adversarial.o"
+    },
+    {
+     "answer": "7",
+     "graph_sha256": "1165df63357233ef95217e1422236925a3b87f7fecd75b5c5f0ff6449b2fee1c",
+     "image": "images/s2026-enterprise_ui-021-rbac_permission_matrix-adversarial.c.png",
+     "image_sha256": "736081c36a3ffa33787df9b2fc3eab76f03ad0a5450157a9bb78054e25ded8bf",
+     "receipt_sha256": "a13b34a03f2241a120f582c54461853c05a79b26611f2034d5fdeb2bb5ef3176",
+     "task_id": "s2026-enterprise_ui-021-rbac_permission_matrix-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "cell Metro Desk / Accruals / FY2024.Q2: 1,007.55 -> (1,007.55)",
+   "file": "pairs/s2026-enterprise_ui-022-financial_merged_table-easy.json",
+   "pair_id": "s2026-enterprise_ui-022-financial_merged_table-easy",
+   "pair_sha256": "c8b30cb81a3a759604a6e3c1c2541cf3a286164aa08f66e8578a32fcc21b2023",
+   "realism": "scan_print",
+   "subtype": "financial_merged_table",
+   "tasks": [
+    {
+     "answer": "1007.55",
+     "graph_sha256": "fe057830cbde7c152ec903d37ce2560e92ef0caaa00d60c78a4ba06b07440130",
+     "image": "images/s2026-enterprise_ui-022-financial_merged_table-easy.o.png",
+     "image_sha256": "c5ad67380acfb65b53f58777de61423f11103f581ab4c2206fe23e9d68652a66",
+     "receipt_sha256": "513e02e6e31bc11ccd57d1eed1d64ce52031015f19ee45e857cfaa77a26be172",
+     "task_id": "s2026-enterprise_ui-022-financial_merged_table-easy.o"
+    },
+    {
+     "answer": "-1007.55",
+     "graph_sha256": "5d1a263aea079c6493176efc1600ff5575c318fcb5a7cf28d15d89affe14d893",
+     "image": "images/s2026-enterprise_ui-022-financial_merged_table-easy.c.png",
+     "image_sha256": "111271ce78b97191f26d133b570403220049ec3cfc13e3394d885247ad32cc35",
+     "receipt_sha256": "7465ef8722e3250adbeec4cbea8d04ce3aac1cc75389f5563b1283bdfcd469a6",
+     "task_id": "s2026-enterprise_ui-022-financial_merged_table-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "alert badge of ACC-9498: 15 -> 1",
+   "file": "pairs/s2026-enterprise_ui-023-saas_billing_dashboard-medium.json",
+   "pair_id": "s2026-enterprise_ui-023-saas_billing_dashboard-medium",
+   "pair_sha256": "439a1b0b2578bb0affd55d096671557e22660781f3af2e3ca12f68e0f9986ba3",
+   "realism": "clean",
+   "subtype": "saas_billing_dashboard",
+   "tasks": [
+    {
+     "answer": "15",
+     "graph_sha256": "57bf3d451279741ce4f0e5f5917ebe388f0f228360e17234d8ae747ac9408a67",
+     "image": "images/s2026-enterprise_ui-023-saas_billing_dashboard-medium.o.png",
+     "image_sha256": "d7097849df1d5ca6012e0edd7b3cf6bdd6474608608e72ac14b4eee57677fb1f",
+     "receipt_sha256": "4bd61bdf29e61afd2ebf78a1cada56ee8267826d295c15db401ff806cb9734b8",
+     "task_id": "s2026-enterprise_ui-023-saas_billing_dashboard-medium.o"
+    },
+    {
+     "answer": "1",
+     "graph_sha256": "a8e117cd229f8769956d1b785cd07708576fa318f5b27da13bee73ed45e4225e",
+     "image": "images/s2026-enterprise_ui-023-saas_billing_dashboard-medium.c.png",
+     "image_sha256": "c43688cdfa96e1aeafd0bccc4e9c3a9e5d1b917934aecbe1f65643508cc68f8a",
+     "receipt_sha256": "3601b753288b388df9f582ae79a38a35728fe2f83de6fb90101f82e131650eb9",
+     "task_id": "s2026-enterprise_ui-023-saas_billing_dashboard-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "enterprise_ui",
+   "edit": "toggle 'Edit budgets' for role 'Vendor B': ON -> OFF",
+   "file": "pairs/s2026-enterprise_ui-024-rbac_permission_matrix-easy.json",
+   "pair_id": "s2026-enterprise_ui-024-rbac_permission_matrix-easy",
+   "pair_sha256": "f72ab3acbffc8cce9eee67729bb71f93d6acc69ad017a495f27d3a07edcb7570",
+   "realism": "phone_capture",
+   "subtype": "rbac_permission_matrix",
+   "tasks": [
+    {
+     "answer": "yes",
+     "graph_sha256": "bbd245004a4920308674f36b3cd0201ae4b3430aefa89d51447768196b1d4ed6",
+     "image": "images/s2026-enterprise_ui-024-rbac_permission_matrix-easy.o.png",
+     "image_sha256": "6bb2a7c82e1988f115779e2c6d25fe37702120562e0c7e74ab5320b01305b772",
+     "receipt_sha256": "07fb925aa7001af7de96d7be473df47f55071111f5258432ca591679fdb10f94",
+     "task_id": "s2026-enterprise_ui-024-rbac_permission_matrix-easy.o"
+    },
+    {
+     "answer": "no",
+     "graph_sha256": "b43cf948995dc90118c024710e5e61e28c89f6ead66db0a435157b8a26e6c630",
+     "image": "images/s2026-enterprise_ui-024-rbac_permission_matrix-easy.c.png",
+     "image_sha256": "6756389936662ad90e1db9dce98367941fa1dcef95fe6d9872b6bca0ac32e5e0",
+     "receipt_sha256": "1cf7923ec432f668076f7466bea8e1d583696037b7f44675835dfbb3a7666089",
+     "task_id": "s2026-enterprise_ui-024-rbac_permission_matrix-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "needle T2 rotated: 30.5 -> 17",
+   "file": "pairs/s2026-spatial_gauges-000-multi_needle_gauge-easy.json",
+   "pair_id": "s2026-spatial_gauges-000-multi_needle_gauge-easy",
+   "pair_sha256": "2cd17ca37b912a348b53d31660844855ffdfe7a7db14d276c3fb074ee22b79a1",
+   "realism": "phone_capture",
+   "subtype": "multi_needle_gauge",
+   "tasks": [
+    {
+     "answer": "amber",
+     "graph_sha256": "1fae517b8ce98b9732704b9a8c2aa2fd585664ae567d2e2144bb4c9ed4d185db",
+     "image": "images/s2026-spatial_gauges-000-multi_needle_gauge-easy.o.png",
+     "image_sha256": "1041f6081c4af34296a8373c0af7b624a633dd91cfb2e960826905dd4e0af05e",
+     "receipt_sha256": "efa05ce7dcc5cf6cf48035869b86a35e8a2149e339025a67b86874167ec7ccf3",
+     "task_id": "s2026-spatial_gauges-000-multi_needle_gauge-easy.o"
+    },
+    {
+     "answer": "green",
+     "graph_sha256": "1a769dde0b55edd2a789bdbbb50835ae8ef148e16524d15435a67d23665f3aea",
+     "image": "images/s2026-spatial_gauges-000-multi_needle_gauge-easy.c.png",
+     "image_sha256": "e5c9370afaca1cb1810f2c97eb90ebc0d4b17dbfcd09ccdac34238aa3f752aa8",
+     "receipt_sha256": "4eb2e9d8d9e8a3bce63e007e99d5f7bcf9eaf33f391dbb9493838e9742c56bd0",
+     "task_id": "s2026-spatial_gauges-000-multi_needle_gauge-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "rack added at column 3, row 1",
+   "file": "pairs/s2026-spatial_gauges-001-warehouse_floorplan-medium.json",
+   "pair_id": "s2026-spatial_gauges-001-warehouse_floorplan-medium",
+   "pair_sha256": "c4af0b794ad65d5ad87686c9f4293320bd15830dd9f002e0539c42910baf3fb4",
+   "realism": "clean",
+   "subtype": "warehouse_floorplan",
+   "tasks": [
+    {
+     "answer": "D2",
+     "graph_sha256": "68df68e716aab138241d60b6bcd8f6b9248c3f942f8856df52f0f4b36a48ea66",
+     "image": "images/s2026-spatial_gauges-001-warehouse_floorplan-medium.o.png",
+     "image_sha256": "22a05262d9da1981d5a69a97ac3fde9c9332ad6c35907c1e2d0c615b550ff2bd",
+     "receipt_sha256": "362eea812b16bdc2ec3845874b1d594f3fd2014c915eae68bfbff13bb5775104",
+     "task_id": "s2026-spatial_gauges-001-warehouse_floorplan-medium.o"
+    },
+    {
+     "answer": "D3",
+     "graph_sha256": "3e02a8dca1af84f5a4ce82867e4f69e0c785663b06a9722ccf7dafe99ed1e8b3",
+     "image": "images/s2026-spatial_gauges-001-warehouse_floorplan-medium.c.png",
+     "image_sha256": "671a4098ae9f3930763ef50f0042665b9179c0f0015d72547cedf1cadf24083f",
+     "receipt_sha256": "6ef79a8681c4b931b9ce7fc6dca9ad0f58af58edf31bed8d73ec6394b8de89dc",
+     "task_id": "s2026-spatial_gauges-001-warehouse_floorplan-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "pallet P2: crate removed from column (2,3)",
+   "file": "pairs/s2026-spatial_gauges-002-occluded_inventory_stack-hard.json",
+   "pair_id": "s2026-spatial_gauges-002-occluded_inventory_stack-hard",
+   "pair_sha256": "c9efbd535b5cc1ce9bd457d16f2fd0d721689f15b999bc9cc9ec0321b864e9e6",
+   "realism": "scan_print",
+   "subtype": "occluded_inventory_stack",
+   "tasks": [
+    {
+     "answer": "13",
+     "graph_sha256": "eb18ae66bbac51b0ea86063d6edd85fe95d7f0e2343033dc2368cdf16c1a65d9",
+     "image": "images/s2026-spatial_gauges-002-occluded_inventory_stack-hard.o.png",
+     "image_sha256": "b60ae6b7486c36292172c6c5172201d0fe4c7476c0c4509597aa72b7b4cae46f",
+     "receipt_sha256": "4b1921f9aed22a8f2dee017aa5671b124e1c34181db1bb3e5b43c3e221e013ba",
+     "task_id": "s2026-spatial_gauges-002-occluded_inventory_stack-hard.o"
+    },
+    {
+     "answer": "12",
+     "graph_sha256": "92a8820964b4873b4d7ed0b6ce931282c2c7c2c374016dff1463c646756f0be0",
+     "image": "images/s2026-spatial_gauges-002-occluded_inventory_stack-hard.c.png",
+     "image_sha256": "e16b474e8278b898c60167dd566579c343ee7506d7266bc1faba237f1173743d",
+     "receipt_sha256": "b4bf5a92d04c44e54e84d670b02a7aa534a253c073cdffc051a1eba09815c10c",
+     "task_id": "s2026-spatial_gauges-002-occluded_inventory_stack-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "needle P1 rotated: 225 -> 445",
+   "file": "pairs/s2026-spatial_gauges-003-multi_needle_gauge-medium.json",
+   "pair_id": "s2026-spatial_gauges-003-multi_needle_gauge-medium",
+   "pair_sha256": "6c17d53cf4ec21b1d785289204ad9c3f7213cd72ce466f302d623041cd310175",
+   "realism": "glare_jpeg",
+   "subtype": "multi_needle_gauge",
+   "tasks": [
+    {
+     "answer": "green",
+     "graph_sha256": "2672125eb74de029fc228f91f40c49fed1e5c151bde6c37db28e66be372fc2fb",
+     "image": "images/s2026-spatial_gauges-003-multi_needle_gauge-medium.o.png",
+     "image_sha256": "5718cd9bb9f28d45206af0fe680e22a92d8505815a170e147e72200617d33e8d",
+     "receipt_sha256": "80e1303312f3851bde7888153d7089c2be48e8a619583ef15168b0c936cbb7f4",
+     "task_id": "s2026-spatial_gauges-003-multi_needle_gauge-medium.o"
+    },
+    {
+     "answer": "red",
+     "graph_sha256": "1cc1ebd6275f648ccf60a0144e4b2ce10022d2866742893c0dfee9de2fb263fe",
+     "image": "images/s2026-spatial_gauges-003-multi_needle_gauge-medium.c.png",
+     "image_sha256": "ed9c22cc6702eaffdd801db81c86c2db41228c781dfe6506bab9173addc199b4",
+     "receipt_sha256": "d4e3d96e27e46d2805552c6251ecb58896675b54950ca42b3bd4010c0f02446e",
+     "task_id": "s2026-spatial_gauges-003-multi_needle_gauge-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "rack added at column 7, row 1",
+   "file": "pairs/s2026-spatial_gauges-004-warehouse_floorplan-hard.json",
+   "pair_id": "s2026-spatial_gauges-004-warehouse_floorplan-hard",
+   "pair_sha256": "a840805f9b107c2dfcf5ed843b73bb5b26d327b4e6ee2accd41b30e48facff06",
+   "realism": "phone_capture",
+   "subtype": "warehouse_floorplan",
+   "tasks": [
+    {
+     "answer": "D1",
+     "graph_sha256": "46cadd838b3eb1773f3d10dc33c072f2a6ed6074fb2beaad4cc0b691cab36fa2",
+     "image": "images/s2026-spatial_gauges-004-warehouse_floorplan-hard.o.png",
+     "image_sha256": "e6c25b67d9fe71a95f2175edbd6cccc59dfaa2609a8cfa3fcc2882a236bd6fc5",
+     "receipt_sha256": "9fa4e587b9596fd8cca420f6c03f4a9ed72f3743d4afb8e3bac69d3808a63433",
+     "task_id": "s2026-spatial_gauges-004-warehouse_floorplan-hard.o"
+    },
+    {
+     "answer": "D2",
+     "graph_sha256": "1f0a1e2887c63c310a116a59ca5999d8c7c44a9235ddf1b44e1053373df4e77e",
+     "image": "images/s2026-spatial_gauges-004-warehouse_floorplan-hard.c.png",
+     "image_sha256": "e7e9141cb718f8a93155e50378a76f6de942474795ef57d2f712e21afb2a92a5",
+     "receipt_sha256": "75ead0b301dc8db81239050e9e686b3bce5e8a61f616b2696a567475451b5990",
+     "task_id": "s2026-spatial_gauges-004-warehouse_floorplan-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "pallet P2: crate removed from column (3,1)",
+   "file": "pairs/s2026-spatial_gauges-005-occluded_inventory_stack-adversarial.json",
+   "pair_id": "s2026-spatial_gauges-005-occluded_inventory_stack-adversarial",
+   "pair_sha256": "ee0ae661d6d60e733c380e23ad4ddb5b7083d0f5a9cab3de9ebcab8e9ba0d3a0",
+   "realism": "phone_capture",
+   "subtype": "occluded_inventory_stack",
+   "tasks": [
+    {
+     "answer": "24",
+     "graph_sha256": "c1e1b24d6ac2ee73aebbf84ac20be82c5b63fca7d145600394bf84024c8a42bc",
+     "image": "images/s2026-spatial_gauges-005-occluded_inventory_stack-adversarial.o.png",
+     "image_sha256": "a65fabce7500dac471b6bd9830300575e266537a30511a92b47df9cc3600220b",
+     "receipt_sha256": "5964ac91ac86d21bd59ada58efdc29ef06a4522d4ed4630013f53810719b87fe",
+     "task_id": "s2026-spatial_gauges-005-occluded_inventory_stack-adversarial.o"
+    },
+    {
+     "answer": "23",
+     "graph_sha256": "952c29ae581ce521097929ecc2d8770be611d12e27cc48ad7bacc72edaa70af3",
+     "image": "images/s2026-spatial_gauges-005-occluded_inventory_stack-adversarial.c.png",
+     "image_sha256": "a851d7570f4e490f07da2687fd395e349f9a3fbb36861890a887bdc02bff2250",
+     "receipt_sha256": "294a3de42cefbd6374f300721821dbaff4fad3690dbebc51189430745b3644a6",
+     "task_id": "s2026-spatial_gauges-005-occluded_inventory_stack-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "needle F1 rotated: 3.5 -> 4.4",
+   "file": "pairs/s2026-spatial_gauges-006-multi_needle_gauge-hard.json",
+   "pair_id": "s2026-spatial_gauges-006-multi_needle_gauge-hard",
+   "pair_sha256": "cd471d66b9763a654c1193bbd163ed652faf0bfdd7ad57948d80c5b47c7cf837",
+   "realism": "phone_capture",
+   "subtype": "multi_needle_gauge",
+   "tasks": [
+    {
+     "answer": "3.5",
+     "graph_sha256": "3c1403133a5d3a777a0674685622bc97940265711d9b4a1274ebd2b39ab3a319",
+     "image": "images/s2026-spatial_gauges-006-multi_needle_gauge-hard.o.png",
+     "image_sha256": "e5fabb9ea5bacb203474c049ce9362740f614b97975ece6727e0902c69a2139c",
+     "receipt_sha256": "8cdb83643b5f239d02656cc14602aaceb84dd9fb74a4d0ba37f5cfe3e834949c",
+     "task_id": "s2026-spatial_gauges-006-multi_needle_gauge-hard.o"
+    },
+    {
+     "answer": "4.4",
+     "graph_sha256": "7650b82451697b5e995b17d6522a9650dd79776b59f60dffbe53e5b7baae0318",
+     "image": "images/s2026-spatial_gauges-006-multi_needle_gauge-hard.c.png",
+     "image_sha256": "d2bc8ecd70d467ad856d746f189054d6b468b9d5c2713233451aec6af2a67ee4",
+     "receipt_sha256": "554c3b774d7bf8277e85317013ad39afc22f6f807c4cfb91bed611d43b64d517",
+     "task_id": "s2026-spatial_gauges-006-multi_needle_gauge-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "rack removed at column 1, row 7",
+   "file": "pairs/s2026-spatial_gauges-007-warehouse_floorplan-adversarial.json",
+   "pair_id": "s2026-spatial_gauges-007-warehouse_floorplan-adversarial",
+   "pair_sha256": "453c046b1335609b64187510ca8083726bf8372b973965d86c7f1d027cf37683",
+   "realism": "glare_jpeg",
+   "subtype": "warehouse_floorplan",
+   "tasks": [
+    {
+     "answer": "D4",
+     "graph_sha256": "9a8594c00a98d2117540996dff73dfd8030c21d092da76e04f82a7b0d1ac2b57",
+     "image": "images/s2026-spatial_gauges-007-warehouse_floorplan-adversarial.o.png",
+     "image_sha256": "ce484897593e8f2bc6ceff277e02edbd1d8042ade3389850d004f3e65df9497b",
+     "receipt_sha256": "657d3919beff445e431f8b97016e016cdc4ac5cfc734e9bf469896259015da1b",
+     "task_id": "s2026-spatial_gauges-007-warehouse_floorplan-adversarial.o"
+    },
+    {
+     "answer": "D3",
+     "graph_sha256": "91f4ee4b178589e81d9583eb8e11b9db1dba9663d433ef027cb3541cc5a30a32",
+     "image": "images/s2026-spatial_gauges-007-warehouse_floorplan-adversarial.c.png",
+     "image_sha256": "79907e51653e652e6d52b55b4bbabe9c7124bdee313ddb4f4a7bee2685d9810a",
+     "receipt_sha256": "af8cc79a1bb2b375b4f7c424927456386c14b2a65146a5b8aceac0d157571aa1",
+     "task_id": "s2026-spatial_gauges-007-warehouse_floorplan-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "pallet P1: crate added to column (2,1)",
+   "file": "pairs/s2026-spatial_gauges-008-occluded_inventory_stack-easy.json",
+   "pair_id": "s2026-spatial_gauges-008-occluded_inventory_stack-easy",
+   "pair_sha256": "52e78ca88c1f7df69c38a1a5e9f19574b432e73e910f53c2c3ae7f923a2b7a81",
+   "realism": "glare_jpeg",
+   "subtype": "occluded_inventory_stack",
+   "tasks": [
+    {
+     "answer": "5",
+     "graph_sha256": "d774e4ae2bb873dbe2ff2c1c3b2abb34275e18f49a0eb100aef6952b94bd6b92",
+     "image": "images/s2026-spatial_gauges-008-occluded_inventory_stack-easy.o.png",
+     "image_sha256": "54fd81f0738a75ddfcce6e41c0c069a39c35d6b8bc2d468f9e31c68ae1c216ab",
+     "receipt_sha256": "5bde8173adec3138bf6a7e7e49e472f257ee846f0c79238ebfa7e29f9b9f581b",
+     "task_id": "s2026-spatial_gauges-008-occluded_inventory_stack-easy.o"
+    },
+    {
+     "answer": "6",
+     "graph_sha256": "3adc00767eb3d5ed757cfe954cd924dfc1fcdadcd7076c6bd3eafc708f77a852",
+     "image": "images/s2026-spatial_gauges-008-occluded_inventory_stack-easy.c.png",
+     "image_sha256": "5bd49912571dbce2a6b020dc66d52b036f66071e1cb74685d6fe3f13719d4154",
+     "receipt_sha256": "2e982170ce447ae23ceed0e144bc190fc76309cf663ccf81973789ad50b93c3d",
+     "task_id": "s2026-spatial_gauges-008-occluded_inventory_stack-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "needle T2 rotated: 26 -> 13",
+   "file": "pairs/s2026-spatial_gauges-009-multi_needle_gauge-adversarial.json",
+   "pair_id": "s2026-spatial_gauges-009-multi_needle_gauge-adversarial",
+   "pair_sha256": "78aa71e2a0f70ffd95e5d92ed977ace18a0fe714103d81eb30811cc369bae8d6",
+   "realism": "phone_capture",
+   "subtype": "multi_needle_gauge",
+   "tasks": [
+    {
+     "answer": "amber",
+     "graph_sha256": "b9e73a4dc789bffb75319fd21e01d0563d09e8be4cc601238a8df4d3d67c2727",
+     "image": "images/s2026-spatial_gauges-009-multi_needle_gauge-adversarial.o.png",
+     "image_sha256": "5ac81a788c85d2b76075c3743d274b932c4d80d09ffcfe881e898dddf7f0f673",
+     "receipt_sha256": "0efaed9bd5ac071cb9cb38ec9feb55757840e23b12fd08593f2fde8abd74effb",
+     "task_id": "s2026-spatial_gauges-009-multi_needle_gauge-adversarial.o"
+    },
+    {
+     "answer": "green",
+     "graph_sha256": "dc73c5ac4d5935e2e97aaa1b075fa12a545cbe58a7400350f063d9ede15ab5a5",
+     "image": "images/s2026-spatial_gauges-009-multi_needle_gauge-adversarial.c.png",
+     "image_sha256": "3504b5a8f33888214f94ef20a9c34499d8f02196b9e900ef0e5f813b31ae7766",
+     "receipt_sha256": "35169d60161032a75015e01c9ffc486ea08898a69a22b63707daabf5987a13e1",
+     "task_id": "s2026-spatial_gauges-009-multi_needle_gauge-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "rack added at column 5, row 2",
+   "file": "pairs/s2026-spatial_gauges-010-warehouse_floorplan-easy.json",
+   "pair_id": "s2026-spatial_gauges-010-warehouse_floorplan-easy",
+   "pair_sha256": "7079ad389720a184085dff79a377cc5f6916ba410286f3cb284e7cdf30cf4ca7",
+   "realism": "scan_print",
+   "subtype": "warehouse_floorplan",
+   "tasks": [
+    {
+     "answer": "D1",
+     "graph_sha256": "1576c3193d4b0de191bd0a6d6d0d524ccf6f18138736af7861f73271d222ae22",
+     "image": "images/s2026-spatial_gauges-010-warehouse_floorplan-easy.o.png",
+     "image_sha256": "4893b498864b78cdcb6f28500fa04d777c6cc7b637c91599dafff7a0b05161ff",
+     "receipt_sha256": "71be9135ee88cfa3fb07fc0c2ac681f2fa3ac4acdcc233889d5648a7a1d80ad4",
+     "task_id": "s2026-spatial_gauges-010-warehouse_floorplan-easy.o"
+    },
+    {
+     "answer": "D2",
+     "graph_sha256": "262b7ff4890c0308de703a0d68bec5a5159598aa2ab715e738ebf06d600ee4c1",
+     "image": "images/s2026-spatial_gauges-010-warehouse_floorplan-easy.c.png",
+     "image_sha256": "9946d1fce5891b1c7d38610bd4553d10e0c62adebddf785a906316a435b5c960",
+     "receipt_sha256": "849b0e143c8670675a906e173d52b1c77c01d4094367657ce3147f0c66921c60",
+     "task_id": "s2026-spatial_gauges-010-warehouse_floorplan-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "pallet P1: crate removed from column (1,2)",
+   "file": "pairs/s2026-spatial_gauges-011-occluded_inventory_stack-medium.json",
+   "pair_id": "s2026-spatial_gauges-011-occluded_inventory_stack-medium",
+   "pair_sha256": "e16ed6e3eab995520d808ee640c916981a46b071235fc8bb11c98c95b04fdb7f",
+   "realism": "clean",
+   "subtype": "occluded_inventory_stack",
+   "tasks": [
+    {
+     "answer": "10",
+     "graph_sha256": "9b3f68bef4fe94858f5aeba79a3de5aa8bc5849e1a1bb124029a13d6243196ea",
+     "image": "images/s2026-spatial_gauges-011-occluded_inventory_stack-medium.o.png",
+     "image_sha256": "84d984d014a097ff64e90d6a378a84fb0f38d96aac5e539c07e7229bf1b98d56",
+     "receipt_sha256": "cb9f656885ab47ef28872e16e8d2eb03362115368d1aac085f9fe857efc3c2a9",
+     "task_id": "s2026-spatial_gauges-011-occluded_inventory_stack-medium.o"
+    },
+    {
+     "answer": "9",
+     "graph_sha256": "09b361da7bd8b0634c253937a414b8dbbe11086b6cfdaa939f59e9dc50035b74",
+     "image": "images/s2026-spatial_gauges-011-occluded_inventory_stack-medium.c.png",
+     "image_sha256": "537ca3fd6f5d3cf0074eac1efc157ee1c8eae9958fa99dd7589b634b4065e770",
+     "receipt_sha256": "b3ca0549ced1965e2d7d2df14920492d4705ea02d2ac88bb55620d53b11b9154",
+     "task_id": "s2026-spatial_gauges-011-occluded_inventory_stack-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "needle F1 rotated: 55 -> 65",
+   "file": "pairs/s2026-spatial_gauges-012-multi_needle_gauge-easy.json",
+   "pair_id": "s2026-spatial_gauges-012-multi_needle_gauge-easy",
+   "pair_sha256": "e479c2d5938839b92489bcbbc46867ff141933da727057d71c22e8138150b65b",
+   "realism": "clean",
+   "subtype": "multi_needle_gauge",
+   "tasks": [
+    {
+     "answer": "amber",
+     "graph_sha256": "3664505c0ef1c5b8eae0d0d4cc2c036eb9d3bceb653bc74cff3cb79253cfdb91",
+     "image": "images/s2026-spatial_gauges-012-multi_needle_gauge-easy.o.png",
+     "image_sha256": "2e3dd21de3f3a36a42520e63c9c285983c15c2674409a1879b4ca96804f662fb",
+     "receipt_sha256": "ab43608d46aa6082c925e7b5da0c36517871503eb44bc6279c7a4d312b362915",
+     "task_id": "s2026-spatial_gauges-012-multi_needle_gauge-easy.o"
+    },
+    {
+     "answer": "red",
+     "graph_sha256": "8aac5c5be8b98dd9c1018f37a9a6138551340b60afad70202041115b89ebe9b7",
+     "image": "images/s2026-spatial_gauges-012-multi_needle_gauge-easy.c.png",
+     "image_sha256": "e07658fa63732738d4c363dfd32c3424064a59e4ffa9b925f54bad4d176d588d",
+     "receipt_sha256": "86b47abebc0b2f6aadfcf2e3554095df04b037b1eb9632451971a0e6990e33c6",
+     "task_id": "s2026-spatial_gauges-012-multi_needle_gauge-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "rack removed at column 4, row 5",
+   "file": "pairs/s2026-spatial_gauges-013-warehouse_floorplan-medium.json",
+   "pair_id": "s2026-spatial_gauges-013-warehouse_floorplan-medium",
+   "pair_sha256": "44099330da6b84f627e20fc9ea680ee738032b2fc95830c801c43cac325ad888",
+   "realism": "clean",
+   "subtype": "warehouse_floorplan",
+   "tasks": [
+    {
+     "answer": "D3",
+     "graph_sha256": "5731c006b82ea17cad87680deca769c831f518f4d35b1580ae881e50b0d1128f",
+     "image": "images/s2026-spatial_gauges-013-warehouse_floorplan-medium.o.png",
+     "image_sha256": "a9ef253b363c9b3ceb5922ccfe9e79d9922c131087ae3a9c048fbb0922ae76af",
+     "receipt_sha256": "a7ea842276ed0f002445405d28a7f522ff69fcb8672d580ebb2aeaff04028101",
+     "task_id": "s2026-spatial_gauges-013-warehouse_floorplan-medium.o"
+    },
+    {
+     "answer": "D2",
+     "graph_sha256": "9782af170909a52f3a475f0e79806983ff1f08376f75e7779c5faccd3b62ff14",
+     "image": "images/s2026-spatial_gauges-013-warehouse_floorplan-medium.c.png",
+     "image_sha256": "f14c430ecd53413bcccdedfa3c29b08a67ba5ed656d6c8178bccd979006f39c6",
+     "receipt_sha256": "8c7367e02e16b9dee33a0aee61d969ced2ee2e3b79e2b39564e4061ae75ff7bb",
+     "task_id": "s2026-spatial_gauges-013-warehouse_floorplan-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "pallet P1: crate added to column (2,1)",
+   "file": "pairs/s2026-spatial_gauges-014-occluded_inventory_stack-hard.json",
+   "pair_id": "s2026-spatial_gauges-014-occluded_inventory_stack-hard",
+   "pair_sha256": "ea7e6f76211c4f8313304efaeaafb87e2d3c69c2c431a9402eee0f11fe3ea317",
+   "realism": "glare_jpeg",
+   "subtype": "occluded_inventory_stack",
+   "tasks": [
+    {
+     "answer": "15",
+     "graph_sha256": "d082e4681d2b9dd96b577880fc2f7f15da5bc957297c6b479dfa29c987bf3454",
+     "image": "images/s2026-spatial_gauges-014-occluded_inventory_stack-hard.o.png",
+     "image_sha256": "90f78bf997cba71ff8daaac36d83f45c28493bbe91ded4fcf9e70ced6e993931",
+     "receipt_sha256": "975bd43358fb678c205dcb3c53a445d9d0712ec3dcf3bd32ae433cf50a8581e5",
+     "task_id": "s2026-spatial_gauges-014-occluded_inventory_stack-hard.o"
+    },
+    {
+     "answer": "16",
+     "graph_sha256": "192d77294096cdd98f37eed21ecfa6fe5bbd280bc77c1cb44ef48af335da50a4",
+     "image": "images/s2026-spatial_gauges-014-occluded_inventory_stack-hard.c.png",
+     "image_sha256": "668bef085c2d89e8a10e538abc22e7e6fb61bee5488d45c89df603f9d864da1e",
+     "receipt_sha256": "2050ddd143390cd98bd0013a9afe0a360f65b393314e39fe46ded94715660404",
+     "task_id": "s2026-spatial_gauges-014-occluded_inventory_stack-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "needle F1 rotated: 80 -> 18",
+   "file": "pairs/s2026-spatial_gauges-015-multi_needle_gauge-medium.json",
+   "pair_id": "s2026-spatial_gauges-015-multi_needle_gauge-medium",
+   "pair_sha256": "9ad20f9cc927eaea94d66c79940a2e98eb5fce5ca5403ab2657b30f11114f1fd",
+   "realism": "clean",
+   "subtype": "multi_needle_gauge",
+   "tasks": [
+    {
+     "answer": "amber",
+     "graph_sha256": "9b08294e1f0a907032957a4321396d4a4f115e1855e473211431cf674415c1bf",
+     "image": "images/s2026-spatial_gauges-015-multi_needle_gauge-medium.o.png",
+     "image_sha256": "f416e1a5b1f41a8b70248de633c5c93dcf15653708be81551723bc6786bdabb5",
+     "receipt_sha256": "07aa92fc2e7c7688a3649f26e383ce479d59c922d256bb2b38c3468cf9d48a31",
+     "task_id": "s2026-spatial_gauges-015-multi_needle_gauge-medium.o"
+    },
+    {
+     "answer": "green",
+     "graph_sha256": "d6ff1cfefbc713c9ae3862b09443da983f45d25245716c25ca8875ae6a425797",
+     "image": "images/s2026-spatial_gauges-015-multi_needle_gauge-medium.c.png",
+     "image_sha256": "284b3360fb6e4a10a90fab2f92a3c2f5032ea2807c6c79f7f3462cf872c9338f",
+     "receipt_sha256": "30e6c36799bc79eacdf7f3ed7e537882741e3544d939a1e6dc22b735278e3051",
+     "task_id": "s2026-spatial_gauges-015-multi_needle_gauge-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "rack added at column 7, row 5",
+   "file": "pairs/s2026-spatial_gauges-016-warehouse_floorplan-hard.json",
+   "pair_id": "s2026-spatial_gauges-016-warehouse_floorplan-hard",
+   "pair_sha256": "831a004fb4e6799917e15596c73d722c453dc440198d8c143ee623b6e9de15e1",
+   "realism": "clean",
+   "subtype": "warehouse_floorplan",
+   "tasks": [
+    {
+     "answer": "D2",
+     "graph_sha256": "22ac6b3333d1df87a61773ae33155491741f9204120b9c69e382020716531f12",
+     "image": "images/s2026-spatial_gauges-016-warehouse_floorplan-hard.o.png",
+     "image_sha256": "97dc676fac443b42cdd5d953e8be4c7d4d3746abcb5c5ae608059c9e51a05134",
+     "receipt_sha256": "14fb42f46f81fc1889ed2c73ca5803918a8d623fe3e838d35208dbbec3ce87fe",
+     "task_id": "s2026-spatial_gauges-016-warehouse_floorplan-hard.o"
+    },
+    {
+     "answer": "D3",
+     "graph_sha256": "9f2c786265ed8d2d68de25699dfb2925d7c011d603d86e6bcc6a3ea17c54c29c",
+     "image": "images/s2026-spatial_gauges-016-warehouse_floorplan-hard.c.png",
+     "image_sha256": "8034fd3f76e3aad20861dc07b48e280e4754fbdc8445da626571c80c9707bb7b",
+     "receipt_sha256": "42d66a27bfb9e45fc9aa2e42f176e6c3be221dacf02c98ad61f4e488895b3cc6",
+     "task_id": "s2026-spatial_gauges-016-warehouse_floorplan-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "pallet P2: crate removed from column (3,2)",
+   "file": "pairs/s2026-spatial_gauges-017-occluded_inventory_stack-adversarial.json",
+   "pair_id": "s2026-spatial_gauges-017-occluded_inventory_stack-adversarial",
+   "pair_sha256": "29b62103634c1cd356fecd72e7506ee140bbb617f8029452667aa1745adbc0c3",
+   "realism": "scan_print",
+   "subtype": "occluded_inventory_stack",
+   "tasks": [
+    {
+     "answer": "16",
+     "graph_sha256": "c45cd18a8d11685a73ddfbd15f54f9fe1b4d22e9f157e66b11e15dd931680c3e",
+     "image": "images/s2026-spatial_gauges-017-occluded_inventory_stack-adversarial.o.png",
+     "image_sha256": "e94ee6acd9058a325b43312427887c2818abb6f412bef9df9e437d9d8e9fb1eb",
+     "receipt_sha256": "c54d1e6de4a85637726938d215097e9ebf738005e4f2317838fb7aead8b34e46",
+     "task_id": "s2026-spatial_gauges-017-occluded_inventory_stack-adversarial.o"
+    },
+    {
+     "answer": "15",
+     "graph_sha256": "dfc22adcf434f8fd66bc0219e14178cd48f9d504bf4c48c89a83758bb0716c69",
+     "image": "images/s2026-spatial_gauges-017-occluded_inventory_stack-adversarial.c.png",
+     "image_sha256": "cb5fe4736b2810a01a095e78123e268ff14c249ae0269c70e1bfd9eff5ed00c9",
+     "receipt_sha256": "19fccbcdf67ccd2ef8f7f610d10535c37401d8658c9315e99524547fc783bb71",
+     "task_id": "s2026-spatial_gauges-017-occluded_inventory_stack-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "needle T2 rotated: 82 -> 37",
+   "file": "pairs/s2026-spatial_gauges-018-multi_needle_gauge-hard.json",
+   "pair_id": "s2026-spatial_gauges-018-multi_needle_gauge-hard",
+   "pair_sha256": "9e395e172e02c4c7122312b19d9f3d394e390dfd11e875b8b677c6dc0b4c41e2",
+   "realism": "scan_print",
+   "subtype": "multi_needle_gauge",
+   "tasks": [
+    {
+     "answer": "amber",
+     "graph_sha256": "5478a33101564bd6b757c2f90e1afd07a8ed843310c37efd6fbf5d6908b530d2",
+     "image": "images/s2026-spatial_gauges-018-multi_needle_gauge-hard.o.png",
+     "image_sha256": "1feffb10f4aa3837b15abbbb6fffe6e1c6a3f671b424b0eb25885e8708b5eee2",
+     "receipt_sha256": "aaf4b971f896c35661db17decc2459fd27b71811f8cb1ab1ddb0a09d64e59b7a",
+     "task_id": "s2026-spatial_gauges-018-multi_needle_gauge-hard.o"
+    },
+    {
+     "answer": "red",
+     "graph_sha256": "43b45e0a8f1ba3753390c51b18dd40da2947769f19a90d03a017d6bf75b1365b",
+     "image": "images/s2026-spatial_gauges-018-multi_needle_gauge-hard.c.png",
+     "image_sha256": "00f8974276ec4fb02bdf5e252f2ce831e546cfcae8291764e5cb1c4ea46dd155",
+     "receipt_sha256": "f5096318fef57158f98a13737677c5a053208d5d6d0014fb187d51196594ac68",
+     "task_id": "s2026-spatial_gauges-018-multi_needle_gauge-hard.c"
+    }
+   ],
+   "tier": "hard"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "rack removed at column 5, row 8",
+   "file": "pairs/s2026-spatial_gauges-019-warehouse_floorplan-adversarial.json",
+   "pair_id": "s2026-spatial_gauges-019-warehouse_floorplan-adversarial",
+   "pair_sha256": "bb07f065d3156797c8048027acbf146b7ee5207bb5ed647f93afba24914541de",
+   "realism": "phone_capture",
+   "subtype": "warehouse_floorplan",
+   "tasks": [
+    {
+     "answer": "D3",
+     "graph_sha256": "9132dd5abac71840a54bc623e94748b742ddfbba4e685264ccd660c61b2b4153",
+     "image": "images/s2026-spatial_gauges-019-warehouse_floorplan-adversarial.o.png",
+     "image_sha256": "42aab2c672343a467e1c8a40aace2c3bf8fda36d607f9456f927607e47ce4756",
+     "receipt_sha256": "317a56cbeda64b3a6f302d1deb9349ec4d434021c50a9b41670cf6563e226692",
+     "task_id": "s2026-spatial_gauges-019-warehouse_floorplan-adversarial.o"
+    },
+    {
+     "answer": "D1",
+     "graph_sha256": "ec135845956e4e984f066691e2c9716b910e2bade2fce3561386c64219b6b631",
+     "image": "images/s2026-spatial_gauges-019-warehouse_floorplan-adversarial.c.png",
+     "image_sha256": "9fbd96ebc118e1051525ec55316492e1f7f8f1162d2020ec319689e466b2b026",
+     "receipt_sha256": "f7080d9d8faf6af4e5e404cabb2b439556470b8918a6c3fd93b62056523b570c",
+     "task_id": "s2026-spatial_gauges-019-warehouse_floorplan-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "pallet P1: crate removed from column (2,2)",
+   "file": "pairs/s2026-spatial_gauges-020-occluded_inventory_stack-easy.json",
+   "pair_id": "s2026-spatial_gauges-020-occluded_inventory_stack-easy",
+   "pair_sha256": "903774f71c3b2cd2cd6ca4c0df8554837316bd73972a6cc7b5334487e2c74537",
+   "realism": "glare_jpeg",
+   "subtype": "occluded_inventory_stack",
+   "tasks": [
+    {
+     "answer": "6",
+     "graph_sha256": "b94d518726c219353ba948cdad7fd243f2e000b4a22e15e80cce87501b7ca57c",
+     "image": "images/s2026-spatial_gauges-020-occluded_inventory_stack-easy.o.png",
+     "image_sha256": "4b11900f1a7fcecebe43990f6f21ccb86b0e701f318a6e9ba052bdd41ae4ff07",
+     "receipt_sha256": "76c584663731a6bfcb5ac20f55ccb55ae6d06e735d0ae2d068357f3ce778d57d",
+     "task_id": "s2026-spatial_gauges-020-occluded_inventory_stack-easy.o"
+    },
+    {
+     "answer": "5",
+     "graph_sha256": "ef47867f83f8c9884113fe0ec0a8f40b7329f032b15b6ed929e2307fea3e1201",
+     "image": "images/s2026-spatial_gauges-020-occluded_inventory_stack-easy.c.png",
+     "image_sha256": "07ed37ae380362b018e98adb34f30e7179a62f608a886df83b2dd2b9a17b2c75",
+     "receipt_sha256": "1a0fba2684279cd5f97f7061b88133ff3b36ed07e24a3f806bfc98dbd25179be",
+     "task_id": "s2026-spatial_gauges-020-occluded_inventory_stack-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "needle P3 rotated: 49 -> 42",
+   "file": "pairs/s2026-spatial_gauges-021-multi_needle_gauge-adversarial.json",
+   "pair_id": "s2026-spatial_gauges-021-multi_needle_gauge-adversarial",
+   "pair_sha256": "157b4350ab7ddb6b7d961538374770d33dc0f5a50fc100bc53a8efd574ff93c5",
+   "realism": "clean",
+   "subtype": "multi_needle_gauge",
+   "tasks": [
+    {
+     "answer": "49",
+     "graph_sha256": "579396723a93f5e1f54a16b7671b9750a22b9fd648cc85a3cd3078b67ce65d18",
+     "image": "images/s2026-spatial_gauges-021-multi_needle_gauge-adversarial.o.png",
+     "image_sha256": "328c4c5be0bf0021ae5edef3151f4e67e4f240b8a5c4e917398c8dba79e305df",
+     "receipt_sha256": "a77325b65f252ffe08f376875f37bc0811ecf5f21ad7daaaf35db0ac4dae4cd1",
+     "task_id": "s2026-spatial_gauges-021-multi_needle_gauge-adversarial.o"
+    },
+    {
+     "answer": "42",
+     "graph_sha256": "0975a9759da5e52b74a8618136ebc7ca0768e604a9861a0d7bc1eb5291ffe532",
+     "image": "images/s2026-spatial_gauges-021-multi_needle_gauge-adversarial.c.png",
+     "image_sha256": "ce50b78e29767562a25f53c990c1120c98aa347ac3c440fe53de7cb2fab80ce1",
+     "receipt_sha256": "0313fc7532bc0bd66c364c2cb74bde8aae385164595faad0d1561fcb86401c04",
+     "task_id": "s2026-spatial_gauges-021-multi_needle_gauge-adversarial.c"
+    }
+   ],
+   "tier": "adversarial"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "rack removed at column 4, row 1",
+   "file": "pairs/s2026-spatial_gauges-022-warehouse_floorplan-easy.json",
+   "pair_id": "s2026-spatial_gauges-022-warehouse_floorplan-easy",
+   "pair_sha256": "6599d08a64b775caa0f3a7b035881674723d31831f259adea286b188a643698e",
+   "realism": "clean",
+   "subtype": "warehouse_floorplan",
+   "tasks": [
+    {
+     "answer": "D2",
+     "graph_sha256": "d3213ddbb69787be3d1eb9e5e6d00ae8f8f82d6634be19c47235bf169d637ff6",
+     "image": "images/s2026-spatial_gauges-022-warehouse_floorplan-easy.o.png",
+     "image_sha256": "a6ca1e0fcfd55d3fb542d34e6bbf7a50bb4378ebcbb9798e28c3575bfc4a598a",
+     "receipt_sha256": "140cebe829bb452cc7356c9d3907d8b167db48634fdd96563e42a551169bb5e9",
+     "task_id": "s2026-spatial_gauges-022-warehouse_floorplan-easy.o"
+    },
+    {
+     "answer": "D1",
+     "graph_sha256": "d643339ef5f4d79501fa914363936cb0f675be90ca800c9ef7f1cc060c757620",
+     "image": "images/s2026-spatial_gauges-022-warehouse_floorplan-easy.c.png",
+     "image_sha256": "116fca89bd320da254adb3ee1231a55d7078e99fa410ead8fc89ec45547f8f5f",
+     "receipt_sha256": "50872cfec10239d5060ba2049d20be3cb9de30ecfad16c66bda50d79c8563c4e",
+     "task_id": "s2026-spatial_gauges-022-warehouse_floorplan-easy.c"
+    }
+   ],
+   "tier": "easy"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "pallet P2: crate removed from column (1,2)",
+   "file": "pairs/s2026-spatial_gauges-023-occluded_inventory_stack-medium.json",
+   "pair_id": "s2026-spatial_gauges-023-occluded_inventory_stack-medium",
+   "pair_sha256": "2d0cac339e16df730f7ead7dfa22415809938b354b31688bb1cab4b857f980b9",
+   "realism": "glare_jpeg",
+   "subtype": "occluded_inventory_stack",
+   "tasks": [
+    {
+     "answer": "10",
+     "graph_sha256": "60d80962c8e0b3c196be98b66c63b8cf28d9a345f91156fbee8a2351bb87eacf",
+     "image": "images/s2026-spatial_gauges-023-occluded_inventory_stack-medium.o.png",
+     "image_sha256": "c43cdb8ac6a13ed415813b46742d04c38db13cec627fc78b8debc04334a432bd",
+     "receipt_sha256": "d907f3c188489066ab75022543c9ab6bea61703440b7190d61546e7c2fb1d6f4",
+     "task_id": "s2026-spatial_gauges-023-occluded_inventory_stack-medium.o"
+    },
+    {
+     "answer": "9",
+     "graph_sha256": "d9cbc7bb9cad32c2609770ed7e6af4679f6cf05edd277a862c2e937b87820622",
+     "image": "images/s2026-spatial_gauges-023-occluded_inventory_stack-medium.c.png",
+     "image_sha256": "a08177db411d9379c2a54bea35f99ea14bf81f674a41b02c5bf1b231c06eb3c4",
+     "receipt_sha256": "e1b75090faa7282b649d36d15564318e791e00922b9e9a70bee0ad2c9b4fd133",
+     "task_id": "s2026-spatial_gauges-023-occluded_inventory_stack-medium.c"
+    }
+   ],
+   "tier": "medium"
+  },
+  {
+   "domain": "spatial_gauges",
+   "edit": "needle F1 rotated: 7.7 -> 6.5",
+   "file": "pairs/s2026-spatial_gauges-024-multi_needle_gauge-easy.json",
+   "pair_id": "s2026-spatial_gauges-024-multi_needle_gauge-easy",
+   "pair_sha256": "68604d279b9d1bceb942223606ee679a5da77adaa6307fd404bd5227b6423fd0",
+   "realism": "clean",
+   "subtype": "multi_needle_gauge",
+   "tasks": [
+    {
+     "answer": "red",
+     "graph_sha256": "2facf6d6a6829edce6e2f6d8f1651643607fa7d1e24b73040efc45a09a33afa1",
+     "image": "images/s2026-spatial_gauges-024-multi_needle_gauge-easy.o.png",
+     "image_sha256": "96cb82aeb518ed6f906c95e962c98a7d9bdb8bbedd56055233880269e29ea6f5",
+     "receipt_sha256": "b7eaf3d0367a586ec4367274ca21d45477bdb397adc6c9e1ca9c761de87abb5f",
+     "task_id": "s2026-spatial_gauges-024-multi_needle_gauge-easy.o"
+    },
+    {
+     "answer": "amber",
+     "graph_sha256": "c50c5e3ac5a3e105b97c1a71546524249efd23d13eab99f17886a6a23768812c",
+     "image": "images/s2026-spatial_gauges-024-multi_needle_gauge-easy.c.png",
+     "image_sha256": "7eaf0e7f5d1889d911fc4145c433ea76bc7206908745280bf34ee6479c66ff1d",
+     "receipt_sha256": "4b7f7a4418f56ea55a9f78b132f07a46e6ed59985024df3e5caf50c2e0e10256",
+     "task_id": "s2026-spatial_gauges-024-multi_needle_gauge-easy.c"
+    }
+   ],
+   "tier": "easy"
+  }
+ ],
+ "realism": {
+  "downscale": null,
+  "glare": null,
+  "jpeg_quality": null,
+  "preset": "enterprise_mix",
+  "skew_deg": null,
+  "strength": 1.0,
+  "tilt_x_deg": null,
+  "tilt_y_deg": null
+ },
+ "rejection_counts": {
+  "low_wcag_contrast": 3,
+  "post_realism_illegible": 7,
+  "twin_edit_invisible": 1,
+  "unsatisfiable_constraint": 34
+ },
+ "seed": 2026
+}

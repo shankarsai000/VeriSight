@@ -1,0 +1,23 @@
+<section id="results" class="content">
+<img class="band" src="/_blob/69894e2437c58d58fd3135c8857a3e00" alt="Innodata and Hack2Skill logos, Innodata AI Hackathon">
+<div class="foot"></div>
+<h2 class="title">Results: 13 real models on Core-200 (100 twin pairs)</h2>
+<table class="res" style="margin-top:20px">
+<tr><th style="width:31%; padding:0.25em 0.6em; text-align:left">Model</th><th style="width:15%; text-align:left">Runs on</th><th style="width:10%; text-align:right">Tasks</th><th style="width:11%; text-align:right">AA</th><th style="width:11%; text-align:right">GA</th><th style="width:11%; text-align:right">JGA</th><th style="width:11%; text-align:right">CPC</th></tr>
+<tr><td>gemini-4-hydrogen</td><td>API, paid</td><td style="text-align:right">174*</td><td style="text-align:right">100.0</td><td style="text-align:right">100.0</td><td style="text-align:right">100.0</td><td style="text-align:right">100.0</td></tr>
+<tr><td>gemini-4-carbon</td><td>API, paid</td><td style="text-align:right">196*</td><td style="text-align:right">99.5</td><td style="text-align:right">99.5</td><td style="text-align:right">99.5</td><td style="text-align:right">99.0</td></tr>
+<tr><td>gemini-4-argon</td><td>API, paid</td><td style="text-align:right">200</td><td style="text-align:right">98.5</td><td style="text-align:right">99.5</td><td style="text-align:right">98.5</td><td style="text-align:right">97.0</td></tr>
+<tr><td>gemini-4-neon</td><td>API, paid</td><td style="text-align:right">130*</td><td style="text-align:right">98.5</td><td style="text-align:right">97.7</td><td style="text-align:right">97.7</td><td style="text-align:right">95.4</td></tr>
+<tr><td>gemini-3.8-flash</td><td>API, paid</td><td style="text-align:right">200</td><td style="text-align:right">86.5</td><td style="text-align:right">93.5</td><td style="text-align:right">84.5</td><td style="text-align:right">77.0</td></tr>
+<tr><td>gemini-3.1-pro-preview</td><td>API, paid</td><td style="text-align:right">200</td><td style="text-align:right">86.5</td><td style="text-align:right">88.5</td><td style="text-align:right">81.5</td><td style="text-align:right">76.0</td></tr>
+<tr><td>gemini-3.5-flash</td><td>API, paid</td><td style="text-align:right">200</td><td style="text-align:right">83.5</td><td style="text-align:right">87.5</td><td style="text-align:right">81.0</td><td style="text-align:right">72.0</td></tr>
+<tr><td>qwen3.8 27B</td><td>DGX Spark</td><td style="text-align:right">200</td><td style="text-align:right">56.5</td><td style="text-align:right">75.5</td><td style="text-align:right">54.5</td><td style="text-align:right">40.0</td></tr>
+<tr><td>gemini-3.1-flash-lite</td><td>API, free</td><td style="text-align:right">200</td><td style="text-align:right">64.5</td><td style="text-align:right">67.5</td><td style="text-align:right">52.0</td><td style="text-align:right">37.0</td></tr>
+<tr><td>gemini-3.5-flash-lite</td><td>API, free</td><td style="text-align:right">200</td><td style="text-align:right">61.5</td><td style="text-align:right">54.0</td><td style="text-align:right">41.0</td><td style="text-align:right">27.0</td></tr>
+<tr><td>gemma4 31B</td><td>DGX Spark</td><td style="text-align:right">200</td><td style="text-align:right">61.5</td><td style="text-align:right">52.5</td><td style="text-align:right">35.0</td><td style="text-align:right">22.0</td></tr>
+<tr><td>qwen3.6 35B-A3B</td><td>DGX Spark</td><td style="text-align:right">200</td><td style="text-align:right">55.0</td><td style="text-align:right">50.5</td><td style="text-align:right">35.0</td><td style="text-align:right">22.0</td></tr>
+<tr><td>muse-glimmer 30B</td><td>DGX Spark</td><td style="text-align:right">170*</td><td style="text-align:right">91.2</td><td style="text-align:right">39.4</td><td style="text-align:right">34.7</td><td style="text-align:right">24.7</td></tr>
+</table>
+<p class="note">% · AA answer correct · GA evidence point inside target · JGA both · CPC both twins JGA. Sorted by JGA. * Scored on complete pairs only: the rest got no usable reply (reasoning used the whole 2,048-token budget, or a local timeout), so starred rows are upper bounds. 95% intervals are in FINAL_REPORT.</p>
+<aside>Every number here is recomputed from 2,895 raw replies in the ledger; nothing is typed in by hand. The benchmark separates models across a wide range, from about 35% to 85% joint grounded accuracy below the Gemini 4 family, which is near the ceiling on this core set. Starred rows had some tasks with no usable reply; we report them as missing, not as wrong, and say they are upper bounds.</aside>
+</section>

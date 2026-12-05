@@ -1,0 +1,15 @@
+<section id="tech" class="content">
+<img class="band" src="/_blob/69894e2437c58d58fd3135c8857a3e00" alt="Innodata and Hack2Skill logos, Innodata AI Hackathon">
+<div class="foot"></div>
+<h2 class="title">Technologies used in the solution</h2>
+<div style="margin-top:28px">
+<div class="trow first"><p class="tlabel">Core factory</p><div class="chips"><p class="chip">Python 3.12</p><p class="chip">Pydantic</p><p class="chip">NumPy</p><p class="chip">Matplotlib 3.10.3 (pinned)</p><p class="chip">OpenCV</p><p class="chip">Pillow</p></div></div>
+<div class="trow"><p class="tlabel">UI rendering</p><div class="chips"><p class="chip">Playwright + headless Chromium</p><p class="chip">DOM bounding boxes for polygons</p><p class="chip">pinned fonts (SHA-256)</p></div></div>
+<div class="trow"><p class="tlabel">Evaluation</p><div class="chips"><p class="chip">httpx async</p><p class="chip">SQLite response ledger</p><p class="chip">token-bucket rate limiter</p><p class="chip">Wilson CIs, exact McNemar</p></div></div>
+<div class="trow"><p class="tlabel">API and Studio</p><div class="chips"><p class="chip">FastAPI</p><p class="chip">Uvicorn</p><p class="chip">Typer CLI</p><p class="chip">React</p><p class="chip">TypeScript</p><p class="chip">Vite</p><p class="chip">Tailwind</p></div></div>
+<div class="trow"><p class="tlabel">Models evaluated</p><div class="chips"><p class="chip">Gemini API (paid and free tier)</p><p class="chip">Ollama on NVIDIA DGX Spark</p><p class="chip">qwen3.6, qwen3.8, gemma4, muse-glimmer</p></div></div>
+<div class="trow"><p class="tlabel">Quality</p><div class="chips"><p class="chip">pytest: 219 tests passing</p><p class="chip">35-case QA harness</p><p class="chip">byte-identical rerun checks</p><p class="chip">clean-clone test</p></div></div>
+<div class="trow"><p class="tlabel">Built with</p><div class="chips"><p class="chip">Claude Code</p><p class="chip">uv</p><p class="chip">Git</p></div></div>
+</div>
+<aside>The stack is deliberately plain: Python with a pinned Matplotlib so image hashes stay stable, Chromium for the enterprise UI domain, SQLite for the ledger, FastAPI and React for the Studio. Models were evaluated through the Gemini API and locally through Ollama on a DGX Spark. 219 automated tests pass.</aside>
+</section>

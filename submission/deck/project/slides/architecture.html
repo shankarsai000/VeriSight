@@ -1,0 +1,47 @@
+<section id="architecture" class="content">
+<img class="band" src="/_blob/69894e2437c58d58fd3135c8857a3e00" alt="Innodata and Hack2Skill logos, Innodata AI Hackathon">
+<div class="foot"></div>
+<h2 class="title">Architecture diagram of the solution</h2>
+<div style="display:flex; flex-direction:column; gap:18px; margin-top:28px">
+<div class="layer">
+<div class="layer-name"><p class="ln">Interfaces</p><p class="ls">how people use it</p></div>
+<div class="mods">
+<div class="mod"><p class="mt">CLI · verisight</p><p class="md">generate, verify, benchmark, report, export</p></div>
+<div class="mod"><p class="mt">Studio</p><p class="md">React + Vite + Tailwind, five tabs</p></div>
+<div class="mod"><p class="mt">FastAPI server</p><p class="md">zero-key replay and live factory</p></div>
+</div>
+</div>
+<div class="layer">
+<div class="layer-name"><p class="ln">Factory</p><p class="ls">spec → pixels</p></div>
+<div class="mods">
+<div class="mod zero"><p class="mt">Domains</p><p class="md">build, mutate, solve, render per subtype</p></div>
+<div class="mod zero"><p class="mt">Renderers</p><p class="md">Matplotlib primitives, Chromium DOM boxes</p></div>
+<div class="mod zero"><p class="mt">Realism</p><p class="md">photometric effects, exact homography</p></div>
+<div class="mod zero"><p class="mt">Pixel auditor</p><p class="md">contrast, overlap, size, twin locality</p></div>
+</div>
+</div>
+<div class="layer">
+<div class="layer-name"><p class="ln">Verify &amp; evaluate</p><p class="ls">grading and probing</p></div>
+<div class="mods">
+<div class="mod zero"><p class="mt">reward_core</p><p class="md">stdlib verifier, AA GA JGA CPC PFR</p></div>
+<div class="mod zero"><p class="mt">Blind gate</p><p class="md">static bound and blank-image test</p></div>
+<div class="mod llm"><p class="mt">Eval runner</p><p class="md">async, cached, rate-limited, resumable</p></div>
+<div class="mod llm"><p class="mt">Seeker</p><p class="md">failure cliffs, crop-on-zoom</p></div>
+</div>
+</div>
+<div class="layer">
+<div class="layer-name"><p class="ln">Data &amp; models</p><p class="ls">storage and targets</p></div>
+<div class="mods">
+<div class="mod"><p class="mt">Dataset folder</p><p class="md">PNGs, pair JSON, Merkle manifest</p></div>
+<div class="mod"><p class="mt">cache.db ledger</p><p class="md">SQLite, keyed by image + prompt hash</p></div>
+<div class="mod llm"><p class="mt">Gemini API</p><p class="md">paid and free tier, 9 models</p></div>
+<div class="mod llm"><p class="mt">Ollama, DGX Spark</p><p class="md">4 open-weight models, local</p></div>
+</div>
+</div>
+</div>
+<div class="legend">
+<p class="key-g">Green border: deterministic code, no model calls</p>
+<p class="key-o">Orange border: the only places a model is called</p>
+</div>
+<aside>Four layers. The green modules never call a model: ground truth and grading are code. Models are only called in the evaluation runner and the seeker, through the ledger, which is what makes every reported number replayable. We ran nine Gemini models over the API and four open-weight models locally on an NVIDIA DGX Spark.</aside>
+</section>

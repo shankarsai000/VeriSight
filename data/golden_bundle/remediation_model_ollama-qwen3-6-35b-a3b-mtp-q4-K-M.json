@@ -1,0 +1,2084 @@
+{
+ "n": 130,
+ "zoomed": 117,
+ "turn1_JGA": {
+  "k": 0,
+  "n": 130,
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.0287
+  ]
+ },
+ "turn2_JGA": {
+  "k": 16,
+  "n": 130,
+  "rate": 0.1231,
+  "ci95": [
+   0.0772,
+   0.1906
+  ]
+ },
+ "turn1_AA": {
+  "k": 40,
+  "n": 130,
+  "rate": 0.3077,
+  "ci95": [
+   0.2348,
+   0.3916
+  ]
+ },
+ "turn2_AA": {
+  "k": 24,
+  "n": 130,
+  "rate": 0.1846,
+  "ci95": [
+   0.1273,
+   0.26
+  ]
+ },
+ "delta_zoom_JGA": 0.1231,
+ "delta_zoom_AA": -0.1231,
+ "recovered": 16,
+ "regressed": 0,
+ "target_in_crop": {
+  "k": 85,
+  "n": 117,
+  "rate": 0.7265,
+  "ci95": [
+   0.6395,
+   0.7991
+  ]
+ },
+ "model": "ollama:qwen3.6:35b-a3b-mtp-q4_K_M",
+ "mode": "model",
+ "only_failed": true,
+ "prompt_version": "v1.0",
+ "rows": [
+  {
+   "task_id": "s2026-charts-000-dual_axis_mismatch-easy.c",
+   "subtype": "dual_axis_mismatch",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    525.0,
+    87.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-001-log_scale_trap-medium.o",
+   "subtype": "log_scale_trap",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.367,
+   "crop": [
+    150.0,
+    0.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-002-stacked_waterfall-hard.o",
+   "subtype": "stacked_waterfall",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    413.0,
+    182.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-002-stacked_waterfall-hard.c",
+   "subtype": "stacked_waterfall",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    413.0,
+    254.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-003-broken_truncated_axis-adversarial.o",
+   "subtype": "broken_truncated_axis",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.9885,
+   "crop": [
+    469.0,
+    495.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-003-broken_truncated_axis-adversarial.c",
+   "subtype": "broken_truncated_axis",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.6459,
+   "crop": [
+    450.0,
+    195.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-004-small_multiples_grid-easy.o",
+   "subtype": "small_multiples_grid",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    0.0,
+    160.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-004-small_multiples_grid-easy.c",
+   "subtype": "small_multiples_grid",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    90.0,
+    45.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-005-dual_axis_mismatch-medium.o",
+   "subtype": "dual_axis_mismatch",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": true,
+   "target_visible": 0.25,
+   "crop": [
+    0.0,
+    33.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-005-dual_axis_mismatch-medium.c",
+   "subtype": "dual_axis_mismatch",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    0.0,
+    505.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-006-log_scale_trap-hard.c",
+   "subtype": "log_scale_trap",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": false,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": null
+  },
+  {
+   "task_id": "s2026-charts-007-stacked_waterfall-adversarial.o",
+   "subtype": "stacked_waterfall",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    301.0,
+    315.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-007-stacked_waterfall-adversarial.c",
+   "subtype": "stacked_waterfall",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    303.0,
+    268.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-009-small_multiples_grid-medium.o",
+   "subtype": "small_multiples_grid",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    0.0,
+    155.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-009-small_multiples_grid-medium.c",
+   "subtype": "small_multiples_grid",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    15.0,
+    90.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-010-dual_axis_mismatch-hard.c",
+   "subtype": "dual_axis_mismatch",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    483.0,
+    296.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-011-log_scale_trap-adversarial.o",
+   "subtype": "log_scale_trap",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": false,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": null
+  },
+  {
+   "task_id": "s2026-charts-012-stacked_waterfall-easy.o",
+   "subtype": "stacked_waterfall",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    498.0,
+    123.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-012-stacked_waterfall-easy.c",
+   "subtype": "stacked_waterfall",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    453.0,
+    149.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-014-small_multiples_grid-hard.o",
+   "subtype": "small_multiples_grid",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    0.0,
+    83.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-015-dual_axis_mismatch-adversarial.c",
+   "subtype": "dual_axis_mismatch",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": false,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": null
+  },
+  {
+   "task_id": "s2026-charts-017-stacked_waterfall-medium.o",
+   "subtype": "stacked_waterfall",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    273.0,
+    132.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-017-stacked_waterfall-medium.c",
+   "subtype": "stacked_waterfall",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    275.0,
+    255.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-019-small_multiples_grid-adversarial.c",
+   "subtype": "small_multiples_grid",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": true,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    102.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-020-dual_axis_mismatch-easy.o",
+   "subtype": "dual_axis_mismatch",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    400.0,
+    150.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-020-dual_axis_mismatch-easy.c",
+   "subtype": "dual_axis_mismatch",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": true,
+   "target_visible": 0.0,
+   "crop": [
+    375.0,
+    125.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-022-stacked_waterfall-hard.o",
+   "subtype": "stacked_waterfall",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    288.0,
+    183.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-022-stacked_waterfall-hard.c",
+   "subtype": "stacked_waterfall",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    275.0,
+    195.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-charts-024-small_multiples_grid-easy.c",
+   "subtype": "small_multiples_grid",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": true,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    83.0,
+    0.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-000-conditional_flowchart-easy.o",
+   "subtype": "conditional_flowchart",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    550.0,
+    140.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-000-conditional_flowchart-easy.c",
+   "subtype": "conditional_flowchart",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    550.0,
+    137.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-001-dag_pipeline-medium.o",
+   "subtype": "dag_pipeline",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    510.0,
+    521.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-001-dag_pipeline-medium.c",
+   "subtype": "dag_pipeline",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    483.0,
+    121.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-003-conditional_flowchart-medium.o",
+   "subtype": "conditional_flowchart",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": true,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    312.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-003-conditional_flowchart-medium.c",
+   "subtype": "conditional_flowchart",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    312.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-004-dag_pipeline-hard.o",
+   "subtype": "dag_pipeline",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.3319,
+   "crop": [
+    475.0,
+    335.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-004-dag_pipeline-hard.c",
+   "subtype": "dag_pipeline",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    447.0,
+    550.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-005-crossed_bus_routing-adversarial.o",
+   "subtype": "crossed_bus_routing",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    550.0,
+    312.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-005-crossed_bus_routing-adversarial.c",
+   "subtype": "crossed_bus_routing",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": true,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    395.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-006-conditional_flowchart-hard.o",
+   "subtype": "conditional_flowchart",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    500.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-006-conditional_flowchart-hard.c",
+   "subtype": "conditional_flowchart",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.8182,
+   "crop": [
+    550.0,
+    490.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-007-dag_pipeline-adversarial.o",
+   "subtype": "dag_pipeline",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": false,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": null
+  },
+  {
+   "task_id": "s2026-topologies-007-dag_pipeline-adversarial.c",
+   "subtype": "dag_pipeline",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.3238,
+   "crop": [
+    505.0,
+    535.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-009-conditional_flowchart-adversarial.o",
+   "subtype": "conditional_flowchart",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": true,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    5.0,
+    520.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-010-dag_pipeline-easy.o",
+   "subtype": "dag_pipeline",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    413.0,
+    504.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-010-dag_pipeline-easy.c",
+   "subtype": "dag_pipeline",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    418.0,
+    503.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-012-conditional_flowchart-easy.c",
+   "subtype": "conditional_flowchart",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    0.0,
+    337.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-013-dag_pipeline-medium.o",
+   "subtype": "dag_pipeline",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    489.0,
+    513.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-013-dag_pipeline-medium.c",
+   "subtype": "dag_pipeline",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    505.0,
+    121.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-015-conditional_flowchart-medium.o",
+   "subtype": "conditional_flowchart",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.4253,
+   "crop": [
+    395.0,
+    323.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-017-crossed_bus_routing-adversarial.o",
+   "subtype": "crossed_bus_routing",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    550.0,
+    550.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-017-crossed_bus_routing-adversarial.c",
+   "subtype": "crossed_bus_routing",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    550.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-018-conditional_flowchart-hard.o",
+   "subtype": "conditional_flowchart",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    25.0,
+    550.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-018-conditional_flowchart-hard.c",
+   "subtype": "conditional_flowchart",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    25.0,
+    550.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-019-dag_pipeline-adversarial.o",
+   "subtype": "dag_pipeline",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    535.0,
+    550.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-019-dag_pipeline-adversarial.c",
+   "subtype": "dag_pipeline",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    521.0,
+    58.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-021-conditional_flowchart-adversarial.c",
+   "subtype": "conditional_flowchart",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.4091,
+   "crop": [
+    335.0,
+    550.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-022-dag_pipeline-easy.o",
+   "subtype": "dag_pipeline",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    413.0,
+    517.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-022-dag_pipeline-easy.c",
+   "subtype": "dag_pipeline",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    413.0,
+    517.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-023-crossed_bus_routing-medium.o",
+   "subtype": "crossed_bus_routing",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": true,
+   "zoom_aa": true,
+   "target_visible": 0.652,
+   "crop": [
+    550.0,
+    414.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-023-crossed_bus_routing-medium.c",
+   "subtype": "crossed_bus_routing",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    422.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-topologies-024-conditional_flowchart-easy.c",
+   "subtype": "conditional_flowchart",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    550.0,
+    140.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-001-financial_merged_table-medium.o",
+   "subtype": "financial_merged_table",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    193.0,
+    335.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-001-financial_merged_table-medium.c",
+   "subtype": "financial_merged_table",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": false,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": null
+  },
+  {
+   "task_id": "s2026-enterprise_ui-004-financial_merged_table-hard.o",
+   "subtype": "financial_merged_table",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    453.0,
+    550.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-004-financial_merged_table-hard.c",
+   "subtype": "financial_merged_table",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    453.0,
+    505.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-005-saas_billing_dashboard-adversarial.o",
+   "subtype": "saas_billing_dashboard",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    450.0,
+    115.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-006-rbac_permission_matrix-hard.o",
+   "subtype": "rbac_permission_matrix",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": false,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": null
+  },
+  {
+   "task_id": "s2026-enterprise_ui-006-rbac_permission_matrix-hard.c",
+   "subtype": "rbac_permission_matrix",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": false,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": null
+  },
+  {
+   "task_id": "s2026-enterprise_ui-007-financial_merged_table-adversarial.o",
+   "subtype": "financial_merged_table",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    425.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-007-financial_merged_table-adversarial.c",
+   "subtype": "financial_merged_table",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    380.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-009-rbac_permission_matrix-adversarial.o",
+   "subtype": "rbac_permission_matrix",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.4374,
+   "crop": [
+    0.0,
+    317.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-009-rbac_permission_matrix-adversarial.c",
+   "subtype": "rbac_permission_matrix",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.4374,
+   "crop": [
+    0.0,
+    317.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-012-rbac_permission_matrix-easy.o",
+   "subtype": "rbac_permission_matrix",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    187.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-012-rbac_permission_matrix-easy.c",
+   "subtype": "rbac_permission_matrix",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    127.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-013-financial_merged_table-medium.o",
+   "subtype": "financial_merged_table",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    295.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-013-financial_merged_table-medium.c",
+   "subtype": "financial_merged_table",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    295.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-014-saas_billing_dashboard-hard.o",
+   "subtype": "saas_billing_dashboard",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    460.0,
+    418.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-014-saas_billing_dashboard-hard.c",
+   "subtype": "saas_billing_dashboard",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": true,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    460.0,
+    418.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-016-financial_merged_table-hard.o",
+   "subtype": "financial_merged_table",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    390.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-016-financial_merged_table-hard.c",
+   "subtype": "financial_merged_table",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    390.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-017-saas_billing_dashboard-adversarial.o",
+   "subtype": "saas_billing_dashboard",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    540.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-017-saas_billing_dashboard-adversarial.c",
+   "subtype": "saas_billing_dashboard",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    540.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-019-financial_merged_table-adversarial.o",
+   "subtype": "financial_merged_table",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    29.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-019-financial_merged_table-adversarial.c",
+   "subtype": "financial_merged_table",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    31.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-020-saas_billing_dashboard-easy.o",
+   "subtype": "saas_billing_dashboard",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    483.0,
+    200.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-021-rbac_permission_matrix-adversarial.o",
+   "subtype": "rbac_permission_matrix",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.4392,
+   "crop": [
+    0.0,
+    490.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-021-rbac_permission_matrix-adversarial.c",
+   "subtype": "rbac_permission_matrix",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.4392,
+   "crop": [
+    0.0,
+    487.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-023-saas_billing_dashboard-medium.o",
+   "subtype": "saas_billing_dashboard",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": true,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    72.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-enterprise_ui-023-saas_billing_dashboard-medium.c",
+   "subtype": "saas_billing_dashboard",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": true,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    550.0,
+    72.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-000-multi_needle_gauge-easy.c",
+   "subtype": "multi_needle_gauge",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    225.0,
+    255.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-001-warehouse_floorplan-medium.o",
+   "subtype": "warehouse_floorplan",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": false,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": null
+  },
+  {
+   "task_id": "s2026-spatial_gauges-001-warehouse_floorplan-medium.c",
+   "subtype": "warehouse_floorplan",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": false,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": null
+  },
+  {
+   "task_id": "s2026-spatial_gauges-002-occluded_inventory_stack-hard.o",
+   "subtype": "occluded_inventory_stack",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    275.0,
+    255.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-002-occluded_inventory_stack-hard.c",
+   "subtype": "occluded_inventory_stack",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    275.0,
+    255.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-003-multi_needle_gauge-medium.o",
+   "subtype": "multi_needle_gauge",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": true,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    180.0,
+    213.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-004-warehouse_floorplan-hard.c",
+   "subtype": "warehouse_floorplan",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": false,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": null
+  },
+  {
+   "task_id": "s2026-spatial_gauges-005-occluded_inventory_stack-adversarial.o",
+   "subtype": "occluded_inventory_stack",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    275.0,
+    305.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-005-occluded_inventory_stack-adversarial.c",
+   "subtype": "occluded_inventory_stack",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    273.0,
+    275.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-006-multi_needle_gauge-hard.o",
+   "subtype": "multi_needle_gauge",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    225.0,
+    255.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-007-warehouse_floorplan-adversarial.o",
+   "subtype": "warehouse_floorplan",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    0.0,
+    192.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-007-warehouse_floorplan-adversarial.c",
+   "subtype": "warehouse_floorplan",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": true,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    0.0,
+    175.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-008-occluded_inventory_stack-easy.o",
+   "subtype": "occluded_inventory_stack",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    5.0,
+    335.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-008-occluded_inventory_stack-easy.c",
+   "subtype": "occluded_inventory_stack",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    5.0,
+    323.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-009-multi_needle_gauge-adversarial.o",
+   "subtype": "multi_needle_gauge",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": false,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": null
+  },
+  {
+   "task_id": "s2026-spatial_gauges-009-multi_needle_gauge-adversarial.c",
+   "subtype": "multi_needle_gauge",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    235.0,
+    288.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-010-warehouse_floorplan-easy.c",
+   "subtype": "warehouse_floorplan",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    358.0,
+    304.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-011-occluded_inventory_stack-medium.o",
+   "subtype": "occluded_inventory_stack",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": true,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    5.0,
+    315.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-012-multi_needle_gauge-easy.c",
+   "subtype": "multi_needle_gauge",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    315.0,
+    235.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-013-warehouse_floorplan-medium.o",
+   "subtype": "warehouse_floorplan",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    25.0,
+    550.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-013-warehouse_floorplan-medium.c",
+   "subtype": "warehouse_floorplan",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    25.0,
+    550.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-014-occluded_inventory_stack-hard.o",
+   "subtype": "occluded_inventory_stack",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    0.0,
+    303.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-014-occluded_inventory_stack-hard.c",
+   "subtype": "occluded_inventory_stack",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    0.0,
+    275.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-015-multi_needle_gauge-medium.o",
+   "subtype": "multi_needle_gauge",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": true,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    255.0,
+    225.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-015-multi_needle_gauge-medium.c",
+   "subtype": "multi_needle_gauge",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    255.0,
+    345.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-016-warehouse_floorplan-hard.o",
+   "subtype": "warehouse_floorplan",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    233.0,
+    304.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-017-occluded_inventory_stack-adversarial.o",
+   "subtype": "occluded_inventory_stack",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    275.0,
+    258.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-017-occluded_inventory_stack-adversarial.c",
+   "subtype": "occluded_inventory_stack",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    275.0,
+    305.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-018-multi_needle_gauge-hard.o",
+   "subtype": "multi_needle_gauge",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    380.0,
+    323.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-019-warehouse_floorplan-adversarial.o",
+   "subtype": "warehouse_floorplan",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": [
+    233.0,
+    550.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-020-occluded_inventory_stack-easy.o",
+   "subtype": "occluded_inventory_stack",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    5.0,
+    315.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-020-occluded_inventory_stack-easy.c",
+   "subtype": "occluded_inventory_stack",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    5.0,
+    335.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-021-multi_needle_gauge-adversarial.o",
+   "subtype": "multi_needle_gauge",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    355.0,
+    467.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-021-multi_needle_gauge-adversarial.c",
+   "subtype": "multi_needle_gauge",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 1.0,
+   "crop": [
+    373.0,
+    337.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-022-warehouse_floorplan-easy.o",
+   "subtype": "warehouse_floorplan",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": false,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": null
+  },
+  {
+   "task_id": "s2026-spatial_gauges-022-warehouse_floorplan-easy.c",
+   "subtype": "warehouse_floorplan",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": false,
+   "zoom_jga": false,
+   "zoom_aa": false,
+   "target_visible": 0.0,
+   "crop": null
+  },
+  {
+   "task_id": "s2026-spatial_gauges-023-occluded_inventory_stack-medium.o",
+   "subtype": "occluded_inventory_stack",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": true,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    505.0,
+    275.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-023-occluded_inventory_stack-medium.c",
+   "subtype": "occluded_inventory_stack",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": true,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    505.0,
+    255.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-024-multi_needle_gauge-easy.o",
+   "subtype": "multi_needle_gauge",
+   "turn1_jga": false,
+   "turn1_aa": false,
+   "zoomed": true,
+   "zoom_jga": false,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    355.0,
+    315.0,
+    450.0,
+    450.0
+   ]
+  },
+  {
+   "task_id": "s2026-spatial_gauges-024-multi_needle_gauge-easy.c",
+   "subtype": "multi_needle_gauge",
+   "turn1_jga": false,
+   "turn1_aa": true,
+   "zoomed": true,
+   "zoom_jga": true,
+   "zoom_aa": true,
+   "target_visible": 1.0,
+   "crop": [
+    335.0,
+    245.0,
+    450.0,
+    450.0
+   ]
+  }
+ ],
+ "calls": {
+  "cache_hits": 200,
+  "api_calls": 117,
+  "ok": 117,
+  "errors": 0,
+  "pending_quota": 0,
+  "retries": 0,
+  "elapsed_s": 320.8298,
+  "exhausted": []
+ }
+}

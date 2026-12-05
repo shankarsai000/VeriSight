@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+node_modules/
+ui/dist/
+data/*
+!data/golden_bundle/
+*.egg-info/
+.tools/
+QA_EXECUTION_REPORT.md.tmp
+
+# demo-video intermediates (regenerable with submission/demo_video/work/*.py)
+submission/demo_video/work/mix.wav
+submission/demo_video/work/voice/
+submission/demo_video/work/frames/
+submission/demo_video/work/frames.json
+submission/demo_video/work/frames.ffconcat
+submission/demo_video/work/video_raw.mp4
+submission/demo_video/work/sheet_*.png
+brag-output/
+# local scratch
+*.db-journal

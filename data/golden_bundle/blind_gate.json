@@ -1,0 +1,342 @@
+[
+ {
+  "n": 200,
+  "blind_correct": 12,
+  "blind_aa": 0.06,
+  "ci95": [
+   0.0347,
+   0.1019
+  ],
+  "chance_ceiling": 0.1802,
+  "passed": true,
+  "leaking_templates": [],
+  "templates": {
+   "broken_truncated_axis": {
+    "n": 10,
+    "blind_correct": 1,
+    "blind_aa": 0.1,
+    "ci95": [
+     0.0179,
+     0.4042
+    ],
+    "chance_ceiling": 0.05,
+    "leak": false
+   },
+   "conditional_flowchart": {
+    "n": 18,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.1759
+    ],
+    "chance_ceiling": 0.2315,
+    "leak": false
+   },
+   "crossed_bus_routing": {
+    "n": 16,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.1936
+    ],
+    "chance_ceiling": 0.1279,
+    "leak": false
+   },
+   "dag_pipeline": {
+    "n": 16,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.1936
+    ],
+    "chance_ceiling": 0.05,
+    "leak": false
+   },
+   "dual_axis_mismatch": {
+    "n": 10,
+    "blind_correct": 5,
+    "blind_aa": 0.5,
+    "ci95": [
+     0.2366,
+     0.7634
+    ],
+    "chance_ceiling": 0.5,
+    "leak": false
+   },
+   "financial_merged_table": {
+    "n": 16,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.1936
+    ],
+    "chance_ceiling": 0.05,
+    "leak": false
+   },
+   "log_scale_trap": {
+    "n": 10,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.2775
+    ],
+    "chance_ceiling": 0.1919,
+    "leak": false
+   },
+   "multi_needle_gauge": {
+    "n": 18,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.1759
+    ],
+    "chance_ceiling": 0.2704,
+    "leak": false
+   },
+   "occluded_inventory_stack": {
+    "n": 16,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.1936
+    ],
+    "chance_ceiling": 0.05,
+    "leak": false
+   },
+   "rbac_permission_matrix": {
+    "n": 18,
+    "blind_correct": 4,
+    "blind_aa": 0.2222,
+    "ci95": [
+     0.09,
+     0.4521
+    ],
+    "chance_ceiling": 0.2,
+    "leak": false
+   },
+   "saas_billing_dashboard": {
+    "n": 16,
+    "blind_correct": 2,
+    "blind_aa": 0.125,
+    "ci95": [
+     0.035,
+     0.3602
+    ],
+    "chance_ceiling": 0.2,
+    "leak": false
+   },
+   "small_multiples_grid": {
+    "n": 10,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.2775
+    ],
+    "chance_ceiling": 0.2167,
+    "leak": false
+   },
+   "stacked_waterfall": {
+    "n": 10,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.2775
+    ],
+    "chance_ceiling": 0.05,
+    "leak": false
+   },
+   "warehouse_floorplan": {
+    "n": 16,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.1936
+    ],
+    "chance_ceiling": 0.3542,
+    "leak": false
+   }
+  },
+  "model": "ollama:qwen3.6:35b-a3b-mtp-q4_K_M",
+  "mode": "grey"
+ },
+ {
+  "n": 200,
+  "blind_correct": 9,
+  "blind_aa": 0.045,
+  "ci95": [
+   0.0239,
+   0.0833
+  ],
+  "chance_ceiling": 0.1802,
+  "passed": true,
+  "leaking_templates": [],
+  "templates": {
+   "broken_truncated_axis": {
+    "n": 10,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.2775
+    ],
+    "chance_ceiling": 0.05,
+    "leak": false
+   },
+   "conditional_flowchart": {
+    "n": 18,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.1759
+    ],
+    "chance_ceiling": 0.2315,
+    "leak": false
+   },
+   "crossed_bus_routing": {
+    "n": 16,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.1936
+    ],
+    "chance_ceiling": 0.1279,
+    "leak": false
+   },
+   "dag_pipeline": {
+    "n": 16,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.1936
+    ],
+    "chance_ceiling": 0.05,
+    "leak": false
+   },
+   "dual_axis_mismatch": {
+    "n": 10,
+    "blind_correct": 2,
+    "blind_aa": 0.2,
+    "ci95": [
+     0.0567,
+     0.5098
+    ],
+    "chance_ceiling": 0.5,
+    "leak": false
+   },
+   "financial_merged_table": {
+    "n": 16,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.1936
+    ],
+    "chance_ceiling": 0.05,
+    "leak": false
+   },
+   "log_scale_trap": {
+    "n": 10,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.2775
+    ],
+    "chance_ceiling": 0.1919,
+    "leak": false
+   },
+   "multi_needle_gauge": {
+    "n": 18,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.1759
+    ],
+    "chance_ceiling": 0.2704,
+    "leak": false
+   },
+   "occluded_inventory_stack": {
+    "n": 16,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.1936
+    ],
+    "chance_ceiling": 0.05,
+    "leak": false
+   },
+   "rbac_permission_matrix": {
+    "n": 18,
+    "blind_correct": 5,
+    "blind_aa": 0.2778,
+    "ci95": [
+     0.125,
+     0.5087
+    ],
+    "chance_ceiling": 0.2,
+    "leak": false
+   },
+   "saas_billing_dashboard": {
+    "n": 16,
+    "blind_correct": 2,
+    "blind_aa": 0.125,
+    "ci95": [
+     0.035,
+     0.3602
+    ],
+    "chance_ceiling": 0.2,
+    "leak": false
+   },
+   "small_multiples_grid": {
+    "n": 10,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.2775
+    ],
+    "chance_ceiling": 0.2167,
+    "leak": false
+   },
+   "stacked_waterfall": {
+    "n": 10,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.2775
+    ],
+    "chance_ceiling": 0.05,
+    "leak": false
+   },
+   "warehouse_floorplan": {
+    "n": 16,
+    "blind_correct": 0,
+    "blind_aa": 0.0,
+    "ci95": [
+     0.0,
+     0.1936
+    ],
+    "chance_ceiling": 0.3542,
+    "leak": false
+   }
+  },
+  "model": "ollama:qwen3.6:35b-a3b-mtp-q4_K_M",
+  "mode": "noise"
+ }
+]

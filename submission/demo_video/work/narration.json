@@ -1,0 +1,62 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "segments": [
+    {"id": "intro", "chapter": "", "lines": [
+      {"id": "i1", "say": "This is VeriSight, by Team Myself, for the Innodata AI Hackathon, Challenge Two: the Visual Task Factory."},
+      {"id": "i2", "say": "Everything you are about to see is the real project, running live, recorded straight from the browser."}
+    ]},
+    {"id": "problem", "chapter": "The problem", "lines": [
+      {"id": "p1", "say": "Most visual benchmarks are hand-labelled, frozen, and graded on the answer text alone."},
+      {"id": "p2", "say": "A model can guess, or remember a leaked test item, and still score."},
+      {"id": "p3", "say": "VeriSight fixes that three ways."},
+      {"id": "p4", "say": "Every scene is written as data first, so the answer is computed by code, not labelled by a person or judged by an LLM."},
+      {"id": "p5", "say": "Every task comes as a pair of twins that differ by exactly one edit, with the same prompt and a different answer."},
+      {"id": "p6", "say": "And the model has to point at its evidence, not just name an answer."}
+    ]},
+    {"id": "factory", "chapter": "1 · Live Task Factory", "lines": [
+      {"id": "f1", "say": "Let's start with the factory itself."},
+      {"id": "f2", "say": "I pick a domain, enterprise UI, the permission matrix, medium difficulty, and a phone camera look."},
+      {"id": "f3", "say": "Compile."},
+      {"id": "f4", "say": "In under a second, with zero LLM calls, the factory sampled a scene, flipped one toggle to make the twin, rendered both, warped them with one shared perspective transform, and passed them through the pixel auditor."},
+      {"id": "f5", "say": "The green box is the exact region a model has to point at."},
+      {"id": "f6", "say": "On the left the answer is yes. On the right one switch changed, and the answer is no. Same prompt, different truth."},
+      {"id": "f7", "say": "The orange boxes are every text label the auditor measured for contrast and overlap before the image was allowed to exist."},
+      {"id": "f8", "say": "Another family: a multi-needle gauge, scanned and printed."},
+      {"id": "f9", "say": "Same contract every time: build, mutate, solve, render, audit. And the same seed always gives the same bytes."}
+    ]},
+    {"id": "twins", "chapter": "2 · Twin Inspector", "lines": [
+      {"id": "t1", "say": "Now the evidence. This is the Core two hundred golden bundle: one hundred twin pairs, two hundred audited images, each one sealed with a hash."},
+      {"id": "t2", "say": "Here is a dual-axis chart. The question asks which series is larger in March, each read against its own axis."},
+      {"id": "t3", "say": "Gemini three point one Flash Lite answered Series R on the original. Wrong, and the red crosshair shows it was looking at the wrong bar."},
+      {"id": "t4", "say": "On the twin it was right, and its point landed inside the green region. Only a pair with both twins right and grounded counts."},
+      {"id": "t5", "say": "Now watch a different model, Muse Glimmer."},
+      {"id": "t6", "say": "It answers ninety-one percent of questions correctly, but its evidence point is in the right place only thirty-nine percent of the time."},
+      {"id": "t7", "say": "Answer-only grading would rank it near the top. Grounded grading ranks it last."},
+      {"id": "t8", "say": "And every image carries its audit receipt: measured contrast, label overlap, the pixel change between twins, and both hashes."}
+    ]},
+    {"id": "arena", "chapter": "3 · Arena and failure cliffs", "lines": [
+      {"id": "a1", "say": "Here is the leaderboard, recomputed live from two thousand eight hundred and ninety-five real model replies stored in the ledger."},
+      {"id": "a2", "say": "Thirteen models: nine Gemini models over the API, and four open-weight models running locally on an NVIDIA DGX Spark."},
+      {"id": "a3", "say": "The Gemini four family is near the ceiling on this core set. Below it, the factory separates models sharply, from eighty-four percent joint grounded accuracy down to thirty-five."},
+      {"id": "a4", "say": "Rows with pending pairs had some tasks with no usable reply. We count those as missing, not wrong, so those rows are upper bounds, and we say so."},
+      {"id": "a5", "say": "The breakdown shows where each model fails, by domain, by difficulty tier, and by realism preset."},
+      {"id": "a6", "say": "The cliff seeker raises one difficulty knob at a time. Qwen three point six holds eighty-six percent with no wire crossings, and collapses to eleven percent at four."},
+      {"id": "a7", "say": "Crop-on-zoom shows a model's own zoom recovers about twelve percent of its failures, and a crop on the true region about twenty-five."},
+      {"id": "a8", "say": "And the blind gate: asked every question against a blank image, the model scores six percent, under the allowed ceiling. The answers do not leak through the prompt."}
+    ]},
+    {"id": "rlvr", "chapter": "4 · RLVR export", "lines": [
+      {"id": "r1", "say": "Everything exports for training. The RLVR bundle holds the tasks as JSON lines, plus compute reward, a standard-library function that is byte-identical to the one grading this Studio."},
+      {"id": "r2", "say": "Let's test it. A correct, grounded answer: reward one."},
+      {"id": "r3", "say": "The same answer, pointed at the wrong place: reward zero, flagged ungrounded."},
+      {"id": "r4", "say": "A wrong answer: zero. Malformed output: zero, and nothing crashes."}
+    ]},
+    {"id": "human", "chapter": "5 · Human calibration", "lines": [
+      {"id": "h1", "say": "Humans get the same test. The calibration quiz serves real tasks, takes a click as the evidence point, and scores people with exactly the same verifier."}
+    ]},
+    {"id": "outro", "chapter": "", "lines": [
+      {"id": "o1", "say": "VeriSight. Answers proven by code. Grading that checks where the model looked. And every number replayable from the ledger."},
+      {"id": "o2", "say": "Thank you, from Team Myself."}
+    ]}
+  ]
+}

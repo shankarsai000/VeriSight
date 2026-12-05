@@ -1,0 +1,18 @@
+<section id="idea" class="content">
+<img class="band" src="/_blob/69894e2437c58d58fd3135c8857a3e00" alt="Innodata and Hack2Skill logos, Innodata AI Hackathon">
+<div class="foot"></div>
+<h2 class="title">Brief about the Idea</h2>
+<p class="lede"><b>VeriSight</b> is a deterministic visual task factory. It writes each scene as data, draws it to pixels, and computes the answer from the same data, so every question ships with a provably correct answer and the exact region a model must look at.</p>
+<div class="cards">
+<div class="card" style="--i:0"><p class="eyebrow">01 · SPEC → PIXELS</p><h3>Answers by construction</h3><p class="txt">A JSON scene graph is solved by code and rendered by code. No human labels, no LLM in the loop.</p></div>
+<div class="card orange" style="--i:1"><p class="eyebrow">02 · MINIMAL-EDIT TWINS</p><h3>One edit flips the answer</h3><p class="txt">Each task has a twin with one changed value and the same prompt. A model that ignores the image cannot solve both.</p></div>
+<div class="card green" style="--i:2"><p class="eyebrow">03 · POINT GROUNDING</p><h3>Right answer, right place</h3><p class="txt">Models must point at their evidence. Credit needs the correct answer and a point inside the target polygon.</p></div>
+</div>
+<div class="stats">
+<div class="stat" style="--i:3"><p class="num">14</p><p class="lbl">task subtypes in 4 domains</p></div>
+<div class="stat" style="--i:4"><p class="num">200</p><p class="lbl">pixel-audited images (Core-200)</p></div>
+<div class="stat" style="--i:5"><p class="num">13</p><p class="lbl">vision models benchmarked</p></div>
+<div class="stat" style="--i:6"><p class="num">2,895</p><p class="lbl">real model responses in the ledger</p></div>
+</div>
+<aside>The core idea: generate the scene as data first, then pixels. Because we own the data, the answer and the evidence region are computed, never labelled. Every task comes as a pair of twins that share a prompt but differ by one edit, so guessing from priors fails. And models must point at their evidence, so a right answer from the wrong place earns nothing.</aside>
+</section>

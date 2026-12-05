@@ -1,0 +1,36 @@
+<section id="findings" class="content">
+<img class="band" src="/_blob/69894e2437c58d58fd3135c8857a3e00" alt="Innodata and Hack2Skill logos, Innodata AI Hackathon">
+<div class="foot"></div>
+<h2 class="title">What the factory revealed</h2>
+<div class="grid2" style="margin-top:24px">
+<div class="fcard o" style="--i:0">
+<p class="big">91% <span class="vs">→</span> 35%</p>
+<h3>Right answers, wrong evidence</h3>
+<p class="txt">muse-glimmer answers 91.2% correctly but points at the evidence only 39.4% of the time. Answer-only grading ranks it near the top; grounded grading ranks it last.</p>
+</div>
+<div class="fcard" style="--i:1">
+<h3>A measured failure cliff</h3>
+<div class="bars">
+<div class="bcol"><p class="bv">86</p><div class="bar" style="height:95px"></div></div>
+<div class="bcol"><p class="bv">83</p><div class="bar" style="height:92px"></div></div>
+<div class="bcol"><p class="bv">67</p><div class="bar" style="height:73px"></div></div>
+<div class="bcol"><p class="bv">50</p><div class="bar" style="height:55px"></div></div>
+<div class="bcol"><p class="bv">11</p><div class="bar low" style="height:12px"></div></div>
+<div class="bcol"><p class="bv">3</p><div class="bar low" style="height:4px"></div></div>
+</div>
+<div class="bx"><p>0</p><p>1</p><p>2</p><p>3</p><p>4</p><p>5</p></div>
+<p class="txt">qwen3.6 JGA % by number of wire crossings (18 pairs per level): it collapses at 4.</p>
+</div>
+<div class="fcard" style="--i:2">
+<p class="big">+12% <span class="vs">/</span> +25%</p>
+<h3>Zooming in recovers failures</h3>
+<p class="txt">On 130 failed tasks, a crop the model picks itself recovers 12.3%; a crop on the true region recovers 24.6%. Many failures are perception, not reasoning.</p>
+</div>
+<div class="fcard o" style="--i:3">
+<p class="big">6% <span class="vs">vs</span> 18%</p>
+<h3>No answer leakage</h3>
+<p class="txt">Asked every question on a blank image, qwen3.6 is right 6.0% (grey) and 4.5% (noise), under the 18% ceiling the gate allows: it passes.</p>
+</div>
+</div>
+<aside>Four findings, all measured. One: a model can look excellent on answers and still not know where it is looking; muse-glimmer is the clearest case. Two: the cliff seeker raises one difficulty knob at a time and finds the break point, here four wire crossings. Three: crop-on-zoom shows that many failures are about seeing, and half the oracle gain is reachable by the model itself. Four: the blank-image test shows answers do not leak through the prompt.</aside>
+</section>

@@ -1,0 +1,13 @@
+<section id="cost" class="content">
+<img class="band" src="/_blob/69894e2437c58d58fd3135c8857a3e00" alt="Innodata and Hack2Skill logos, Innodata AI Hackathon">
+<div class="foot"></div>
+<h2 class="title">Implementation cost (measured)</h2>
+<p class="lede">Making and grading tasks costs nothing per task. Money is spent only when asking models, and the ledger means no reply is ever paid for twice.</p>
+<div class="grid2">
+<div class="fcard" style="--i:0"><p class="big">0 calls</p><h3>Task generation</h3><p class="txt">CPU only, no model calls. A twin pair compiles in 856 ms in the live Studio.</p></div>
+<div class="fcard" style="--i:1"><p class="big">0 calls</p><h3>Grading and verification</h3><p class="txt">A standard-library Python function, so grading the same reply again costs nothing and gives the same result.</p></div>
+<div class="fcard o" style="--i:2"><p class="big">≈ 267k + 17k</p><h3>Tokens per paid model run</h3><p class="txt">Input plus output tokens for all 200 Core-200 tasks on one Gemini model; reasoning tokens are billed on top.</p></div>
+<div class="fcard o" style="--i:3"><p class="big">Free tier + local</p><h3>Zero-cost evaluation paths</h3><p class="txt">Two Gemini flash-lite models ran fully on the free tier; four open-weight models ran locally on a DGX Spark.</p></div>
+</div>
+<aside>Generation and grading are free: no model calls, CPU only. The only spend is evaluation. One full paid run of a Gemini model over Core-200 used about 267 thousand input and 17 thousand output tokens, measured from the ledger. Because every reply is cached by image and prompt hash, re-running a report never pays again.</aside>
+</section>

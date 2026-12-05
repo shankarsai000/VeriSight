@@ -1,0 +1,169 @@
+{
+ "knob": "perspective_tilt",
+ "curve": [
+  {
+   "level": "0",
+   "generated_pairs": 6,
+   "auditor_refused_pairs": 0,
+   "AA": {
+    "k": 10,
+    "n": 12,
+    "rate": 0.8333,
+    "ci95": [
+     0.552,
+     0.953
+    ]
+   },
+   "JGA": {
+    "k": 7,
+    "n": 12,
+    "rate": 0.5833,
+    "ci95": [
+     0.3195,
+     0.8067
+    ]
+   },
+   "CPC": {
+    "k": 2,
+    "n": 6,
+    "rate": 0.3333,
+    "ci95": [
+     0.0968,
+     0.7
+    ]
+   }
+  },
+  {
+   "level": "8",
+   "generated_pairs": 6,
+   "auditor_refused_pairs": 0,
+   "AA": {
+    "k": 9,
+    "n": 12,
+    "rate": 0.75,
+    "ci95": [
+     0.4677,
+     0.9111
+    ]
+   },
+   "JGA": {
+    "k": 7,
+    "n": 12,
+    "rate": 0.5833,
+    "ci95": [
+     0.3195,
+     0.8067
+    ]
+   },
+   "CPC": {
+    "k": 2,
+    "n": 6,
+    "rate": 0.3333,
+    "ci95": [
+     0.0968,
+     0.7
+    ]
+   }
+  },
+  {
+   "level": "16",
+   "generated_pairs": 6,
+   "auditor_refused_pairs": 0,
+   "AA": {
+    "k": 10,
+    "n": 12,
+    "rate": 0.8333,
+    "ci95": [
+     0.552,
+     0.953
+    ]
+   },
+   "JGA": {
+    "k": 9,
+    "n": 12,
+    "rate": 0.75,
+    "ci95": [
+     0.4677,
+     0.9111
+    ]
+   },
+   "CPC": {
+    "k": 3,
+    "n": 6,
+    "rate": 0.5,
+    "ci95": [
+     0.1876,
+     0.8124
+    ]
+   }
+  },
+  {
+   "level": "24",
+   "generated_pairs": 6,
+   "auditor_refused_pairs": 0,
+   "AA": {
+    "k": 10,
+    "n": 12,
+    "rate": 0.8333,
+    "ci95": [
+     0.552,
+     0.953
+    ]
+   },
+   "JGA": {
+    "k": 5,
+    "n": 12,
+    "rate": 0.4167,
+    "ci95": [
+     0.1933,
+     0.6805
+    ]
+   },
+   "CPC": {
+    "k": 2,
+    "n": 6,
+    "rate": 0.3333,
+    "ci95": [
+     0.0968,
+     0.7
+    ]
+   }
+  },
+  {
+   "level": "32",
+   "generated_pairs": 6,
+   "auditor_refused_pairs": 0,
+   "AA": {
+    "k": 7,
+    "n": 12,
+    "rate": 0.5833,
+    "ci95": [
+     0.3195,
+     0.8067
+    ]
+   },
+   "JGA": {
+    "k": 4,
+    "n": 12,
+    "rate": 0.3333,
+    "ci95": [
+     0.1381,
+     0.6094
+    ]
+   },
+   "CPC": {
+    "k": 1,
+    "n": 6,
+    "rate": 0.1667,
+    "ci95": [
+     0.0301,
+     0.5635
+    ]
+   }
+  }
+ ],
+ "cliff_level": "32",
+ "monotone_non_increasing": false,
+ "evaluated_levels": 5,
+ "model": "ollama:qwen3.6:35b-a3b-mtp-q4_K_M"
+}

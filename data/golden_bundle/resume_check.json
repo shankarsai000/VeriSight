@@ -1,0 +1,13 @@
+{
+ "model": "ollama:qwen3.8:27b-q4_K_M",
+ "limit": 6,
+ "answers_kept_after_interrupt": 2,
+ "resume_cache_hits": 2,
+ "resume_api_calls": 4,
+ "resume_retries": 0,
+ "resume_errors": 0,
+ "final_answers": 6,
+ "passed": true,
+ "check": "after SIGINT every committed answer is served from the ledger and only missing tasks are re-asked",
+ "run_at_utc": "2026-12-04T11:14:58Z"
+}

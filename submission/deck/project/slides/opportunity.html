@@ -1,0 +1,12 @@
+<section id="opportunity" class="content">
+<img class="band" src="/_blob/69894e2437c58d58fd3135c8857a3e00" alt="Innodata and Hack2Skill logos, Innodata AI Hackathon">
+<div class="foot"></div>
+<h2 class="title">Opportunity</h2>
+<p class="lede">Visual benchmarks today are hand-labelled, static, and graded on the answer text alone, so a lucky guess or a memorised test item counts as understanding.</p>
+<div class="cards">
+<div class="card" style="--i:0"><p class="eyebrow">HOW IT IS DIFFERENT</p><h3>Generated, not collected</h3><p class="txt">Fresh tasks from any seed, so there is no fixed test set to leak into training data. Ground truth comes from a solver, and grading is a standard-library Python function, not an LLM judge.</p></div>
+<div class="card orange" style="--i:1"><p class="eyebrow">HOW IT SOLVES THE PROBLEM</p><h3>Guessing provably fails</h3><p class="txt">Twins share a byte-identical prompt and differ in answer, so an image-blind policy scores 0% on both-twins credit. A pixel auditor rejects any render a person could not read before it is saved.</p></div>
+<div class="card green" style="--i:2"><p class="eyebrow">USP</p><h3>Every number is replayable</h3><p class="txt">Scores are recomputed from a hash-keyed ledger of raw model replies. The same seed gives the same bytes. The reward function ships as-is for RLVR training.</p></div>
+</div>
+<aside>Three answers the template asks for. Different: tasks are generated, so nothing leaks, and grading is code. Solves the problem: the twin design makes blind guessing score zero on pair credit, and the pixel auditor guarantees every image is legible. USP: everything is replayable from the ledger, deterministic, and the verifier doubles as an RL reward.</aside>
+</section>
