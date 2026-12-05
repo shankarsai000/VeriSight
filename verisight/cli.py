@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 from typing import Optional
 
+import click
 import typer
 
 app = typer.Typer(add_completion=False, no_args_is_help=True, help="VeriSight - deterministic counterfactual visual task factory.")
@@ -56,9 +57,10 @@ def verify(input: Path = typer.Option(..., help="Dataset directory.")):
     rep = verify_dataset(input)
     typer.echo(json.dumps({k: v for k, v in rep.items() if k != "problems"}, indent=1))
     for p in rep["problems"]:
-        typer.echo(f"PROBLEM {p}")
+        click.secho(f"PROBLEM {p}", fg="red", err=True)
     if not rep["ok"]:
         raise typer.Exit(1)
+    click.secho(f"VERIFIED: {rep['n_pairs']} pairs ok", fg="green")
 
 
 def _load_env() -> None:

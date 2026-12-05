@@ -163,17 +163,29 @@ verisight/core/          schema, seeded RNG, geometry and homography, provenance
 verisight/render/        pixel-exact canvas primitives; Chromium renderer with DOM bounding boxes
 verisight/domains/       the 14 subtypes (build / mutate / solve / render)
 verisight/realism/       photometric effects with exact polygon projection
-verisight/verification/  pixel auditor, reward_core (stdlib verifier), blind gate
+verisight/verification/  pixel auditor, reward_core (stdlib verifier), blind gate, jsoncpp bridge
+verisight/tools/         Click-powered zero-key bundle inspector CLI (verisight-inspect)
 verisight/eval/          providers, SQLite ledger, rate limiter, resumable runner
 verisight/seeker/        failure-cliff finder, crop-on-zoom, diversity
 verisight/exporters/     report generator, RLVR exporter
 verisight/api/           FastAPI server for the Studio
-ui/                      React + TypeScript + Vite + Tailwind Studio
+native/jsoncpp_verifier/ standalone C++17 structural bundle verifier using jsoncpp
+ui/                      React + TypeScript + Vite + Tailwind Studio (with Zod validation)
 tests/                   219 tests
 scripts/                 QA harness, fonts, clean-clone test, live resume check, probes, UI check
 data/golden_bundle/      Core-200 dataset, ledger, report, probe results
 submission/              deck source + guide, demo video, final audit, product context
 ```
+
+## Compulsory Open-Source Libraries
+
+VeriSight integrates the following three open-source libraries cleanly alongside its core architecture:
+
+| Library | Repository | Where Used | Purpose & Verification |
+|---|---|---|---|
+| **Click** | https://github.com/pallets/click | [`pyproject.toml`](pyproject.toml), [`verisight/tools/bundle_cli.py`](verisight/tools/bundle_cli.py), [`verisight/cli.py`](verisight/cli.py) | Powers the `verisight-inspect` zero-key bundle CLI (`summary`, `check-twins`) and colored status feedback in `verisight verify`. Run `verisight-inspect summary --input data/golden_bundle` or `verisight-inspect check-twins --input data/golden_bundle`. |
+| **Zod** | https://github.com/colinhacks/zod | [`ui/package.json`](ui/package.json), [`ui/src/schemas.ts`](ui/src/schemas.ts), [`ui/src/api.ts`](ui/src/api.ts) | Runtime schema validation (`parseApiResponse`) for Studio API payloads (`/api/health`, `/api/pairs`, `/api/verify`, `/api/quiz`, `/api/quiz/submit`, `/api/rlvr/preview`). Verified via `cd ui && npm run build`. |
+| **JsonCpp** | https://github.com/open-source-parsers/jsoncpp | [`native/jsoncpp_verifier/CMakeLists.txt`](native/jsoncpp_verifier/CMakeLists.txt), [`native/jsoncpp_verifier/main.cpp`](native/jsoncpp_verifier/main.cpp), [`verisight/verification/jsoncpp_bridge.py`](verisight/verification/jsoncpp_bridge.py) | Standalone C++17 structural verifier using `Json::CharReaderBuilder` (`strictRoot`, `rejectDupKeys`) to validate `manifest.json` and `pairs/*.json` twin invariants, bridged via `verify_bundle_jsoncpp` and `verisight-inspect check-twins --native`. |
 
 ## Honesty rules of this repo
 

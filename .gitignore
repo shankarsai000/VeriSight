@@ -22,3 +22,4 @@ submission/demo_video/work/sheet_*.png
 brag-output/
 # local scratch
 *.db-journal
+native/jsoncpp_verifier/build/

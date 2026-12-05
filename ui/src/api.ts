@@ -1,3 +1,13 @@
+import {
+  HealthSchema,
+  PairRowsSchema,
+  QuizResponseSchema,
+  QuizSessionSchema,
+  RlvrPreviewSchema,
+  VerifyResponseSchema,
+  parseApiResponse,
+} from "./schemas";
+
 export type Rate = { k: number; n: number; rate: number | null; ci95: [number, number] };
 export type Scope = Record<"AA" | "GA" | "GA_margin" | "JGA" | "CPC" | "PFR" | "pair_AA" | "answer_invariant" | "ungrounded_guess" | "parse_ok", Rate> & {
   n_tasks: number;
@@ -59,16 +69,24 @@ const post = <T,>(url: string, body: unknown) =>
   j<T>(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
 
 export const api = {
-  health: () => j<Health>("/api/health"),
+  health: async () => parseApiResponse<Health>(HealthSchema, await j<unknown>("/api/health")),
   results: () => j<Results>("/api/results"),
-  pairs: () => j<PairRow[]>("/api/pairs"),
+  pairs: async () => parseApiResponse<PairRow[]>(PairRowsSchema, await j<unknown>("/api/pairs")),
   pair: (id: string) => j<Pair>(`/api/pairs/${encodeURIComponent(id)}`),
   generate: (body: unknown) => post<Pair & { ok: boolean; error?: string; elapsed_ms?: number; llm_calls?: number; rejections: Record<string, unknown>[] }>("/api/generate", body),
-  verify: (task_id: string, response_text: string) =>
-    post<{ reward: number; answer_correct: boolean; grounded: boolean; jga: boolean; flags: string[]; verdict: Verdict }>("/api/verify", { task_id, response_text }),
-  quiz: (n: number, seed: number) => j<{ seed: number; tasks: QuizTask[] }>(`/api/quiz?n=${n}&seed=${seed}`),
-  quizSubmit: (body: unknown) => post<QuizSession>("/api/quiz/submit", body),
-  rlvrPreview: () => j<{ n_tasks: number; n_pairs: number; files: string[]; rows: { id: string; prompt: string; image: string; ground_truth: Record<string, unknown> }[] }>("/api/rlvr/preview"),
+  verify: async (task_id: string, response_text: string) =>
+    parseApiResponse<{ reward: number; answer_correct: boolean; grounded: boolean; jga: boolean; flags: string[]; verdict: Verdict }>(
+      VerifyResponseSchema,
+      await post<unknown>("/api/verify", { task_id, response_text })
+    ),
+  quiz: async (n: number, seed: number) =>
+    parseApiResponse<{ seed: number; tasks: QuizTask[] }>(QuizResponseSchema, await j<unknown>(`/api/quiz?n=${n}&seed=${seed}`)),
+  quizSubmit: async (body: unknown) => parseApiResponse<QuizSession>(QuizSessionSchema, await post<unknown>("/api/quiz/submit", body)),
+  rlvrPreview: async () =>
+    parseApiResponse<{ n_tasks: number; n_pairs: number; files: string[]; rows: { id: string; prompt: string; image: string; ground_truth: Record<string, unknown> }[] }>(
+      RlvrPreviewSchema,
+      await j<unknown>("/api/rlvr/preview")
+    ),
 };
 
 export type QuizTask = {
