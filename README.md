@@ -4,15 +4,9 @@
 
 Innodata AI Hackathon · Challenge 02 – Visual Task Factory · **Team MYSELF** (leader: Shankar Sai N P S)
 
-<p align="center">
-  <a href="submission/demo_video/VeriSight_demo.mp4" title="Watch the VeriSight Demo Video (4:54)">
-    <img src="submission/demo_video/VeriSight_demo_poster.jpg" alt="VeriSight Demo Video (4:54) — Click to watch" width="100%" />
-  </a>
-  <br />
-  <a href="submission/demo_video/VeriSight_demo.mp4"><strong>▶ Watch Demo Video (4:54 · 1080p MP4)</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/shankarsai000/VeriSight/raw/main/submission/demo_video/VeriSight_demo.mp4">Direct MP4 Download</a>
-</p>
+https://github.com/user-attachments/assets/5fa4ef84-6374-4f2b-a0b5-77083993bdeb
+
+> Full 1080p HD video (4:54 · 35 MB): [Download MP4](https://github.com/shankarsai000/VeriSight/raw/main/submission/demo_video/VeriSight_demo.mp4)
 
 VeriSight is a deterministic visual task factory. It writes each scene as data, draws it to pixels, and computes the answer from the same data. So every question ships with:
 
