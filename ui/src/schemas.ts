@@ -3,12 +3,12 @@ import { z } from "zod";
 export const HealthSchema = z
   .object({
     mode: z.string(),
-    keys: z.record(z.boolean()),
+    keys: z.record(z.string(), z.boolean()),
     bundle: z.string(),
     bundle_ready: z.boolean(),
     n_pairs: z.number(),
     models: z.array(z.string()),
-    domains: z.record(z.array(z.string())),
+    domains: z.record(z.string(), z.array(z.string())),
     tiers: z.array(z.string()),
     prompt_version: z.string(),
     reward_core_version: z.string(),
@@ -51,6 +51,7 @@ export const PairRowSchema = z
     edit: z.string(),
     answers: z.array(z.string()),
     models: z.record(
+      z.string(),
       z.object({
         jga: z.array(z.boolean()),
         aa: z.array(z.boolean()),
@@ -122,7 +123,7 @@ export const RlvrPreviewSchema = z
           id: z.string(),
           prompt: z.string(),
           image: z.string(),
-          ground_truth: z.record(z.unknown()),
+          ground_truth: z.record(z.string(), z.unknown()),
         })
         .passthrough()
     ),

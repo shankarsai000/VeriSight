@@ -94,6 +94,10 @@ With an empty `.env`, the Studio runs in **zero-key replay**. It serves the comm
 - **Human Calibration**
 - **RLVR Export**
 
+## Deploy on Railway
+
+Railway builds the included Dockerfile, which builds the Studio UI and installs Chromium for the enterprise-UI renderer. Create a Railway service from this repository and attach a persistent volume mounted at `/data`. On first startup, the service copies the committed golden bundle to that volume; quiz results and generated live images then survive redeployments. Railway's `PORT` variable is used automatically, and `/api/health` is configured as the deployment health check. No API keys are needed for zero-key replay.
+
 ## Re-check every claim
 
 ```bash
